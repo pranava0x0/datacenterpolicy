@@ -18043,6 +18043,110 @@
           ]
         }
       }
+    },
+    {
+      "id": "philadelphia-pa-executive-order-6-26-2026",
+      "title": "Philadelphia Executive Order 6-26 — Citywide Data Center Task Force",
+      "instrument": "executive_order",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Philadelphia",
+      "state_code": "PA",
+      "identifier": "Executive Order No. 6-26",
+      "date": "2026-09-16",
+      "benefit_themes": [
+        "engagement",
+        "energy",
+        "water"
+      ],
+      "principles": [
+        "study",
+        "environmental_review"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "The Executive Order does not authorize or approve any new data center development in Philadelphia.",
+        "The group will develop recommendations for the Mayor by June 30, 2027, including potential changes to City laws, regulations and protections governing any future data center development.",
+        "The Task Force will bring together City departments and outside external stakeholders to study issues including energy and water use, infrastructure, public health and safety, environmental impacts, neighborhood quality of life, jobs and economic development."
+      ],
+      "summary": "Mayor Cherelle Parker signed Executive Order 6-26 on September 16, 2026, creating a task force to study the effects of possible data center development in Philadelphia. Recommendations are due by June 30, 2027. The order is a study, not a pause on development. Planning Commission staff are separately developing a zoning definition for data centers.",
+      "source_url": "https://www.phila.gov/2026-09-21-mayor-parker-highlights-administration-priorities-as-philadelphia-city-council-returns-to-session/",
+      "source_title": "City of Philadelphia — Mayor Parker highlights administration priorities as City Council returns (Sept. 21, 2026)",
+      "resources": [
+        {
+          "url": "https://www.phila.gov/media/20261016110450/PCPC-Minutes-July-19-2026.pdf",
+          "title": "Philadelphia City Planning Commission — minutes, data centers issue brief"
+        }
+      ],
+      "captured_at": "2026-12-27",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "The Executive Order does not authorize or approve any new data center development in Philadelphia.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.phila.gov/2026-09-21-mayor-parker-highlights-administration-priorities-as-philadelphia-city-council-returns-to-session/",
+              "title": "City of Philadelphia — Mayor Parker highlights administration priorities as City Council returns (Sept. 21, 2026)",
+              "quote": "The Executive Order does not authorize or approve any new data center development in Philadelphia.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "The group will develop recommendations for the Mayor by June 30, 2027, including potential changes to City laws, regulations and protections governing any future data center development.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.phila.gov/2026-09-21-mayor-parker-highlights-administration-priorities-as-philadelphia-city-council-returns-to-session/",
+              "title": "City of Philadelphia — Mayor Parker highlights administration priorities as City Council returns (Sept. 21, 2026)",
+              "quote": "The group will develop recommendations for the Mayor by June 30, 2027, including potential changes to City laws, regulations and protections governing any future data center development.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "The Task Force will bring together City departments and outside external stakeholders to study issues including energy and water use, infrastructure, public health and safety, environmental impacts, neighborhood quality of life, jobs and economic development.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.phila.gov/2026-09-21-mayor-parker-highlights-administration-priorities-as-philadelphia-city-council-returns-to-session/",
+              "title": "City of Philadelphia — Mayor Parker highlights administration priorities as City Council returns (Sept. 21, 2026)",
+              "quote": "The Task Force will bring together City departments and outside external stakeholders to study issues including energy and water use, infrastructure, public health and safety, environmental impacts, neighborhood quality of life, jobs and economic development.",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }

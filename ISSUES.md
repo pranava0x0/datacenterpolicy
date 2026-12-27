@@ -192,7 +192,7 @@ Projects with important gaps:
 - **xai-southaven-ms** (construction): claimed_jobs, capacity
 
 ## Stale Pending Records
-(43 records)
+(42 records)
 
 `proposed` moratoriums/tariffs/policies or `pending` rate cases not re-verified in 21+ days — status may have changed (signed/vetoed/enacted/rejected). Re-check source and update:
 - **nv-pucn-google-esa-2026** (rate_case, NV): captured 2026-09-22, 96 days ago
@@ -217,7 +217,6 @@ Projects with important gaps:
 - **oracle-jupiter-epe-credit-proposal-2026** (policy, New Mexico — El Paso Electric residential and small-business customers): captured 2026-11-07, 50 days ago
 - **spartanburg-county-sc-valara-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-09, 48 days ago
 - **nj-s4304-data-center-nda-ban-2026** (policy, New Jersey): captured 2026-11-09, 48 days ago
-- **fort-worth-tx-2026-08** (moratorium, Fort Worth): captured 2026-11-11, 46 days ago
 - **boise-id-2026-11** (moratorium, Boise): captured 2026-11-11, 46 days ago
 - **fl-psc-tampa-electric-large-load-tariff-2026** (rate_case, FL): captured 2026-11-15, 42 days ago
 - **spartanburg-county-sc-aib-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-15, 42 days ago

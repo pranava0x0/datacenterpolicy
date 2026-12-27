@@ -2420,32 +2420,6 @@
       }
     },
     {
-      "id": "philadelphia-pa-2026-05",
-      "jurisdiction": "Philadelphia",
-      "jurisdiction_type": "city",
-      "status": "enacted",
-      "enacted_date": "2026-05-23",
-      "effective_date": "2026-05-23",
-      "duration_months": 12,
-      "duration_description": "1 year with extension possible",
-      "power_threshold_mw": null,
-      "key_reasons": [
-        "transparency",
-        "energy"
-      ],
-      "summary": "One-year moratorium on data center development permits pending infrastructure impact review.",
-      "source_url": "https://www.datacenterbans.com/",
-      "source_title": "DatacenterBans.com",
-      "captured_at": "2026-05-23",
-      "resources": [
-        {
-          "url": "https://datacenterbans.com/",
-          "title": "DatacenterBans.com"
-        }
-      ],
-      "state_code": "PA"
-    },
-    {
       "id": "prince-georges-county-md-2026-07",
       "jurisdiction": "Prince George's County",
       "jurisdiction_type": "county",

@@ -31,14 +31,16 @@ commit or push there: the PR, with its sources and quotes, is the run's audit
 trail. The last line moves you onto a working branch. If the environment
 assigned a branch instead, stay on it.
 
-**Find the open refresh PR before any research.** The repository is
-`pranava0x0/datacenterpolicytracker` (renamed from
-`datacentercommunitybenefits` on 2026-11-30). Always name it as owner/name;
-the git proxy refuses writes through the old name or a numeric-ID path.
+**Find the open refresh PR before any research.** GitHub now calls the
+repository `pranava0x0/datacenterpolicy`, but the cloud session is attached
+under the earlier name, `pranava0x0/datacenterpolicytracker`, and refuses the
+new one (checked 2026-12-27). Use the name in `git remote get-url origin`,
+never the older `datacentercommunitybenefits`. Only `gh api` (REST) works in
+the cloud; `gh pr` is refused.
 ```bash
-REPO=pranava0x0/datacenterpolicytracker
-gh pr list -R $REPO --state open --search 'daily refresh in:title' \
-  --json number,headRefName,createdAt,title
+REPO=pranava0x0/$(basename "$(git remote get-url origin)" .git)
+gh api "repos/$REPO/pulls?state=open&per_page=50" \
+  --jq '.[] | [.number, .head.ref, .created_at, .title] | @tsv'
 git branch -r --no-merged origin/main | grep -E 'daily-refresh-|jam/determined-ritchie-'
 ```
 - **An open refresh PR younger than 3 days** (by `createdAt`): this run's
@@ -110,6 +112,22 @@ So:
 
 ## 2. Research, one unit at a time
 
+**Go to the government's own record first (owner, 2026-12-27).** For any
+government action (moratorium, ordinance, order, vote, permit, agreement,
+docket), look in this order and cite the highest one that states the fact:
+1. The adopted instrument: signed ordinance, resolution, order or agreement
+   (county/city site, Legistar, agenda packet, code library, docket).
+2. The body's own record of the action: minutes, voting record, bill page,
+   agency press release.
+3. Local press, only when 1 and 2 were tried and don't state it or can't be
+   read. Say so in the evidence row, put the government page in `resources`
+   if one exists, and leave a BACKLOG lead to upgrade the source.
+
+A news search finds the action; the government page proves it. Search
+`site:<county>.gov` or the agenda center before settling for an article.
+Agenda-packet drafts are not signed copies; say which one you read.
+An aggregator or tracker is never a source, only a lead.
+
 Keep a JSONL evidence log at `/tmp/refresh_evidence.jsonl`. Append one line
 the moment you verify something, before editing the seed. **Every row that
 changes data needs `source_url` and `verbatim`, or the gate fails it.** Only
@@ -171,7 +189,8 @@ Check each of these; skip what no source covers:
      DRI application with the Georgia DCA for…").
    - A signed host, PILOT, development or community-benefit **agreement** is a
      Policy record (`instrument: benefit_agreement`) in policies.json.
-3. **News since `captured_at`.** Local outlets first. Resident, NGO or
+3. **News since `captured_at`.** Local outlets first; a government action they
+   report is then sourced per the order above. Resident, NGO or
    official reactions on the record are CommunityResponses. Company
    statements that are verbatim and about community impact are Claims with
    `project_id`.
@@ -312,8 +331,29 @@ fails, fix your own change or revert it. Never edit a test to make it pass.
 If the gate still fails, push the branch, open the PR as a draft titled
 "daily refresh YYYY-MM-DD (NEEDS REVIEW)", and stop.
 
-**Commit and merge.** No CI exists, and GitHub Pages deploys `main:/docs`
-on merge, so there is nothing to wait for. Set the identity per commit rather
+**CI.** `.github/workflows/ci.yml` runs the unit and e2e suites on every PR
+(about 9 minutes) and again on main; GitHub Pages deploys `main:/docs` on
+merge. The merge gate is still `refresh.py` plus the unit tests, but check CI
+before merging:
+```bash
+gh api "repos/$REPO/commits/$(git rev-parse HEAD)/check-runs" \
+  --jq '.check_runs[] | [.name, .status, .conclusion] | @tsv'
+```
+- **Passed:** merge.
+- **Failed:** read the failing test. If this run's data caused it, fix or
+  revert that data; if you can't, leave the PR a draft "(NEEDS REVIEW)". If
+  it is unrelated (a timing failure), re-run the failed job when time allows,
+  otherwise merge and name the test in the report.
+- **Still running at minute 19:** merge on the unit-test gate and say in the
+  report that CI had not finished.
+
+**New records need two companions,** or the unit tests fail: `field_evidence`
+for each new claim `statement` and policy `key_terms[i]` (copy a neighbor's
+shape), and an entry in `data/seed/map_geography.json` for each new state,
+county or city moratorium or non-agreement policy (a TIGERweb boundary, or
+an `unmatched` row with the reason).
+
+**Commit and merge.** Set the identity per commit rather
 than with `git config`; some harnesses forbid config writes.
 ```bash
 export GIT_AUTHOR_NAME="pranava0x0" GIT_AUTHOR_EMAIL="2497510+pranava0x0@users.noreply.github.com"
@@ -321,7 +361,7 @@ export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EM
 git add -A && git commit -q -m "data: daily refresh $(date +%F) — <n> units, <summary>"
 git push -u origin HEAD
 ```
-Open a PR (or, per §0, update the open one) with `-R pranava0x0/datacenterpolicytracker`. The body lists each change with its source URL and the verbatim
+Open a PR (or, per §0, update the open one) through `gh api repos/$REPO/pulls`. The body lists each change with its source URL and the verbatim
 quote, the "not machine-verified" list, the leads added, and the queue
 position. If the GitHub tool creates it as a draft, mark it ready
 (`draft: false`), because a draft can't be merged. Then squash-merge it into
