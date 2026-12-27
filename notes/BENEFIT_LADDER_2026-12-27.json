@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-12-27",
+  "view": "#benefits/proof",
+  "scope": "Selected primary passages only. Gaps apply to this review. Illustrative options are separate from the instruments. No delivery or ratepayer assessment changed.",
+  "sources": [
+    {
+      "case": "Kline Township, PA",
+      "url": "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+      "sha256": "fa02eea801352b57b741b56a72f00f3be6f2f78dcb1c33c09e057333db362b33",
+      "review": "PDF text and visual check of both state signature pages, township signature page and installment schedule.",
+      "locator": "Consent order ¶Z and ¶¶7, 11, 24, 27. PDF pp. 1, 6, 24–25, 28–29, 35, 37–38. Township attachment pp. 42–44, 48, 50.",
+      "support": "Dec 4, 2026 state order signed in counterparts. Paragraph Z dates township approval Nov 9 and identifies an unsigned attachment. Its initial escrow payment and occupancy schedule are conditional. State reporting obligations are separate.",
+      "limits": "No executed township counterpart, development agreement trigger date, deposit, disbursement or measured impact established by those pages."
+    },
+    {
+      "case": "Project Jupiter, NM",
+      "url": "https://cms2.revize.com/revize/donaanacounty/Documents/About%20Us/Economic%20Development%20Projects/Community%20Benefits%20Agreement%20(CBA)%20Executed.pdf",
+      "sha256": "92d4d92becf9cc1ca1e38dfa8ca9dc3c63379b5d6905ea5061b4ef7d4498536c",
+      "review": "PDF text and visual check of signatures and Exhibit B table.",
+      "locator": "Agreement pp. 1–3, 5–7, 10. Sections I–III and Exhibit B.",
+      "support": "Executed Nov 12, 2025. County remedies through leases with notice and cure. Guaranty route for unpaid Exhibit B amounts. Termination possible if all companies abandon incentives by Dec 31, 2026.",
+      "limits": "Separate leases and guaranty not reviewed here. Schedule alone cannot establish receipt or completion."
+    },
+    {
+      "case": "Project Jupiter, NM",
+      "url": "https://www.donaana.gov/about_us/economic_development_projects.php",
+      "sha256": "a36722bf848d9ac1dcb675fba1ddcea1d3c475ec40d7f3434dffa863fd2a3e42",
+      "review": "County HTML table.",
+      "locator": "Supplemental Community Investment Funds table, county community fund and workforce rows.",
+      "support": "County reports $1.5 million paid Jan 6, 2026. $4 million workforce line due Dec 31, 2026. One transfer across two related tracker records.",
+      "limits": "No bank reconciliation, construction completion or usage data reviewed."
+    },
+    {
+      "case": "Project Camellia, GA",
+      "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+      "sha256": "38f4ac6eb488f9be0b759ad468d414275971d3f3beb49a95e40608ee5c2b8229",
+      "review": "Sponsor post, selected paragraphs.",
+      "locator": "July 22, 2026 announcement, numbered commitments 3–4.",
+      "support": "Sponsor describes $80 million over project life separately from taxes and software credits. Annual public independent audit promised.",
+      "limits": "Announcement only. No executed grant, audit results or actual cash transfer verified."
+    },
+    {
+      "case": "Georgia Power",
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222325/103476",
+      "sha256": "cc27d074fc990a793a039e73869bad38335019689ac0e6cf577427732403afb6",
+      "review": "Scanned order, OCR and page review.",
+      "locator": "Docket 44280, compliance order pp. 4–5.",
+      "support": "April 15, 2025 vote, April 17 signature. Contract review for new loads of 100 MW or more on one tract or contiguous tracts. Annual input update and staff review of minimum bills.",
+      "limits": "Individual contracts, cost models, collections and household incidence unverified."
+    },
+    {
+      "case": "Project Camellia, GA",
+      "url": "https://www.effinghamcounty.org/902/Project-Camellia-OpenAI-Data-Center",
+      "sha256": "1340fe2062be4a1b6a6cfba6dbc67162cff014a175fc38c54e2f2ad97c30dbbe",
+      "review": "County HTML, selected paragraph.",
+      "locator": "Investing in students today, county overview.",
+      "support": "County places a $4.3 million 2026–27 meal grant within the $80 million pledge.",
+      "limits": "Conflicts with the school district amount. No reconciliation or cash receipt reviewed."
+    },
+    {
+      "case": "Project Camellia, GA",
+      "url": "https://www.effinghamschools.com/post-details/~board/district-homepage-news/post/openai-announces-48-million-grant-to-cover-effingham-county-student-meals-under-project-camellia",
+      "sha256": null,
+      "review": "Read district HTML through web viewer. Direct command-line retrieval returned HTTP 403. No original byte hash.",
+      "locator": "District announcement Sept 2, 2026, first paragraph and sponsor statement.",
+      "support": "District reports a $4.8 million commitment covering student breakfast and lunch beginning Sept 8, 2026 for 2026–27.",
+      "limits": "No award document, receipt or household savings calculation verified. Do not add to the county figure."
+    }
+  ]
+}

@@ -35,10 +35,10 @@
       }
     </script>
     <link rel="preload" as="fetch" href="data/companies.json" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261227-r1" />
+    <link rel="stylesheet" href="styles.css?v=20261227-r2" />
     <!-- html2pdf is lazy-loaded on demand by the moratorium PDF export (see
          loadHtml2Pdf in app.js) so it doesn't block first paint or tests. -->
-    <script defer src="app.js?v=20261227-r1"></script>
+    <script defer src="app.js?v=20261227-r2"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -1425,6 +1425,7 @@
         <p id="ben-load-error" class="load-error" role="alert" hidden>Couldn't load agreements. <button id="ben-retry" class="btn-link" type="button">Retry</button></p>
         <div class="subtabs subtabs--view" role="tablist" aria-label="Community benefits view">
           <button class="subtab" role="tab" type="button" id="subtab-ben-agreements" aria-selected="true" tabindex="0" aria-controls="subpane-ben-agreements">Agreements <span class="subtab-count" id="policy-agreements-count"></span></button>
+          <button class="subtab" role="tab" type="button" id="subtab-ben-proof" aria-selected="false" tabindex="-1" aria-controls="subpane-ben-proof">Evidence ladder</button>
           <button class="subtab" role="tab" type="button" id="subtab-ben-plans" aria-selected="false" tabindex="-1" aria-controls="subpane-ben-plans">Community plans</button>
           <button class="subtab" role="tab" type="button" id="subtab-ben-compare" aria-selected="false" tabindex="-1" aria-controls="subpane-ben-compare">Compare</button>
         </div>
@@ -1496,6 +1497,10 @@
           <p>Loading evidence guide…</p>
         </div>
                 </div>
+        <div id="subpane-ben-proof" class="subtab-panel" role="tabpanel" aria-labelledby="subtab-ben-proof" hidden>
+          <p class="proof-note">Select a cell for sources. A dash means evidence is missing from this review. Dec 27, 2026.</p>
+          <div id="proof-body"><p>Loading evidence…</p></div>
+        </div>
         <div id="subpane-ben-plans" class="subtab-panel" role="tabpanel" aria-labelledby="subtab-ben-plans" hidden>
           <p class="ben-plans-page"><a href="community-benefits.html">Open as a page</a></p>
           <div id="ben-plans" class="ben-plans"><p class="muted">Loading plans…</p></div>

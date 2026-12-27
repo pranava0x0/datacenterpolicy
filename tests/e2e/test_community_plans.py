@@ -212,3 +212,51 @@ def test_inline_plans_offer_pdf_and_text_downloads(page, base_url, tmp_path):
     assert "community-benefits.html#rural" in draft
     assert "https://pranava0x0.github.io/datacenterpolicy/index.html" in draft
     expect(article.get_by_role("link", name="(PDF)", exact=False)).to_have_attribute("href", "plans/rural-community-benefits.pdf")
+
+
+@pytest.mark.parametrize("width", [320, 390, 1366])
+def test_benefit_evidence_ladder(page, base_url, width):
+    page.set_viewport_size({"width": width, "height": 844})
+    page.goto(base_url)
+    page.click('[data-topic="government"] [data-path-target="benefits"]')
+    select_section(page, "#subtab-ben-proof")
+    reading = page.locator("#proof-reading")
+    expect(reading).to_contain_text("county reports $1.5 million paid")
+    expect(reading).to_contain_text("due Dec 31, 2026")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    for button in page.locator("[data-proof]").all():
+        button.click()
+        expect(button).to_have_attribute("aria-pressed", "true")
+        expect(reading.locator('a[href^="https://"]').first).to_be_visible()
+    page.click('[data-proof="kline.signed"]')
+    expect(reading).to_contain_text("township agreement unsigned")
+    assert page.url.endswith("?check=kline.signed#benefits/proof")
+    page.reload()
+    expect(reading).to_contain_text("signature lines are blank")
+    page.click('[data-proof="meals.paid"]')
+    expect(reading).to_contain_text("$4.8 million")
+    expect(reading).to_contain_text("$4.3 million")
+    expect(reading).to_contain_text("Neither figure is a verified transfer")
+    with page.expect_download() as saved:
+        page.click("#proof-save")
+    assert saved.value.suggested_filename == "community-benefits-meals.txt"
+    brief = saved.value.path().read_text()
+    assert "Illustrative option" in brief and "effinghamschools.com" in brief
+    assert "$4.8 million" in brief and "$4.3 million" in brief
+    assert "Jupiter" not in brief
+    reading.get_by_text("Tracker record").click()
+    expect(page.locator("#policy-modal")).to_be_visible()
+    page.go_back()
+    expect(reading).to_contain_text("Neither figure is a verified transfer")
+    page.click('#gov-level [data-level="state"]')
+    expect(page.locator("[data-proof]")).to_have_count(5)
+    page.click('[data-proof="power.outcome"]')
+    expect(reading).to_contain_text("No household savings")
+    page.click("#proof-options > summary")
+    page.click("#proof-options details summary")
+    expect(page.locator("#proof-options")).to_contain_text("who bears shortfalls")
+    page.click('#gov-level [data-level="federal"]')
+    page.get_by_role("button", name="Show all levels").click()
+    expect(page.locator('[data-proof="jupiter.paid"]')).to_be_visible()
+    select_section(page, "#subtab-ben-agreements")
+    expect(page.locator("#cba-stats")).to_be_visible()
