@@ -2,17 +2,17 @@
 
 > A sourced public record of data-center policy — what governments, utilities and residents have done, and what operators have promised host communities — in the US and selected countries. Every record links to its primary source and carries a capture date; company statements are quoted verbatim.
 
-Last refreshed 2026-12-27. Record counts: 199 sites, 17 companies, 387 moratoriums (331 enacted), 164 policies, 39 benefit agreements, 28 tariffs, 21 rate cases, 327 pledge signatories, 165 international records across 27 countries.
+Last refreshed 2026-12-27. Record counts: 199 sites, 17 companies, 387 moratoriums (331 enacted), 164 policies, 39 agreement and site pledge records, 28 tariffs, 21 rate cases, 327 pledge signatories, 165 international records across 27 countries.
 
 ## Sections
 
 - [Overview](https://pranava0x0.github.io/datacenterpolicy/#overview): Search records and places, the top lines for each topic, latest actions and dated upcoming decisions.
-- [Community agreements](https://pranava0x0.github.io/datacenterpolicy/#benefits): Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs.
+- [Community agreements](https://pranava0x0.github.io/datacenterpolicy/#benefits): Agreement terms and site pledges, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs.
 - [Updates](https://pranava0x0.github.io/datacenterpolicy/#updates): Dated actions and material changes to published records.
 - [Elections](https://pranava0x0.github.io/datacenterpolicy/#elections): Incoming and prior officeholders' data-center policies, proposed changes, and local ballot measures.
 - [Pledge and BAAJA](https://pranava0x0.github.io/datacenterpolicy/#ratepayer): Two sub-tabs. Ratepayer Pledge: the White House Ratepayer Protection Pledge (its five commitments, quoted; every signatory; a per-site scorecard). BAAJA: the Bipartisan American Affordability and Jobs Act of 2026, its data-center deadlines for FERC, EIA and DOE, and which have been taken.
 - [Laws and orders](https://pranava0x0.github.io/datacenterpolicy/#policies): Federal, state and local laws, bills, executive orders, regulations and rules, by topic.
-- [Moratoriums](https://pranava0x0.github.io/datacenterpolicy/#moratoriums): Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends.
+- [Moratoriums](https://pranava0x0.github.io/datacenterpolicy/#moratoriums): Proposals, enactments and endings, with a searchable directory, policy options, map and trends. Enacted counts exclude recorded endings and do not verify current applicability.
 - [Tariffs and rate cases](https://pranava0x0.github.io/datacenterpolicy/#tariffs): Large-load electricity tariff terms, source documents and related rate cases.
 - [Company actions](https://pranava0x0.github.io/datacenterpolicy/#comparison): What each operator has published about jobs, tax, energy, water, grants, infrastructure, education and engagement, with quotes, and company-wide community plans.
 - [Sites](https://pranava0x0.github.io/datacenterpolicy/#explorer): Individual data-center sites on a map, with status, claims, community responses and a dated timeline.

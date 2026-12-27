@@ -97,10 +97,11 @@ const MORATORIUM_STATUSES = ["enacted", "proposed", "failed"];
 // "expired": an enacted pause whose curated ends_on has passed (mirrors
 // refresh.py::moratorium_in_force).
 const MOR_DISPLAY_STATUSES = [...MORATORIUM_STATUSES, "lifted", "expired"];
-function effectiveStatus(m) {
-  if (!m) return m;
-  if (m.lifted_date) return "lifted";
-  if (m.status === "enacted" && m.ends_on && m.ends_on < new Date().toISOString().slice(0, 10)) return "expired";
+function effectiveStatus(m, today) {
+  if (!m || (!m.lifted_date && !m.ends_on)) return m?.status;
+  today = today || new Date().toISOString().slice(0, 10);
+  if (m.lifted_date && m.lifted_date <= today) return "lifted";
+  if (m.status === "enacted" && m.ends_on && m.ends_on < today) return "expired";
   return m.status;
 }
 const MORATORIUM_REASON_TYPES = [
@@ -240,7 +241,7 @@ const AGREEMENT_FEATURE_TESTS = {
   clawback: "Repayment, a penalty, or a draw on posted security if the developer misses a term.",
 };
 const AGREEMENT_STATUS_LABELS = {
-  in_effect: "Signed",
+  in_effect: "Listed in effect",
   proposed: "Proposed",
   failed: "Rejected or withdrawn",
 };
@@ -1162,6 +1163,9 @@ async function openRecordRoute(prefix, rawId) {
   }
   if (prefix === "policy") {
     history.replaceState(null, "", `${window.location.pathname}?policy=${encodeURIComponent(id)}#policies/rules`);
+    // The async lookup finishes after the ordinary popstate restoration.
+    // Apply this record's query even when a previous policy already opened.
+    state._policyUrlApplied = false;
     setActiveSubtab("pol", "rules");
     activateRoute("policies");
     return;
@@ -1284,7 +1288,7 @@ function _routeFromLocation(boot) {
   }
   // A Frameworks entry restores its own filters and open record.
   if (!boot && state.activeView === "policies" && state._policyUrlApplied) {
-    // Fresh read: a #policy/<id> route rewrote the query after `params`.
+    // Query-only policy history entries can restore their controls immediately.
     const params = new URLSearchParams(window.location.search);
     setPolicyControlsFrom(params);
     renderPoliciesTable();
@@ -2047,7 +2051,7 @@ function loadJurisdictionMap() {
   }
   if (!_jurisdictionMapPromise) {
     const root = document.getElementById("jurisdiction-map-content");
-    const mapModulePath = `./jurisdiction-map.js?v=20261106b${_jurisdictionMapRetries ? `&retry=${_jurisdictionMapRetries}` : ""}`;
+    const mapModulePath = `./jurisdiction-map.js?v=20261227${_jurisdictionMapRetries ? `&retry=${_jurisdictionMapRetries}` : ""}`;
     _jurisdictionMapPromise = Promise.all([
       fetchJson("data/map_geography.json"), fetchJson("data/doe_sites.json"),
       loadMoratoriumsData(), loadPoliciesData(), loadViewModule(() => import(mapModulePath), mapModulePath, "__JURISDICTION_MAP__"),
@@ -2056,6 +2060,7 @@ function loadJurisdictionMap() {
         geography, doe, moratoriums: state.moratoriums, policies: state.policies,
       }, {
         stateNames: STATE_NAMES,
+        moratoriumStatus: effectiveStatus,
         openMoratorium(id) {
           const record = state.moratoriums.find((item) => item.id === id);
           if (record) showMoratoriumDetail(record);
@@ -2160,7 +2165,13 @@ function filteredMoratoriums() {
   // Free-text search: on a phone, 185 rows is ~20 screens of scrolling.
   const q = (document.getElementById("moratorium-q")?.value || "").trim().toLowerCase();
   return (state.moratoriums || [])
-    .filter((m) => !statusFilter || effectiveStatus(m) === statusFilter)
+    .filter((m) => {
+      const status = effectiveStatus(m);
+      if (statusFilter === "undated") return status === "enacted" && !m.effective_date;
+      if (statusFilter === "scheduled") return status === "enacted" && !!m.ends_on;
+      if (statusFilter === "open") return status === "enacted" && !m.ends_on;
+      return !statusFilter || status === statusFilter;
+    })
     .filter((m) => !typeFilter || m.jurisdiction_type === typeFilter)
     .filter((m) => govLevelMatch("moratorium", m))
     .filter(
@@ -2172,12 +2183,86 @@ function filteredMoratoriums() {
     );
 }
 
+function moratoriumOrder(a, b) {
+  return MOR_DISPLAY_STATUSES.indexOf(effectiveStatus(a)) - MOR_DISPLAY_STATUSES.indexOf(effectiveStatus(b))
+    || (b.enacted_date || "").localeCompare(a.enacted_date || "")
+    || a.jurisdiction.localeCompare(b.jurisdiction);
+}
+
 const MOR_PHONE_PAGE = 40;
 const MOR_DESKTOP_PAGE = 50;
+
+// Compare only the numeric tests. A site's peak, capability and new service
+// request can differ. Keep the citations in the full instrument notes below.
+function wirePowerComparison() {
+  const rows = document.getElementById("mw-rows");
+  if (!rows || rows.childElementCount) return;
+  const presets = document.getElementById("mw-presets");
+  const rules = [
+    { id: "ny-law", name: "NY · Chapter 595", measure: "Peak demand", mw: 20,
+      below: "The one-year pause on new state environmental approvals starts at 20 MW of peak demand.",
+      effect: "The enacted law pauses new state environmental approvals for one year. It exempts renewals and construction underway by Dec 23, 2026." },
+    { id: "ny-order", name: "NY · Executive Order 62", measure: "Maximum draw", mw: 50,
+      below: "Count what the site can draw, including contiguous facilities. Average use alone cannot establish this.",
+      effect: "The order holds certain state applications until findings are submitted. It excludes local permits and applications deemed complete before the order." },
+    { id: "ga-filing", name: "Georgia Power · PSC order", measure: "New load", mw: 100,
+      below: "Check the combined new load on one tract or contiguous tracts before ruling out the contract filing requirement.",
+      effect: "For qualifying loads on one tract or contiguous tracts, the utility must file contracts at least 30 days before signing. Household savings remain unverified." },
+  ];
+  for (const rule of rules) {
+    const { id, name, measure, mw } = rule;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = `${mw} MW`;
+    button.addEventListener("click", () => {
+      for (const item of rules) item.input.value = mw;
+      update();
+    });
+    presets.append(button);
+    const row = document.createElement("div");
+    row.className = "mw-row";
+    row.innerHTML = `
+      <div class="mw-source"><a href="${document.getElementById("source-" + id).href}">${name}</a>
+        <label for="mw-${id}">${measure} · ≥${mw} MW</label></div>
+      <input id="mw-${id}" type="number" inputmode="decimal" min="0" step="any" value="50"
+        aria-label="${name}, ${measure} in MW" aria-describedby="mw-result-${id}">
+      <div class="mw-track" aria-hidden="true"></div>
+      <div class="mw-detail"><strong id="mw-result-${id}"></strong> <span></span></div>`;
+    rows.append(row);
+    rule.input = row.querySelector("input");
+    rule.row = row;
+  }
+  function update() {
+    const values = rules.map(({ input }) => input.validity.valid ? input.valueAsNumber : NaN);
+    const scale = Math.max(...rules.map(r => r.mw), ...values.filter(Number.isFinite));
+    const results = rules.map(({ name, row, mw, below, effect }, i) => {
+      const value = values[i];
+      const valid = Number.isFinite(value);
+      const result = !valid ? "Enter zero or more MW" : value < mw ? "Below threshold"
+        : value === mw ? "At threshold" : "Above threshold";
+      row.classList.toggle("mw-met", value >= mw);
+      row.style.setProperty("--mw-limit", `${mw / scale * 100}%`);
+      row.style.setProperty("--mw-value", valid ? `${value / scale * 100}%` : "0%");
+      row.querySelector("strong").textContent = result + ".";
+      row.querySelector(".mw-detail span").textContent = !valid ? "" : value < mw ? below : effect;
+      return name + " " + result.toLowerCase();
+    });
+    document.getElementById("mw-summary").textContent = results.join(". ") + ".";
+  }
+  rows.addEventListener("input", update);
+  update();
+}
 
 function renderMoratoriumsView() {
   wireMoratoriumsFilters();
   wireMoratoriumDetail();
+  wirePowerComparison();
+
+  const options = [...document.querySelectorAll("[data-option-level]")];
+  for (const section of options) {
+    section.hidden = Boolean(state.govLevel && state.govLevel !== section.dataset.optionLevel);
+  }
+  document.getElementById("mor-options-empty").hidden = options.some(section => !section.hidden);
 
   const tbody = document.getElementById("moratoriums-tbody");
   if (!tbody) return;
@@ -2192,23 +2277,13 @@ function renderMoratoriumsView() {
   renderMoratoriumCharts(state.moratoriums);
   renderReasonBreakdown(state.moratoriums);
 
-  let filtered = filteredMoratoriums();
+  const filtered = filteredMoratoriums();
 
   setSubtabCount("moratoriums-count", state.moratoriums.length);
   const mmeta = document.getElementById("moratoriums-meta");
   if (mmeta) mmeta.textContent = `${filtered.length} of ${state.moratoriums.length} records`;
 
-  // Sort: enacted first (by date desc), then proposed, then failed
-  filtered.sort((a, b) => {
-    const statusOrder = { enacted: 0, proposed: 1, failed: 2 };
-    if (statusOrder[a.status] !== statusOrder[b.status]) {
-      return statusOrder[a.status] - statusOrder[b.status];
-    }
-    if (a.enacted_date && b.enacted_date) {
-      return new Date(b.enacted_date) - new Date(a.enacted_date);
-    }
-    return a.jurisdiction.localeCompare(b.jurisdiction);
-  });
+  filtered.sort(moratoriumOrder);
 
   // Render table rows
   tbody.innerHTML = "";
@@ -2274,7 +2349,7 @@ function moratoriumPlace(m) {
 }
 // The date the directory sorts by, shown so the order is legible.
 function moratoriumDate(m) {
-  return m.enacted_date || m.effective_date || null;
+  return m.enacted_date || null;
 }
 
 
@@ -2287,6 +2362,10 @@ function renderMoratoriumStats(moratoriums) {
   const failed = moratoriums.filter((m) => effectiveStatus(m) === "failed");
   const lifted = moratoriums.filter((m) => effectiveStatus(m) === "lifted" || effectiveStatus(m) === "expired");
 
+  const gaps = document.getElementById("mor-date-gaps");
+  gaps.textContent = enacted.length
+    ? `Enacted excludes known endings. Of ${enacted.length} records, ${enacted.filter(m => !m.effective_date).length} lack an effective date and ${enacted.filter(m => !m.ends_on).length} lack a fixed end date here.`
+    : "";
   const statsList = document.getElementById("moratorium-stats");
   if (!statsList) return;
 
@@ -2326,17 +2405,16 @@ function renderMoratoriumStats(moratoriums) {
 const MOR_STATUS_LABELS = { enacted: "Enacted", proposed: "Proposed", failed: "Failed", lifted: "Lifted", expired: "Expired" };
 
 function _morRefDate(m) {
-  // Best available date for placing a record on the activity timeline.
-  // A lifted pause is plotted when it was lifted, the event its 'lifted'
-  // colour describes, not in its enactment quarter.
-  const s = (m.lifted_date && effectiveStatus(m) === "lifted" ? m.lifted_date : null) || m.enacted_date || m.effective_date || m.captured_at;
+  // Plot dated events only. A source check does not date a proposal or vote.
+  const status = effectiveStatus(m);
+  const s = status === "lifted" ? m.lifted_date : status === "expired" ? m.ends_on : m.enacted_date;
   if (!s) return null;
   const d = new Date(s);
   return isNaN(d.getTime()) ? null : d;
 }
 
 function _morQuarterKey(d) {
-  return d.getFullYear() * 4 + Math.floor(d.getMonth() / 3); // sortable integer
+  return d.getUTCFullYear() * 4 + Math.floor(d.getUTCMonth() / 3); // sortable integer
 }
 
 function _morQuarterLabel(key) {
@@ -2434,14 +2512,14 @@ function _morTimelineChart(moratoriums) {
     .join("");
 
   const toggle = MOR_TIMELINE_LEVELS.map(([lv, label]) => {
-    const n = moratoriums.filter((m) => _morMatchesLevel(m, lv)).length;
+    const n = moratoriums.filter((m) => _morMatchesLevel(m, lv) && _morRefDate(m)).length;
     const active = lv === level;
     return `<button type="button" class="mor-toggle-btn${active ? " is-active" : ""}" data-level="${lv}" aria-pressed="${active}">${escapeHtml(label)}<span class="mor-toggle-count">${n}</span></button>`;
   }).join("");
 
   return `<figure class="mor-chart mor-chart--timeline">
     <div class="mor-chart-head">
-      <figcaption class="mor-chart-title">The moratorium wave <span class="mor-chart-sub">by quarter, stacked by status · y-scale shared across levels</span></figcaption>
+      <figcaption class="mor-chart-title">Adoptions and endings by quarter <span class="mor-chart-sub">Ended pauses appear only in their ending quarter. ${moratoriums.filter(m => !_morRefDate(m)).length} undated records omitted.</span></figcaption>
       <div class="mor-toggle" role="group" aria-label="Filter the timeline by jurisdiction level">${toggle}</div>
     </div>
     <div class="mtl-plot" style="--plot-h:${PLOT_H}px" role="img" aria-label="Timeline of ${escapeHtml(MOR_LEVEL_LABEL[level])} data center moratorium activity by quarter, stacked by status">${colsHtml}</div>
@@ -2726,19 +2804,20 @@ function showMoratoriumDetail(m) {
 
   // Status badge
   const statusEl = document.getElementById("md-status");
-  statusEl.textContent = m.lifted_date ? `lifted ${formatAsOf(m.lifted_date)}` : effectiveStatus(m) === "expired" ? `expired ${formatAsOf(m.ends_on)}` : m.status;
-  statusEl.className = `badge badge-moratorium-status-${effectiveStatus(m)}`;
+  const status = effectiveStatus(m);
+  statusEl.textContent = status === "expired" ? `expired after ${formatAsOf(m.ends_on)}` : status;
+  statusEl.className = `badge badge-moratorium-status-${status}`;
 
   document.getElementById("md-duration").textContent = m.duration_description;
 
   // Core detail fields
-  document.getElementById("md-status-detail").textContent = effectiveStatus(m);
+  document.getElementById("md-status-detail").textContent = status;
   document.getElementById("md-enacted").textContent = m.enacted_date || (m.status === "enacted" ? "Not stated" : "Not enacted");
-  document.getElementById("md-duration-detail").textContent = m.duration_description;
+  const enacted = m.status === "enacted";
+  setMdKv("md-effective-dt", "md-effective", enacted ? m.effective_date || "Not stated" : null);
+  setMdKv("md-end-dt", "md-end", enacted ? m.ends_on || "No fixed date recorded" : null);
+  setMdKv("md-lifted-dt", "md-lifted", m.lifted_date);
   document.getElementById("md-threshold").textContent = m.power_threshold_mw ? `${m.power_threshold_mw} MW` : "See scope below";
-
-  // Effective date — show only when present and distinct from enacted_date
-  setMdKv("md-effective-dt", "md-effective", m.effective_date && m.effective_date !== m.enacted_date ? m.effective_date : null);
 
   // Reasons
   if (m.key_reasons && m.key_reasons.length > 0) {
@@ -3739,20 +3818,18 @@ function policySort(a, b) {
 // included. A moratorium keeps its own record type (thresholds, votes, lift
 // dates); here it is adapted to the policy row shape so one table, one set
 // of filters and one export cover both. `_m` is the original record.
-const MORATORIUM_POLICY_STATUS = { enacted: "in_effect", proposed: "proposed", failed: "failed" };
 const DIRECTORY_INSTRUMENTS = [...POLICY_INSTRUMENTS, "moratorium"];
 const DIRECTORY_INSTRUMENT_LABELS = { ...POLICY_INSTRUMENT_LABELS, moratorium: "Moratorium" };
 
 function moratoriumAsPolicyRow(m) {
-  const lifted = effectiveStatus(m) === "lifted" || effectiveStatus(m) === "expired";
   return {
     id: m.id,
     _kind: "moratorium",
     _m: m,
     title: m.bill_number ? `${moratoriumPlace(m)} moratorium (${m.bill_number})` : `${moratoriumPlace(m)} moratorium`,
     instrument: "moratorium",
-    // Lifted pauses match no status filter: they are neither in effect nor failed.
-    status: lifted ? effectiveStatus(m) : MORATORIUM_POLICY_STATUS[m.status] || m.status,
+    // Adoption alone cannot satisfy the policy directory's In effect filter.
+    status: effectiveStatus(m),
     scope: m.jurisdiction_type,
     jurisdiction: m.jurisdiction,
     state_code: m.state_code,
@@ -3776,10 +3853,9 @@ function directoryMoratoriumRows() {
 }
 
 function directoryStatusLabel(row) {
-  if (row._kind === "moratorium") return row.status === "lifted" ? "Lifted" : row.status === "expired" ? "Expired" : MORATORIUM_STATUS_LABEL[row._m.status] || row._m.status;
+  if (row._kind === "moratorium") return MOR_STATUS_LABELS[row.status] || row.status;
   return POLICY_STATUS_LABELS[row.status] || row.status;
 }
-const MORATORIUM_STATUS_LABEL = { enacted: "Enacted", proposed: "Proposed", failed: "Failed" };
 
 function directoryStatusBadge(row) {
   return row._kind === "moratorium"
@@ -3865,8 +3941,9 @@ function applyPolicyUrl() {
   const pid = params.get("policy");
   const pol = pid && (state.policies || []).find((x) => x.id === pid);
   if (pol) {
+    const visit = state.navGen;
     requestAnimationFrame(() => {
-      if (state.activeView === "policies") showPolicyDetail(pol);
+      if (state.navGen === visit && state.activeView === "policies") showPolicyDetail(pol);
     });
   }
 }
@@ -3905,7 +3982,8 @@ function populatePolicyFilters() {
   };
   fill("policy-instrument-filter", DIRECTORY_INSTRUMENTS, (k) => DIRECTORY_INSTRUMENT_LABELS[k],
     (k) => all.filter((p) => p.instrument === k).length);
-  fill("policy-status-filter", POLICY_STATUSES, (k) => POLICY_STATUS_LABELS[k],
+  fill("policy-status-filter", [...new Set([...POLICY_STATUSES, ...MOR_DISPLAY_STATUSES])],
+    (k) => POLICY_STATUS_LABELS[k] || MOR_STATUS_LABELS[k],
     (k) => all.filter((p) => p.status === k).length);
   fill("policy-scope-filter", POLICY_SCOPES, (k) => POLICY_SCOPE_LABELS[k],
     (k) => all.filter((p) => p.scope === k).length);
@@ -3979,6 +4057,9 @@ function refreshDirectoryWithMoratoriums() {
   const wanted = new URLSearchParams(window.location.search).get("p-instrument");
   const inst = document.getElementById("policy-instrument-filter");
   if (wanted === "moratorium" && inst && !inst.value) inst.value = "moratorium";
+  const wantedStatus = new URLSearchParams(window.location.search).get("p-status");
+  const status = document.getElementById("policy-status-filter");
+  if (MOR_DISPLAY_STATUSES.includes(wantedStatus) && status && !status.value) status.value = wantedStatus;
   renderMoratoriumCallout();
   renderPoliciesTable();
 }
@@ -4004,7 +4085,7 @@ function renderMoratoriumCallout() {
     const li = el("li");
     const a = el("a", null, moratoriumPlace(m));
     a.href = recordHref("moratorium", m.id);
-    li.append(a, ` · ${MORATORIUM_STATUS_LABEL[m.status] || m.status} ${formatAsOf(moratoriumDate(m))}`);
+    li.append(a, ` · Adopted ${formatAsOf(moratoriumDate(m))} · ${MOR_STATUS_LABELS[effectiveStatus(m)]}`);
     return li;
   }));
   box.hidden = false;
@@ -4136,7 +4217,7 @@ function renderAgreementCard(p, { compact = false } = {}) {
   ].filter(Boolean);
   const kind =
     p.instrument === "company_plan" ? "Company pledge" : "Agreement";
-  const value = p.value_usd
+  const value = p.value_usd != null
     ? `<p class="cba-value"><span class="cba-value-num">${escapeHtml(formatUsd(p.value_usd))}</span> stated in the source</p>`
     : "";
   // The full card lists all nine so readers can see what is missing; the
@@ -4178,18 +4259,17 @@ function renderAgreementCard(p, { compact = false } = {}) {
 function renderAgreementsView() {
   const all = agreementRecords();
   const deals = all.filter((p) => p.instrument === "benefit_agreement");
-  const signed = deals.filter((p) => p.status === "in_effect");
-  const stated = signed.filter((p) => p.value_usd);
-  const total = stated.reduce((a, p) => a + p.value_usd, 0);
+  const inEffect = deals.filter((p) => p.status === "in_effect");
+  const stated = all.filter((p) => p.value_usd != null);
 
   const stats = document.getElementById("cba-stats");
   if (stats) {
     const tiles = [
       [all.length, "Agreements and site pledges"],
-      [signed.length, "Signed"],
+      [inEffect.length, "Listed in effect"],
       [deals.filter((p) => p.status === "proposed").length, "Proposed"],
       [deals.filter((p) => p.status === "failed").length, "Rejected or withdrawn"],
-      [total ? formatUsd(total) : "N/A", `Stated value of ${stated.length} signed agreements`],
+      [stated.length, "With stated amounts"],
     ];
     stats.innerHTML = tiles
       .map(
@@ -4202,16 +4282,16 @@ function renderAgreementsView() {
       .join("");
   }
 
-  // Key provisions: how many reviewed signed agreements put each term in writing.
+  // Key provisions: how many reviewed agreement records put each term in writing.
   const prov = document.getElementById("cba-provisions");
   if (prov) {
-    const tagged = signed.filter((p) => p.agreement_features);
+    const tagged = inEffect.filter((p) => p.agreement_features);
     const rows = AGREEMENT_FEATURES.map((f) => ({
       label: AGREEMENT_FEATURE_LABELS[f],
       value: tagged.filter((p) => p.agreement_features.includes(f)).length,
     })).sort((x, y) => y.value - x.value);
     prov.innerHTML = tagged.length
-      ? `<p class="cba-prov-title">Key provisions <span class="muted">in ${tagged.length} signed agreements reviewed</span></p>
+      ? `<p class="cba-prov-title">Key provisions <span class="muted">in ${tagged.length} agreement records reviewed</span></p>
          <ul class="cba-prov-chips" role="list">${rows
            .map((r) => `<li class="cba-prov-chip"><span class="cba-prov-num">${r.value}</span> ${escapeHtml(r.label)}</li>`)
            .join("")}</ul>`
@@ -4237,7 +4317,7 @@ function renderAgreementsView() {
       li.append(btn);
       top.append(li);
     }
-    if (!strongest.length) top.innerHTML = "<li class='muted'>No signed agreements reviewed yet.</li>";
+    if (!strongest.length) top.innerHTML = "<li class='muted'>No agreement records reviewed yet.</li>";
   }
 
   // Directory, filtered.
@@ -4276,10 +4356,10 @@ function renderAgreementsView() {
     if (!shown.length) list.innerHTML = "<li class='muted'>Nothing matches these filters.</li>";
   }
 
-  // Terms: each feature, how many signed agreements have it, and which.
+  // Terms: each feature, how many agreement records have it, and which.
   const feats = document.getElementById("cba-features");
   if (feats) {
-    const tagged = signed.filter((p) => p.agreement_features);
+    const tagged = inEffect.filter((p) => p.agreement_features);
     feats.innerHTML = AGREEMENT_FEATURES.map((f) => {
       const withIt = tagged.filter((p) => p.agreement_features.includes(f));
       const names = withIt
@@ -4288,7 +4368,7 @@ function renderAgreementsView() {
       return `<li class="cba-feature">
         <h3 class="cba-feature-title">${escapeHtml(AGREEMENT_FEATURE_LABELS[f])}</h3>
         <p class="cba-feature-test">${escapeHtml(AGREEMENT_FEATURE_TESTS[f])}</p>
-        <p class="cba-feature-count">${withIt.length} of ${tagged.length} signed agreements</p>
+        <p class="cba-feature-count">${withIt.length} of ${tagged.length} agreement records</p>
         ${names ? `<ul class="cba-feature-who" role="list">${names}</ul>` : ""}
       </li>`;
     }).join("");
@@ -4661,8 +4741,9 @@ function renderPoliciesTable() {
   }
   for (const p of rows) {
     const tr = document.createElement("tr");
-    tr.className = `tariff-status-${p.status === "in_effect" ? "approved" : p.status === "failed" || p.status === "lifted" ? "rejected" : "proposed"}`;
-    if (p._kind === "moratorium") tr.classList.add("is-moratorium-row");
+    tr.className = p._kind === "moratorium"
+      ? `is-moratorium-row moratorium-status-${p.status}`
+      : `tariff-status-${p.status === "in_effect" ? "approved" : p.status === "failed" ? "rejected" : "proposed"}`;
     const cbf = p.community_benefits_framework
       ? ` <span class="badge badge-cbf" title="Requires, creates or is a community benefit agreement, fund or host payment">CBF</span>`
       : "";
@@ -5247,7 +5328,7 @@ function renderHome() {
   // its first area, Moratoriums.
   const cards = {
     pledge: [pl.signers, "signers"],
-    government: [mo.in_force, "moratoriums in force"],
+    government: [mo.in_force, "moratoriums listed as enacted"],
     sites: [t.sites, "sites recorded"],
     companies: [t.companies, "operators"],
     world: [t.international_countries, "countries plus EU rules"],
@@ -5264,7 +5345,7 @@ function renderHome() {
     pledge: fe.required ? `${fmt(fe.taken)} of ${fmt(fe.required)} BAAJA data-center actions taken` : "",
     government: join([
       po.in_effect != null && `${fmt(po.in_effect)} laws and orders in effect`,
-      ag.signed != null && `${fmt(ag.signed)} signed community agreements`,
+      ag.signed != null && `${fmt(ag.signed)} community agreements listed in effect`,
       pw.pending != null && `${fmt(pw.pending)} rate cases pending`,
       mo.last_90_days != null && `${fmt(mo.last_90_days)} moratoriums in the last 90 days`,
     ]),
@@ -5565,7 +5646,7 @@ const SUBTAB_GROUPS = {
   // Community agreements share the Policy view; pauses have their own directory.
   pol: ["principles", "latest", "rules"],
   ben: ["agreements", "plans", "compare"],
-  mor: ["directory", "map", "trends"],
+  mor: ["directory", "options", "map", "trends"],
   cba: ["strongest", "all", "features", "drafts", "evidence"],
   world: ["countries", "instruments", "sites"],
 };
@@ -6289,7 +6370,8 @@ function downloadMoratoriumsCSV() {
   const headers = ["id", "jurisdiction", "jurisdiction_type", "status", "enacted_date",
     "effective_date", "duration_description", "power_threshold_mw",
     "key_reasons", "bill_number", "sponsors", "enacted_by",
-    "legislative_votes", "failure_reason", "summary", "source_url", "captured_at"];
+    "legislative_votes", "failure_reason", "summary", "source_url", "captured_at",
+    "ends_on", "lifted_date", "policy_type", "state_code"];
   const rows = [headers.map(csvCell).join(",")];
   for (const m of list) {
     rows.push([
@@ -6300,6 +6382,7 @@ function downloadMoratoriumsCSV() {
       m.bill_number || "", m.sponsors ? m.sponsors.join("; ") : "",
       m.enacted_by || "", m.legislative_votes || m.city_council_vote || "",
       m.failure_reason || "", m.summary, String(m.source_url), m.captured_at,
+      m.ends_on || "", m.lifted_date || "", m.policy_type || "", m.state_code || "",
     ].map(csvCell).join(","));
   }
   _triggerDownload(rows.join("\r\n"), "moratoriums-TODAY.csv");
@@ -7803,13 +7886,7 @@ async function exportMoratoriumsToPDF() {
   const typeFilter = document.getElementById("moratorium-type-filter")?.value || "";
   const filtered = filteredMoratoriums();
 
-  // Sort: enacted (date desc) → proposed → failed, matching the on-screen table.
-  filtered.sort((a, b) => {
-    const order = { enacted: 0, proposed: 1, failed: 2, lifted: 3, expired: 4 };
-    if (order[effectiveStatus(a)] !== order[effectiveStatus(b)]) return order[effectiveStatus(a)] - order[effectiveStatus(b)];
-    if (a.enacted_date && b.enacted_date) return new Date(b.enacted_date) - new Date(a.enacted_date);
-    return a.jurisdiction.localeCompare(b.jurisdiction);
-  });
+  filtered.sort(moratoriumOrder);
 
   // ---- Aggregates for the summary page ----
   const count = (fn) => filtered.filter(fn).length;
@@ -7835,7 +7912,7 @@ async function exportMoratoriumsToPDF() {
 
   const today = new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
   const filterBits = [];
-  if (statusFilter) filterBits.push(`status: ${MOR_STATUS_LABELS[statusFilter] || statusFilter}`);
+  if (statusFilter) filterBits.push(document.getElementById("moratorium-status-filter").selectedOptions[0].textContent);
   if (typeFilter) filterBits.push(`level: ${jurLabels[typeFilter] || typeFilter}`);
   const filterNote = filterBits.length ? ` · filtered by ${filterBits.join(", ")}` : "";
 
@@ -7844,13 +7921,13 @@ async function exportMoratoriumsToPDF() {
     .map((m, i) => {
       const reasons = (m.key_reasons || []).map((r) => MORATORIUM_REASON_LABELS[r] || r).join(", ");
       const dur = escapeHtml(m.duration_description || "—");
-      const eff = m.enacted_date || m.effective_date || "—";
+      const adopted = m.enacted_date || "—";
       return `<tr class="${i % 2 ? "alt" : ""}">
         <td class="jur">${escapeHtml(m.jurisdiction)}${m.bill_number ? `<span class="billid">${escapeHtml(m.bill_number)}</span>` : ""}</td>
         <td>${escapeHtml(m.jurisdiction_type)}</td>
         <td>${_mpdfPill(effectiveStatus(m))}</td>
         <td>${dur}</td>
-        <td class="num">${escapeHtml(eff)}</td>
+        <td class="num">${escapeHtml(adopted)}</td>
         <td class="reasons">${escapeHtml(reasons || "—")}</td>
       </tr>`;
     })
@@ -7863,7 +7940,9 @@ async function exportMoratoriumsToPDF() {
       meta.push(`${escapeHtml(m.jurisdiction_type)}`);
       if (m.duration_description) meta.push(escapeHtml(m.duration_description));
       if (m.enacted_date) meta.push(`enacted ${escapeHtml(m.enacted_date)}`);
-      else if (m.effective_date) meta.push(`effective ${escapeHtml(m.effective_date)}`);
+      if (m.status === "enacted") meta.push(`effective date: ${escapeHtml(m.effective_date || "not stated")}`);
+      if (m.ends_on) meta.push(`scheduled end ${escapeHtml(m.ends_on)}`);
+      if (m.lifted_date) meta.push(`lifted ${escapeHtml(m.lifted_date)}`);
       if (m.power_threshold_mw) meta.push(`≥ ${m.power_threshold_mw} MW`);
       if (m.bill_number) meta.push(escapeHtml(m.bill_number));
       const vote = m.legislative_votes || m.city_council_vote;
@@ -7958,7 +8037,7 @@ async function exportMoratoriumsToPDF() {
 
     <h2 class="mpdf-h2">Directory</h2>
     <table class="mpdf-table">
-      <thead><tr><th>Jurisdiction</th><th>Level</th><th>Status</th><th>Duration</th><th>Effective</th><th>Concerns</th></tr></thead>
+      <thead><tr><th>Jurisdiction</th><th>Level</th><th>Status</th><th>Duration</th><th>Adopted</th><th>Concerns</th></tr></thead>
       <tbody>${tableRows}</tbody>
     </table>
 
@@ -8284,7 +8363,7 @@ function renderProjectCard(p) {
   const next = nextUpcoming(p);
 
   const moratoriumBadges = moratoriums
-    .map((m) => `<span class="badge badge-moratorium badge-moratorium-${effectiveStatus(m)}" title="Affected by ${m.jurisdiction} ${effectiveStatus(m)} moratorium">${escapeHtml(m.jurisdiction)}</span>`)
+    .map((m) => `<span class="badge badge-moratorium badge-moratorium-${effectiveStatus(m)}" title="${escapeAttr(m.jurisdiction)} moratorium (${effectiveStatus(m)}). Site coverage unverified.">${escapeHtml(m.jurisdiction)}</span>`)
     .join("");
 
   const figures = [
@@ -11306,7 +11385,7 @@ function intlPolicyCard(p, hTag = "h3") {
 function intlPauseCard(m, hTag = "h3") {
   const li = el("li", "cba-card world-record");
   li.dataset.id = m.id;
-  const status = m.lifted_date ? `Lifted ${formatAsOf(m.lifted_date)}` : effectiveStatus(m) === "expired" ? `Expired ${formatAsOf(m.ends_on)}` : m.status;
+  const status = effectiveStatus(m) === "lifted" ? `Lifted ${formatAsOf(m.lifted_date)}` : effectiveStatus(m) === "expired" ? `Expired ${formatAsOf(m.ends_on)}` : m.status;
   const head = el("header", "cba-head");
   head.append(
     el("span", `badge badge-moratorium-status-${effectiveStatus(m)}`, status),
@@ -11412,7 +11491,7 @@ function worldInstruments() {
 
 function worldStatusOf(x) {
   const s = x.r.status;
-  if (x.kind === "pause") return x.r.lifted_date || s === "failed" || effectiveStatus(x.r) === "expired" ? "ended" : s === "enacted" ? "in_effect" : s;
+  if (x.kind === "pause") return effectiveStatus(x.r) === "lifted" || s === "failed" || effectiveStatus(x.r) === "expired" ? "ended" : s === "enacted" ? "in_effect" : s;
   if (x.kind === "ratecase") return s === "pending" ? "proposed" : s === "approved" ? "in_effect" : "ended";
   return s === "failed" ? "ended" : s;
 }
@@ -11768,7 +11847,7 @@ function civicNormalize() {
       const source = raw.source_url || raw.dedicated_page_url || raw.result?.evidence?.source_url || '';
       const title = raw.title || raw.name || raw.tariff_name || [raw.jurisdiction, raw.office].filter(Boolean).join(' · ') || raw.jurisdiction;
       const r = { kind: actualKind, id: raw.id || raw.slug, country, region, source, title,
-        status: raw.lifted_date ? 'Lifted' : effectiveStatus(raw) === 'expired' ? 'Expired' : raw.status || raw.result?.status || '',
+        status: kind === 'moratorium' ? effectiveStatus(raw) : raw.status || raw.result?.status || '',
         place: [raw.city || raw.jurisdiction || raw.locality, STATE_NAMES[region] || region, country !== 'US' ? country : ''].filter(Boolean).join(' · '),
         date: raw.effective_date || raw.decided_date || raw.decision_date || raw.enacted_date || raw.date || raw.election_date || '', raw };
       r.key = `${r.kind}:${r.id}`;
@@ -11986,7 +12065,8 @@ function wireCivic() {
     if (!a || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const url = new URL(a.href, location.href);
     if (url.origin !== location.origin || url.pathname !== location.pathname || !url.hash) return;
-    if (!a.closest('.directory-menu, .civic-presets, #civic-search-panel, #civic-compare-tray, #subpane-ben-compare, #ben-plans, #view-updates, .home-feed')) return;
+    if (a.closest(".policy-options") && a.getAttribute("href")?.startsWith("#")) url.search = "";
+    if (!a.closest('.policy-options, .directory-menu, .civic-presets, #civic-search-panel, #civic-compare-tray, #subpane-ben-compare, #ben-plans, #view-updates, .home-feed')) return;
     event.preventDefault(); a.closest('details.directory-menu')?.removeAttribute('open'); history.pushState(null, '', url); routeFromLocation(); window.scrollTo(0, 0);
   });
 }

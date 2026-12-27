@@ -199,16 +199,16 @@
       "enacted_date": "2026-06-08",
       "effective_date": null,
       "duration_months": null,
-      "duration_description": "Original 150 days, through November 5, 2026; extended by unanimous council vote on October 26, 2026 until October 18, 2027, while city staff draft new data center regulations.",
+      "duration_description": "By October 18, 2027, or earlier if Council approves new rules. The original 150 days ran through November 5, 2026. The extension ordinance took effect on adoption October 26, 2026. The extended term began November 6.",
       "power_threshold_mw": null,
       "key_reasons": [
         "energy",
         "water",
         "noise"
       ],
-      "summary": "The Charlotte City Council unanimously approved a 150-day moratorium on new data centers on June 8, 2026, described in coverage as the largest US city to pause data-center development, running through November 5, 2026. Already-approved projects are exempt. A city staff study submitted September 1, 2026 found data-center impacts vary widely by facility type, site layout and climate; the Transportation, Planning and Development Committee then recommended the full council extend the pause by up to nine months (to roughly August 2027) to allow more time on air-pollution monitoring, noise limits and community input, and the full council later set a public hearing for October 12, 2026 before its vote (GovTech, Sept. 29). Reports differ on the length: WFAE and WSOC describe up to nine months, GovTech an additional 11 months through Oct. 11, 2027. Status: enacted (original 150-day pause). Update (Oct 2026): on October 12, 2026 the council heard public comment from residents who want the ban extended and union workers who want it lifted on a proposal to extend it by up to 11 months; WUNC/WFAE reports most council members maintained their decision to vote to extend. On October 26, 2026 the council voted unanimously to extend the moratorium by 11 months, until October 18, 2027 (WFAE, Oct. 27, 2026). Earlier reports of Oct. 11, 2027 and nine months were previews; the adopted date is Oct. 18, 2027.",
-      "source_url": "https://www.wfae.org/politics/2026-06-08/charlotte-city-council-approves-150-day-data-center-moratorium",
-      "source_title": "Charlotte City Council approves 150-day data center moratorium (WFAE)",
+      "summary": "The Charlotte City Council unanimously approved a 150-day moratorium on new data centers on June 8, 2026, described in coverage as the largest US city to pause data-center development, running through November 5, 2026. Already-approved projects are exempt. A city staff study submitted September 1, 2026 found data-center impacts vary widely by facility type, site layout and climate; the Transportation, Planning and Development Committee then recommended the full council extend the pause by up to nine months (to roughly August 2027) to allow more time on air-pollution monitoring, noise limits and community input, and the full council later set a public hearing for October 12, 2026 before its vote (GovTech, Sept. 29). Reports differ on the length: WFAE and WSOC describe up to nine months, GovTech an additional 11 months through Oct. 11, 2027. Status: enacted (original 150-day pause). Update (Oct 2026): on October 12, 2026 the council heard public comment from residents who want the ban extended and union workers who want it lifted on a proposal to extend it by up to 11 months; WUNC/WFAE reports most council members maintained their decision to vote to extend. On October 26, 2026 the council voted unanimously to extend the moratorium by 11 months, until October 18, 2027 (WFAE, Oct. 27, 2026). The ordinance covers acceptance, processing and approval of applications in Charlotte and its extraterritorial jurisdiction. Section 1 excludes qualifying internal facilities that do not offer processing as a primary service to off-site users, as well as statutory exemptions. Sections 1 and 2 set October 18 as the latest end, despite an October 1 reference in the city FAQ.",
+      "source_url": "https://ww.charmeck.org/docs/Sustainability%20and%20Resilience/Data%20Centers/Ordinance-Data-Centers-Moratorium-Extension.pdf",
+      "source_title": "Charlotte City Council — File 15-26877, extension ordinance, §§1–2 and 6 (October 26, 2026)",
       "bill_number": null,
       "sponsors": null,
       "key_stakeholders": null,
@@ -219,6 +219,10 @@
       "captured_at": "2026-11-07",
       "state_code": "NC",
       "resources": [
+        {
+          "url": "https://www.wfae.org/politics/2026-06-08/charlotte-city-council-approves-150-day-data-center-moratorium",
+          "title": "Charlotte City Council approves 150-day data center moratorium (WFAE)"
+        },
         {
           "url": "https://www.wfae.org/2026-09-08/charlotte-could-extend-data-center-moratorium",
           "title": "WFAE — Charlotte could extend data center moratorium by nine months (Sept. 8, 2026)"
@@ -238,8 +242,14 @@
         {
           "url": "https://www.wfae.org/energy-environment/2026-10-27/charlotte-extends-its-data-center-moratorium-for-11-more-months",
           "title": "WFAE — Charlotte extends its data center moratorium for 11 more months (Oct. 27, 2026)"
+        },
+        {
+          "url": "https://www.charlottenc.gov/City-News/Data-Centers-Moratorium-FAQs",
+          "title": "City of Charlotte — Data center FAQ, including prior approvals and extension vote"
         }
-      ]
+      ],
+      "ends_on": "2027-10-18",
+      "policy_type": "Extension ordinance"
     },
     {
       "id": "chesterfield-county-sc-2026-05",
@@ -1952,9 +1962,9 @@
         "energy",
         "transparency"
       ],
-      "summary": "The Responsible Data Center Development Act (S10642/A11560, Chapter 595 of 2026), signed December 23, 2026 and effective immediately, bars the Department of Environmental Conservation from issuing permits or other approvals to data centers with peak demand of 20 MW or more for one year. Renewals and modifications of existing permits are exempt, as are data centers that began construction on or before the effective date. Executive Order 62 is a separate pause for data centers of 50 MW or more. Governor Hochul also announced amendments agreed with legislative leaders. They would move the pause to data centers of 36 MW or more and run it until six months after the state finishes its environmental review, which the administration describes as through 2027. Those changes need a further bill, expected in January 2027, and are not law.",
-      "source_url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
-      "source_title": "New York State Assembly — A11560 (same as S10642): actions, memo and bill text",
+      "summary": "The Responsible Data Center Development Act (S10642/A11560, Chapter 595 of 2026), signed December 23, 2026 and effective immediately, bars the Department of Environmental Conservation from issuing permits or other approvals to data centers with peak demand of 20 MW or more for one year. Modifications, renewals, reissuances and recertifications of prior approvals are exempt, as are data centers that began construction on or before the effective date. A separate hearing requirement calls for at least one in-person hearing in a host community at least three months before issuance, with at least 30 days’ notice covering projected energy, water, wastewater and incentives. Executive Order 62 is a separate pause for data centers of 50 MW or more. Governor Hochul also announced amendments agreed with legislative leaders. They would move the pause to data centers of 36 MW or more and run it until six months after the state finishes its environmental review, which the administration describes as through 2027. Those changes need a further bill, expected in January 2027, and are not law.",
+      "source_url": "https://www.nysenate.gov/legislation/bills/2025/A11560",
+      "source_title": "New York State Senate — A11560, chapter 595, actions, §§31-0101 to 31-0105 and §12",
       "captured_at": "2026-12-25",
       "bill_number": "S10642/A11560",
       "sponsors": [
@@ -1962,6 +1972,10 @@
         "Assemblymember Didi Barrett"
       ],
       "resources": [
+        {
+          "url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+          "title": "New York State Assembly — A11560 (same as S10642): actions, memo and bill text"
+        },
         {
           "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
           "title": "Governor Hochul — Signs Nation's Strongest Data Center Protections into Law (December 24, 2026)"
@@ -1973,10 +1987,6 @@
         {
           "url": "https://www.nysenate.gov/legislation/bills/2025/S10642",
           "title": "New York Senate Bill S10642 (Full Text)"
-        },
-        {
-          "url": "https://www.nysenate.gov/legislation/bills/2025/A11560",
-          "title": "New York Assembly Bill A11560 (Full Text)"
         }
       ],
       "state_code": "NY",
@@ -3341,21 +3351,29 @@
       "enacted_date": "2026-06-02",
       "effective_date": "2026-06-02",
       "duration_months": 6,
-      "duration_description": "Up to 6 months. Ended Nov 10, 2026, when commissioners unanimously adopted Land Use Code rules limiting data centers to 50 kilowatts.",
+      "duration_description": "Ended November 10, 2026 when zoning rules took effect. Originally up to six months.",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency",
         "energy"
       ],
-      "summary": "Boulder County commissioners unanimously declared a moratorium of up to 6 months at their June 2, 2026 business meeting, pausing new land-use applications for both data centers and detention facilities in unincorporated Boulder County while staff draft Land Use Code amendments specific to each. On Tuesday, Nov. 10, 2026, commissioners unanimously voted to restrict data centers to 50 kilowatts, ending the moratorium (KUNC).",
-      "source_url": "https://bouldercounty.gov/news/data-centers-and-detention-centers-commissioners-declare-moratorium/",
-      "source_title": "Boulder County, CO — Data Centers and Detention Centers: Commissioners Declare Moratorium",
+      "summary": "Boulder County commissioners unanimously declared a moratorium of up to 6 months at their June 2, 2026 business meeting, pausing new land-use applications for both data centers and detention facilities in unincorporated Boulder County while staff draft Land Use Code amendments specific to each. On November 10, 2026 the commissioners unanimously approved new rules, effective that day. In unincorporated Boulder County the data center definition caps IT energy load at 50 kW. Only Light Industrial and General Industrial districts qualify, with Limited Impact Special Review. Incidental server rooms supporting a permitted principal use remain allowed.",
+      "source_url": "https://bouldercounty.gov/news/data-centers-and-detention-centers-land-use-code-updates/",
+      "source_title": "Boulder County — Land Use Code updates and end of temporary moratorium (November 10, 2026)",
       "captured_at": "2026-12-02",
       "lifted_date": "2026-11-10",
       "resources": [
         {
+          "url": "https://bouldercounty.gov/news/data-centers-and-detention-centers-commissioners-declare-moratorium/",
+          "title": "Boulder County, CO — Data Centers and Detention Centers: Commissioners Declare Moratorium"
+        },
+        {
           "url": "https://www.kunc.org/news/2026-11-12/boulder-county-commissioners-ban-large-scale-data-centers-only-allowing-50-kilowatts-or-less",
           "title": "KUNC — Boulder County Commissioners ban large-scale data centers, only allowing 50 kilowatts or less (Nov. 12, 2026)"
+        },
+        {
+          "url": "https://bouldercounty.gov/property-and-land/land-use/planning/land-use-code-update/dc-26-0003/",
+          "title": "Boulder County — DC-26-0003, June 2 effective date and land use proceedings"
         }
       ]
     },
@@ -3614,14 +3632,14 @@
       "enacted_date": null,
       "effective_date": null,
       "duration_months": 3,
-      "duration_description": "90 days if adopted",
+      "duration_description": "90 days if adopted. Tentative vote February 23, 2027. An extension would require a separate vote.",
       "power_threshold_mw": null,
       "key_reasons": [
         "water",
         "noise",
         "equity"
       ],
-      "summary": "Fort Worth’s August 11, 2026 resolution began the legal process for a 90-day moratorium; it did not enact a pause. The city scheduled the commission report and first public hearing for November 10, 2026; as of November 11 its page lists a second public hearing and first reading on January 12, 2027 and a supermajority adoption vote tentatively February 23, 2027 (its FAQ still says February 16). No outcome of the November 10 hearing was found. Supermajority approval is required; vested, approved and already-submitted zoning projects are excluded.",
+      "summary": "On August 11, 2026, Fort Worth began the moratorium process and adopted an application requirement. The city confirms that it held the first public hearing November 10. Its tentative schedule lists a second hearing and first reading January 12, 2027 and a supermajority adoption vote February 23. Only adoption would start the 90 days. The advisory commission cannot approve projects or set rules. The city excludes vested projects, approved projects and projects with zoning applications already submitted.",
       "source_url": "https://www.fortworthtexas.gov/departments/city-manager/datacenters",
       "source_title": "City of Fort Worth — Data Centers: current moratorium process and hearing schedule",
       "resources": [
@@ -3640,7 +3658,8 @@
       ],
       "city_council_vote": "Unanimous (moratorium process); 10-1 (infrastructure committee)",
       "session": "2026",
-      "captured_at": "2026-11-11"
+      "captured_at": "2026-12-27",
+      "policy_type": "Proposed ordinance"
     },
     {
       "id": "greensboro-nc-2026-08",
@@ -6922,7 +6941,7 @@
       "state_code": "ME",
       "status": "enacted",
       "duration_months": 6,
-      "duration_description": "180 days. Ended Nov 4, 2026, when the Town Council unanimously voted to repeal it after approving zoning changes that prohibit data centers in all zoning districts.",
+      "duration_description": "Repeal vote November 4, 2026 (WMTW). Original term of 180 days. The council confirms a town-wide zoning prohibition. The separate effective date of repeal is unverified.",
       "key_reasons": [],
       "summary": "The Scarborough Town Council passed a 180-day moratorium on data centers on Wednesday, June 3, 2026, pausing data center construction in the town. The vote count was not stated in the source. On Wednesday, Nov. 4, 2026, the council unanimously approved zoning changes that prohibit data centers in all zoning districts and voted to repeal the temporary moratorium, which town officials said would no longer be necessary (WMTW).",
       "source_url": "https://wgme.com/newsletter-daily/scarborough-town-council-to-vote-on-proposed-data-center-moratorium",
@@ -6933,6 +6952,10 @@
       "enacted_date": "2026-06-03",
       "lifted_date": "2026-11-04",
       "resources": [
+        {
+          "url": "https://www.scarboroughmaine.org/government/town-council/council-outlook/default/~board/town-council-corner/post/2026-town-council-year-in-review-1794949523579",
+          "title": "Scarborough Town Council — 2026 year in review, Data Centers"
+        },
         {
           "url": "https://www.wmtw.com/article/scarborough-town-council-bans-data-centers/74339290",
           "title": "WMTW — Scarborough Town Council unanimously approves ban on data centers (Nov. 4, 2026)"
@@ -7298,7 +7321,7 @@
       "effective_date": "2026-10-20",
       "captured_at": "2026-12-18",
       "enacted_by": "City Council",
-      "duration_description": "45 days initially; on December 1, 2026 the City Council extended it (the city's page does not state the length or new expiration date).",
+      "duration_description": "Extended December 1, 2026. The city confirms the vote but gives no new end date on its project page. Original term of 45 days.",
       "key_reasons": [
         "energy",
         "water",
@@ -9719,7 +9742,8 @@
           "url": "https://www.aacounty.org/county-council/legislation/bill-no-63-26",
           "title": "Anne Arundel County Council — Bill No. 63-26, schedule and final vote"
         }
-      ]
+      ],
+      "effective_date": "2026-11-26"
     },
     {
       "id": "howard-county-md-2026-06",

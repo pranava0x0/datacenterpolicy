@@ -662,9 +662,12 @@ def _write_coverage(payloads, *, pretty: bool) -> int:
 HOME_LATEST_MAX = 12
 HOME_LATEST_PER_TYPE = 4  # so a burst of one record type can't fill the feed
 def moratorium_in_force(m, today: date) -> bool:
-    """Mirror of effectiveStatus() in docs/app.js: enacted, not lifted, and
-    not past its curated ends_on (expired)."""
-    return (m.status == "enacted" and not m.lifted_date
+    """Legacy Home key. Enacted without a recorded ending as of today.
+
+    This cohort does not establish present enforceability or an effective date.
+    Mirror effectiveStatus in docs/app.js and never extrapolate from months.
+    """
+    return (m.status == "enacted" and not (m.lifted_date and m.lifted_date <= today)
             and not (m.ends_on and m.ends_on < today))
 
 
@@ -749,7 +752,7 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
         "policies": sum(p.scope != "company" for p in policies),
         "policies_in_effect": sum(p.status == "in_effect" and p.scope != "company" for p in policies),
         "agreements": sum(_is_agreement(p) for p in policies),
-        # Same cohort as the Benefits tab's "Signed agreements" tile
+        # Same cohort as the Benefits tab's "Listed in effect" tile
         # (agreementRecords → benefit_agreement → in_effect), so Home and the
         # tab can never disagree (#72: Home said 19, the tab said 18).
         "agreements_signed": sum(
@@ -929,7 +932,7 @@ def _build_toplines(payloads, today: date, upcoming: list[dict]) -> dict:
     """`upcoming` is the full date-sorted list, not Home's capped one.
 
     The five questions Home answers before anything else: where the pledge
-    stands, how many moratoriums are in force, what communities have won,
+    stands, which pauses have no recorded ending, what communities have negotiated,
     what regulators decide next, and how much policy is in effect. Each
     count uses the same rule as the tab it links to."""
     projects = payloads["projects"].projects
@@ -1211,12 +1214,12 @@ SITE_URL = "https://pranava0x0.github.io/datacenterpolicy/"
 # derives the expected set from app.js VIEWS).
 VIEW_GUIDE = {
     "overview": ("Overview", "Search records and places, the top lines for each topic, latest actions and dated upcoming decisions."),
-    "benefits": ("Community agreements", "Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs."),
+    "benefits": ("Community agreements", "Agreement terms and site pledges, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs."),
     "updates": ("Updates", "Dated actions and material changes to published records."),
     "elections": ("Elections", "Incoming and prior officeholders' data-center policies, proposed changes, and local ballot measures."),
     "ratepayer": ("Pledge and BAAJA", "Two sub-tabs. Ratepayer Pledge: the White House Ratepayer Protection Pledge (its five commitments, quoted; every signatory; a per-site scorecard). BAAJA: the Bipartisan American Affordability and Jobs Act of 2026, its data-center deadlines for FERC, EIA and DOE, and which have been taken."),
     "policies": ("Laws and orders", "Federal, state and local laws, bills, executive orders, regulations and rules, by topic."),
-    "moratoriums": ("Moratoriums", "Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends."),
+    "moratoriums": ("Moratoriums", "Proposals, enactments and endings, with a searchable directory, policy options, map and trends. Enacted counts exclude recorded endings and do not verify current applicability."),
     "tariffs": ("Tariffs and rate cases", "Large-load electricity tariff terms, source documents and related rate cases."),
     "comparison": ("Company actions", "What each operator has published about jobs, tax, energy, water, grants, infrastructure, education and engagement, with quotes, and company-wide community plans."),
     "explorer": ("Sites", "Individual data-center sites on a map, with status, claims, community responses and a dated timeline."),
@@ -1239,7 +1242,7 @@ def _write_agent_files(payloads, *, today: date) -> None:
         "",
         f"Last refreshed {today.isoformat()}. Record counts: {home['sites']} sites, "
         f"{home['companies']} companies, {home['moratoriums']} moratoriums ({home['moratoriums_enacted']} enacted), "
-        f"{home['policies']} policies, {home['agreements']} benefit agreements, {home['tariffs']} tariffs, "
+        f"{home['policies']} policies, {home['agreements']} agreement and site pledge records, {home['tariffs']} tariffs, "
         f"{home['rate_cases']} rate cases, {home['pledge_organizations']} pledge signatories, "
         f"{home['international_records']} international records across {home['international_countries']} countries.",
         "",
