@@ -17494,6 +17494,555 @@
           ]
         }
       }
+    },
+    {
+      "id": "springhill-township-pa-data-center-ordinances-2026",
+      "title": "Springhill Township data center and fossil fuel power facility ordinances",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Springhill Township, PA",
+      "state_code": "PA",
+      "identifier": null,
+      "date": "2026-09-17",
+      "benefit_themes": [
+        "engagement"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "The three members of the Springhill Township Board of Supervisors unanimously approved a pair of ordinances restricting data centers and associated fossil fuel power facilities during a Thursday night meeting"
+      ],
+      "summary": "Springhill Township in Fayette County adopted two ordinances on September 17, 2026 that restrict data centers and associated fossil fuel power facilities. They followed a pause on applications. The township had received no data center application. The report does not state the adopted setback or noise figures.",
+      "source_url": "https://www.heraldstandard.com/news/local_news/2026/sep/19/springhill-township-adopts-data-center-power-generation-ordinances/",
+      "source_title": "Herald-Standard — Springhill Township adopts data center, power generation ordinances",
+      "captured_at": "2026-12-27",
+      "related_moratorium_id": "springhill-township-pa-2026-09",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "The three members of the Springhill Township Board of Supervisors unanimously approved a pair of ordinances restricting data centers and associated fossil fuel power facilities during a Thursday night meeting",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.heraldstandard.com/news/local_news/2026/sep/19/springhill-township-adopts-data-center-power-generation-ordinances/",
+              "title": "Herald-Standard — Springhill Township adopts data center, power generation ordinances",
+              "quote": "The three members of the Springhill Township Board of Supervisors unanimously approved a pair of ordinances restricting data centers and associated fossil fuel power facilities during a Thursday night meeting",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "penn-township-butler-pa-data-center-ordinance-2026",
+      "title": "Penn Township data center zoning ordinance",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Penn Township, Butler County, PA",
+      "state_code": "PA",
+      "identifier": null,
+      "date": "2026-10-13",
+      "benefit_themes": [
+        "engagement",
+        "water"
+      ],
+      "principles": [
+        "local_control",
+        "water"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "data centers are only allowed as a conditional use in the I-L, or limited industrial, zoning district",
+        "The ordinance also requires data center properties keep noise levels below 65 decibels during the day or 55 decibels at night."
+      ],
+      "summary": "Penn Township supervisors adopted an ordinance on October 13, 2026 that allows data centers only as a conditional use in the limited industrial district. The Butler Eagle reports that developers must connect to public water and sewer, meet day and night noise limits, and submit impact studies. No data center had been proposed.",
+      "source_url": "https://www.butlereagle.com/20261013/penn-township-adopts-ordinance-restricting-data-center-development/",
+      "source_title": "Butler Eagle — Penn Township adopts ordinance restricting data center development",
+      "captured_at": "2026-12-27",
+      "resources": [
+        {
+          "url": "https://www.post-gazette.com/business/2026/10/16/misty-hollow-data-center-connoquenessing-forward/stories/202610150064",
+          "title": "Pittsburgh Post-Gazette — Penn Township zoning amendment, Oct. 13"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "data centers are only allowed as a conditional use in the I-L, or limited industrial, zoning district",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.butlereagle.com/20261013/penn-township-adopts-ordinance-restricting-data-center-development/",
+              "title": "Butler Eagle — Penn Township adopts ordinance restricting data center development",
+              "quote": "data centers are only allowed as a conditional use in the I-L, or limited industrial, zoning district",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "The ordinance also requires data center properties keep noise levels below 65 decibels during the day or 55 decibels at night.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.butlereagle.com/20261013/penn-township-adopts-ordinance-restricting-data-center-development/",
+              "title": "Butler Eagle — Penn Township adopts ordinance restricting data center development",
+              "quote": "The ordinance also requires data center properties keep noise levels below 65 decibels during the day or 55 decibels at night.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "upper-burrell-township-pa-data-center-ordinance-2026",
+      "title": "Upper Burrell Township data center ordinance",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Upper Burrell Township, PA",
+      "state_code": "PA",
+      "identifier": null,
+      "date": "2026-10-22",
+      "benefit_themes": [
+        "engagement",
+        "energy",
+        "water"
+      ],
+      "principles": [
+        "local_control",
+        "new_power",
+        "community_benefits"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "It requires new or expanded data center buildings be at least 1,000 feet from homes.",
+        "The law mandates using a closed loop system for water-based cooling, and caps back-up diesel generator use to 120 hours per year, per generator.",
+        "Data centers in the township must provide their own source of power.",
+        "the ordinance requires a community benefit agreement between a developer and the township"
+      ],
+      "summary": "Upper Burrell Township supervisors in Westmoreland County unanimously adopted a data center ordinance on October 22, 2026, before a six-month pause expired on November 2. It sets a 1,000-foot distance from homes, noise limits, closed-loop cooling and on-site power. It requires a community benefit agreement but, a resident noted, does not define what the agreement must contain. TECfusions already operates a data center in the township.",
+      "source_url": "https://www.wesanews.org/development-transportation/2026-10-22/upper-burrell-township-puts-limits-on-data-centers-with-new-ordinance",
+      "source_title": "WESA — Upper Burrell Township puts limits on data centers with new ordinance",
+      "captured_at": "2026-12-27",
+      "resources": [
+        {
+          "url": "https://upperburrelltwp.com/proposed-data-center-ordinance/",
+          "title": "Upper Burrell Township — draft ordinance, revised September 18, 2026"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "It requires new or expanded data center buildings be at least 1,000 feet from homes.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.wesanews.org/development-transportation/2026-10-22/upper-burrell-township-puts-limits-on-data-centers-with-new-ordinance",
+              "title": "WESA — Upper Burrell Township puts limits on data centers with new ordinance",
+              "quote": "It requires new or expanded data center buildings be at least 1,000 feet from homes.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "The law mandates using a closed loop system for water-based cooling, and caps back-up diesel generator use to 120 hours per year, per generator.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.wesanews.org/development-transportation/2026-10-22/upper-burrell-township-puts-limits-on-data-centers-with-new-ordinance",
+              "title": "WESA — Upper Burrell Township puts limits on data centers with new ordinance",
+              "quote": "The law mandates using a closed loop system for water-based cooling, and caps back-up diesel generator use to 120 hours per year, per generator.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "Data centers in the township must provide their own source of power.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.wesanews.org/development-transportation/2026-10-22/upper-burrell-township-puts-limits-on-data-centers-with-new-ordinance",
+              "title": "WESA — Upper Burrell Township puts limits on data centers with new ordinance",
+              "quote": "Data centers in the township must provide their own source of power.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "the ordinance requires a community benefit agreement between a developer and the township",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.wesanews.org/development-transportation/2026-10-22/upper-burrell-township-puts-limits-on-data-centers-with-new-ordinance",
+              "title": "WESA — Upper Burrell Township puts limits on data centers with new ordinance",
+              "quote": "the ordinance requires a community benefit agreement between a developer and the township",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "harford-county-md-data-center-ban-2026",
+      "title": "Harford County prohibition on data centers (Bill 26-011)",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Harford County, MD",
+      "state_code": "MD",
+      "identifier": "Bill 26-011",
+      "date": "2026-06-10",
+      "benefit_themes": [
+        "engagement"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Harford County Executive Bob Cassilly on Wednesday signed Bill 26-011, which the County Council passed unanimously Tuesday night after holding a public hearing on legislation that bans data center development."
+      ],
+      "summary": "Harford County bans data center development. The County Council passed Bill 26-011 unanimously on June 9, 2026 and County Executive Bob Cassilly signed it on June 10. This is a permanent prohibition, not a pause; it was the first such ban by a Maryland county.",
+      "source_url": "https://www.wbaltv.com/article/harford-county-data-center-ban-passes-first-in-maryland/71550610",
+      "source_title": "WBAL — Harford County bans data center development after unanimous vote",
+      "captured_at": "2026-12-27",
+      "resources": [
+        {
+          "url": "https://foxbaltimore.com/news/local/harford-county-data-center-ban-maryland-ai-council-court-law",
+          "title": "FOX45 — Harford County becomes first Maryland county to ban data centers"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Harford County Executive Bob Cassilly on Wednesday signed Bill 26-011, which the County Council passed unanimously Tuesday night after holding a public hearing on legislation that bans data center development.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.wbaltv.com/article/harford-county-data-center-ban-passes-first-in-maryland/71550610",
+              "title": "WBAL — Harford County bans data center development after unanimous vote",
+              "quote": "Harford County Executive Bob Cassilly on Wednesday signed Bill 26-011, which the County Council passed unanimously Tuesday night after holding a public hearing on legislation that bans data center development.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "kenilworth-nj-coreweave-cba-2026",
+      "instrument": "benefit_agreement",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Kenilworth, NJ",
+      "state_code": "NJ",
+      "company_slugs": [
+        "coreweave"
+      ],
+      "counterparties": [
+        "Borough of Kenilworth",
+        "CW Grosbeaks Nest Urban Renewal LLC"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "A contribution of $3,200,000 to be used for Borough Hall and Police Headquarters improvements, to be made within 210 days of execution of this Agreement.",
+        "A contribution of $1,800,000 to be used for the Recreation Center at DiMario Park, to be made within 120 days of execution of this Agreement.",
+        "$10,000,000 to be used for K-12 educational programing",
+        "Electricity procured for the Project buildings shall be entirely derived from Clean Energy sources.",
+        "The Redeveloper covenants and agrees that its cooling systems will not be utilizing the municipal water supply or groundwater for continuous operation after its initial start-up."
+      ],
+      "related_project_ids": [
+        "coreweave-kenilworth-nj"
+      ],
+      "captured_at": "2026-12-27",
+      "title": "Kenilworth, NJ — CoreWeave community benefits agreement",
+      "identifier": "Resolution 26-270",
+      "date": "2026-12-02",
+      "benefit_themes": [
+        "community_grants",
+        "energy",
+        "water",
+        "education"
+      ],
+      "principles": [
+        "community_benefits",
+        "water",
+        "pay_own_way"
+      ],
+      "summary": "Kenilworth's council approved a community benefits agreement in December 2026 with the developer of CoreWeave's data center on the former Merck campus. It provides $5.75 million for borough buildings and a recreation center, plus $906,860 toward fire apparatus. A further $20 million over 10 years, half of it for K-12 programs, depends on approval of later buildings and on continued tax agreements. It also sets noise limits, clean-electricity and cooling-water terms, and service under a separate data center ratepayer class. The terms quoted are from the draft in the council's December 2 packet; the signed copy was not found.",
+      "source_url": "https://www.kenilworthborough.com/AgendaCenter/ViewFile/Agenda/_12022026-324",
+      "source_title": "Borough of Kenilworth — Council agenda packet, December 2, 2026 (Resolution 26-270 and draft agreement)",
+      "agreement_features": [
+        "dollar_commitment",
+        "water_limit",
+        "ratepayer_protection"
+      ],
+      "resources": [
+        {
+          "url": "https://www.coreweave.com/blog/building-a-stronger-kenilworth-together",
+          "title": "CoreWeave — Building a stronger Kenilworth together (Dec. 24, 2026)"
+        },
+        {
+          "url": "https://binje.com/tom-columns/in-kenilworth-coreweave-gets-its-pilot-after-a-night-of-misinformation-and-a-bit-of-mayhem/",
+          "title": "BINJE — In Kenilworth, CoreWeave gets its PILOT (Dec. 17, 2026)"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "A contribution of $3,200,000 to be used for Borough Hall and Police Headquarters improvements, to be made within 210 days of execution of this Agreement.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.kenilworthborough.com/AgendaCenter/ViewFile/Agenda/_12022026-324",
+              "title": "Borough of Kenilworth — Council agenda packet, December 2, 2026 (Resolution 26-270 and draft agreement)",
+              "quote": "A contribution of $3,200,000 to be used for Borough Hall and Police Headquarters improvements, to be made within 210 days of execution of this Agreement.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "A contribution of $1,800,000 to be used for the Recreation Center at DiMario Park, to be made within 120 days of execution of this Agreement.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.kenilworthborough.com/AgendaCenter/ViewFile/Agenda/_12022026-324",
+              "title": "Borough of Kenilworth — Council agenda packet, December 2, 2026 (Resolution 26-270 and draft agreement)",
+              "quote": "A contribution of $1,800,000 to be used for the Recreation Center at DiMario Park, to be made within 120 days of execution of this Agreement.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "$10,000,000 to be used for K-12 educational programing",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.kenilworthborough.com/AgendaCenter/ViewFile/Agenda/_12022026-324",
+              "title": "Borough of Kenilworth — Council agenda packet, December 2, 2026 (Resolution 26-270 and draft agreement)",
+              "quote": "$10,000,000 to be used for K-12 educational programing",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "Electricity procured for the Project buildings shall be entirely derived from Clean Energy sources.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.kenilworthborough.com/AgendaCenter/ViewFile/Agenda/_12022026-324",
+              "title": "Borough of Kenilworth — Council agenda packet, December 2, 2026 (Resolution 26-270 and draft agreement)",
+              "quote": "Electricity procured for the Project buildings shall be entirely derived from Clean Energy sources.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[4]": {
+          "value": "The Redeveloper covenants and agrees that its cooling systems will not be utilizing the municipal water supply or groundwater for continuous operation after its initial start-up.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.kenilworthborough.com/AgendaCenter/ViewFile/Agenda/_12022026-324",
+              "title": "Borough of Kenilworth — Council agenda packet, December 2, 2026 (Resolution 26-270 and draft agreement)",
+              "quote": "The Redeveloper covenants and agrees that its cooling systems will not be utilizing the municipal water supply or groundwater for continuous operation after its initial start-up.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "kenilworth-nj-coreweave-pilot-2026",
+      "instrument": "benefit_agreement",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Kenilworth, NJ",
+      "state_code": "NJ",
+      "company_slugs": [
+        "coreweave"
+      ],
+      "counterparties": [
+        "Borough of Kenilworth",
+        "CW Grosbeaks Nest Urban Renewal LLC"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "term of 30 years upon the Project’s substantial completion pursuant to the Annual Service Charges"
+      ],
+      "related_project_ids": [
+        "coreweave-kenilworth-nj"
+      ],
+      "captured_at": "2026-12-27",
+      "title": "Kenilworth, NJ — CoreWeave 30-year payment in lieu of taxes agreement",
+      "identifier": "Ordinance 2026-16",
+      "date": "2026-12-16",
+      "benefit_themes": [
+        "tax_revenue"
+      ],
+      "principles": [
+        "incentive_terms"
+      ],
+      "summary": "Kenilworth's council approved a 30-year tax exemption agreement for CoreWeave's Building 11 data center on December 16, 2026, with five votes in favor and one abstention. The developer pays an annual service charge instead of property tax on the improvements: for the first 10 years, the greater of 10% of the entity's annual gross revenue or a square-footage amount, rising in stages afterward. BINJE reports about $2.7 million a year for the borough. The terms are from the draft in the council's packet.",
+      "source_url": "https://www.kenilworthborough.com/AgendaCenter/ViewFile/Agenda/_12162026-325",
+      "source_title": "Borough of Kenilworth — Council agenda packet, December 16, 2026 (Ordinance 2026-16 and draft financial agreement)",
+      "resources": [
+        {
+          "url": "https://binje.com/tom-columns/in-kenilworth-coreweave-gets-its-pilot-after-a-night-of-misinformation-and-a-bit-of-mayhem/",
+          "title": "BINJE — In Kenilworth, CoreWeave gets its PILOT (Dec. 17, 2026)"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "term of 30 years upon the Project’s substantial completion pursuant to the Annual Service Charges",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.kenilworthborough.com/AgendaCenter/ViewFile/Agenda/_12162026-325",
+              "title": "Borough of Kenilworth — Council agenda packet, December 16, 2026 (Ordinance 2026-16 and draft financial agreement)",
+              "quote": "term of 30 years upon the Project’s substantial completion pursuant to the Annual Service Charges",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }

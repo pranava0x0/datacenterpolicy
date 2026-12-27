@@ -2904,6 +2904,28 @@
       "source_url": "https://fox56.com/data-centers/kline-township-planning-commission-recommends-conditions-for-amazon-data-center",
       "source_title": "FOX56 — Kline Township Planning Commission recommends conditions for Amazon Data Center",
       "single_source": true
+    },
+    {
+      "id": "resp-coreweave-kenilworth-council-pilot-2026-12",
+      "project_id": "coreweave-kenilworth-nj",
+      "date": "2026-12-16",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "The Kenilworth borough council approved a 30-year payment-in-lieu-of-taxes agreement for CoreWeave's data center, five in favor with one abstention, two weeks after approving a community benefits agreement.",
+      "source_url": "https://binje.com/tom-columns/in-kenilworth-coreweave-gets-its-pilot-after-a-night-of-misinformation-and-a-bit-of-mayhem/",
+      "source_title": "BINJE — In Kenilworth, CoreWeave gets its PILOT (Dec. 17, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-coreweave-kenilworth-residents-pilot-2026-12",
+      "project_id": "coreweave-kenilworth-nj",
+      "date": "2026-12-16",
+      "stance": "negative",
+      "constituency": "residents",
+      "summary": "About 100 people, perhaps a third from neighboring towns, opposed the tax agreement at the council's public hearing; 18 spoke for about an hour, asking members to vote no or delay the vote for more study.",
+      "source_url": "https://binje.com/tom-columns/in-kenilworth-coreweave-gets-its-pilot-after-a-night-of-misinformation-and-a-bit-of-mayhem/",
+      "source_title": "BINJE — In Kenilworth, CoreWeave gets its PILOT (Dec. 17, 2026)",
+      "single_source": true
     }
   ]
 }

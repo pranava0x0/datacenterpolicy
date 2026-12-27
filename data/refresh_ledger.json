@@ -85,8 +85,8 @@
         "reason": "Québec R-4333-2026: Régie docket (French) still 'En cours'; hearing part 2 ran Dec 7-18 (A-0056 calendar), HQD argumentation B-0131 filed Dec 15, transcripts through Dec 17; no merits decision or decision date. No English source found this run (CBC 403). Unblock with an English report of the decision or of a deliberation date; French-only finding is a lead per the English-sources rule."
       },
       "last_check": {
-        "date": "2026-12-26",
-        "summary": "R-4333-2026: Dec 26 search finds no decision; last English coverage is Dec 17 (Google's argument). Record unchanged; Jan 12 follow-up stands."
+        "date": "2026-12-27",
+        "summary": "R-4333-2026: Dec 27 search finds no decision; last English coverage is mid-December. Record unchanged; Jan 12 follow-up stands."
       },
       "follow_ups": [
         {
@@ -246,8 +246,8 @@
       "summary": "Re-fetched city page (live, no $ figure); sourced up-to-$4M/yr and 35-90 jobs to Inside Indiana Business; no 2026 NIPSCO update found; notes appended"
     },
     "site:coreweave-kenilworth-nj": {
-      "last_reviewed": "2026-10-31",
-      "summary": "Searched for news since May 2026; only Apr-May coverage (already recorded) fetchable; no verified new permits/votes. Unchanged."
+      "last_reviewed": "2026-12-27",
+      "summary": "Checked approvals, status, news. Added the Dec 2026 community benefits agreement and 30-year PILOT, two claims, two responses. Still under construction, opening 2027. re-nj.com source blocks scripts."
     },
     "site:coreweave-lancaster-pa": {
       "last_reviewed": "2026-10-31",
@@ -438,10 +438,8 @@
       "summary": "Re-fetched Microsoft Source feature: confirms operating since October (2025); added a verbatim water claim (initial fill = 20 homes' annual use). No Microsoft figure for MW, investment or jobs; no new local news found. Acreage 615 still unverified."
     },
     "site:microsoft-gainesville-va": {
-      "blocked": {
-        "date": "2026-12-13",
-        "reason": "Dec 13: InsideNoVa source_url and VA DEQ notice (Calendar/Event/5119/59) both 403 to scripts and WebFetch; search found no USACE permit decision or county action since Sept 22, only aggregators. Unblock: a readable USACE Norfolk notice/decision or Prince William County page."
-      }
+      "last_reviewed": "2026-12-27",
+      "summary": "Checked status, permits, news and links. No Army Corps decision found; Microsoft's own site update added as project page, with two claims."
     },
     "site:microsoft-heath-oh": {
       "last_reviewed": "2026-11-13",
@@ -640,8 +638,8 @@
     },
     "state:AR": {
       "last_check": {
-        "date": "2026-10-21",
-        "summary": "Little Rock 18-month pause failed Aug 4 (added)"
+        "date": "2026-12-27",
+        "summary": "Carroll County extended its moratorium to June 2029 (KY3, Dec 19)."
       }
     },
     "state:AZ": {
@@ -710,8 +708,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-26",
-        "summary": "Archuleta: Dec 26 search finds no extension, lapse notice or permanent rule; record unchanged, Jan 6 follow-up stands. Added Adams County's nine-month moratorium (Dec 15)."
+        "date": "2026-12-27",
+        "summary": "Archuleta: Dec 27 search finds no extension, lapse notice or permanent rule; record unchanged, Jan 6 follow-up stands."
       },
       "blocked": {
         "date": "2026-12-22",
@@ -778,8 +776,8 @@
     },
     "state:IL": {
       "last_check": {
-        "date": "2026-11-27",
-        "summary": "Bloomington: extension (Nov 23, 24 months) already recorded; no ordinance text with exact end date found Nov 27"
+        "date": "2026-12-27",
+        "summary": "Champaign city one-year moratorium (Dec 15) added."
       }
     },
     "state:IN": {
@@ -817,13 +815,17 @@
     },
     "state:MD": {
       "last_check": {
-        "date": "2026-12-25",
-        "summary": "Calvert County: commissioners voted Dec 15, 2026 to extend the moratorium to two years, through Aug 28, 2028 (county page); record updated. Text Amendment 26-31 (ban in every zone) pending."
+        "date": "2026-12-27",
+        "summary": "Added six county moratoriums (Anne Arundel, Howard, Carroll, Queen Anne's, Caroline, Talbot) and Harford's ban. Other MD records not re-checked."
       },
       "follow_ups": [
         {
           "due": "2027-01-27",
           "what": "Calvert County MD: Text Amendment 26-31 (data centers prohibited in every zoning district): planning commission recommendation or commissioners' vote?"
+        },
+        {
+          "due": "2027-01-27",
+          "what": "St. Mary's County MD: outcome of the Jan 26 hearing on a data center moratorium?"
         }
       ]
     },
@@ -849,8 +851,8 @@
     },
     "state:MI": {
       "last_check": {
-        "date": "2026-12-17",
-        "summary": "2026-12-17: Orion Twp extended its moratorium six months to June 15, 2027 (Lake Orion Review, Dec 9); record updated. That article says the original resolution was adopted June 15, not June 17; enacted_date left unchanged pending the township's minutes."
+        "date": "2026-12-27",
+        "summary": "Barry County one-year moratorium (Dec 8) added."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Marshall lead (no source found), Michigan Public Nov 10. Added Romulus 180-day moratorium (Nov 9). Leads: Saginaw Township ordinance (Policy candidate), Benson statewide moratorium call. michigan-state-2026-06 recently captured, left.",
@@ -883,8 +885,8 @@
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-12-26",
-        "summary": "Jackson County: Dec 26 search finds nothing after the Oct 1 KCTV5 story. Record unchanged; Jan 5 follow-up stands."
+        "date": "2026-12-27",
+        "summary": "Jackson County: Dec 27 search finds no December extension or lapse report. Record unchanged; Jan 5 follow-up stands."
       },
       "follow_ups": [
         {
@@ -919,6 +921,12 @@
       "last_check": {
         "date": "2026-12-16",
         "summary": "Butler County: Dec 2 2026 BOS minutes record a 6-0 vote (Krafka abstaining) extending the land development moratorium six months or until comp plan and zoning are adopted; duration_months 9->15."
+      }
+    },
+    "state:NJ": {
+      "last_check": {
+        "date": "2026-12-27",
+        "summary": "Newark one-year moratorium (Dec 16) added."
       }
     },
     "state:NM": {
@@ -1017,9 +1025,15 @@
     },
     "state:PA": {
       "last_check": {
-        "date": "2026-11-18",
-        "summary": "PA PUC postponed the Nov 17 large-load cost-allocation technical conference (Secretarial Letter Oct 28, M-2026-3065062) pending PJM/FERC action; no new date. Next: Jan 28, 2027 public meeting."
-      }
+        "date": "2026-12-27",
+        "summary": "Added Springhill, Penn Township (Butler) and Upper Burrell ordinances; Springhill's interim pause closed Sept 17. Philadelphia record looks false (see backlog)."
+      },
+      "follow_ups": [
+        {
+          "due": "2027-01-04",
+          "what": "Conewago Township (York): was the data center ordinance adopted before the moratorium ended Jan 3, 2027?"
+        }
+      ]
     },
     "state:SC": {
       "last_check": {

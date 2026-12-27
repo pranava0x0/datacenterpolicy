@@ -14950,6 +14950,146 @@
           ]
         }
       }
+    },
+    {
+      "id": "microsoft-gainesville-treatment-infrastructure-2026",
+      "company_slug": "microsoft",
+      "theme": "infrastructure",
+      "statement": "Microsoft is funding and providing technical support to relocate and modernize the treatment infrastructure so cleanup can continue as property plans advance.",
+      "source_url": "https://local.microsoft.com/blog/environmental-planning-update-for-proposed-wellington-datacenter-site/",
+      "source_title": "Microsoft Local — Responsible development in Prince William County (Sept. 17, 2026)",
+      "captured_at": "2026-12-27",
+      "published_at": "2026-09-17",
+      "project_id": "microsoft-gainesville-va",
+      "field_evidence": {
+        "statement": {
+          "value": "Microsoft is funding and providing technical support to relocate and modernize the treatment infrastructure so cleanup can continue as property plans advance.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://local.microsoft.com/blog/environmental-planning-update-for-proposed-wellington-datacenter-site/",
+              "title": "Microsoft Local — Responsible development in Prince William County (Sept. 17, 2026)",
+              "quote": "Microsoft is funding and providing technical support to relocate and modernize the treatment infrastructure so cleanup can continue as property plans advance.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "microsoft-gainesville-wetlands-2026",
+      "company_slug": "microsoft",
+      "theme": "water",
+      "statement": "As plans are developed, Microsoft’s approach will be to avoid and minimize impacts on wetlands, waterways, and other natural resources.",
+      "source_url": "https://local.microsoft.com/blog/environmental-planning-update-for-proposed-wellington-datacenter-site/",
+      "source_title": "Microsoft Local — Responsible development in Prince William County (Sept. 17, 2026)",
+      "captured_at": "2026-12-27",
+      "published_at": "2026-09-17",
+      "project_id": "microsoft-gainesville-va",
+      "field_evidence": {
+        "statement": {
+          "value": "As plans are developed, Microsoft’s approach will be to avoid and minimize impacts on wetlands, waterways, and other natural resources.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://local.microsoft.com/blog/environmental-planning-update-for-proposed-wellington-datacenter-site/",
+              "title": "Microsoft Local — Responsible development in Prince William County (Sept. 17, 2026)",
+              "quote": "As plans are developed, Microsoft’s approach will be to avoid and minimize impacts on wetlands, waterways, and other natural resources.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "coreweave-kenilworth-tax-payments-2026",
+      "company_slug": "coreweave",
+      "theme": "tax_revenue",
+      "statement": "Under our financial agreement, we expect to make approximately $29 million in tax-equivalent payments over the first 10 full years of operation.",
+      "source_url": "https://www.coreweave.com/blog/building-a-stronger-kenilworth-together",
+      "source_title": "CoreWeave — Building a stronger Kenilworth together (Dec. 24, 2026)",
+      "captured_at": "2026-12-27",
+      "published_at": "2026-12-24",
+      "project_id": "coreweave-kenilworth-nj",
+      "field_evidence": {
+        "statement": {
+          "value": "Under our financial agreement, we expect to make approximately $29 million in tax-equivalent payments over the first 10 full years of operation.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.coreweave.com/blog/building-a-stronger-kenilworth-together",
+              "title": "CoreWeave — Building a stronger Kenilworth together (Dec. 24, 2026)",
+              "quote": "Under our financial agreement, we expect to make approximately $29 million in tax-equivalent payments over the first 10 full years of operation.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "coreweave-kenilworth-conditional-contributions-2026",
+      "company_slug": "coreweave",
+      "theme": "community_grants",
+      "statement": "If future phases receive the required approvals and remain covered by a qualifying financial agreement, we would contribute $1 million a year for K-12 education and $1 million a year for local public and nonprofit programs.",
+      "source_url": "https://www.coreweave.com/blog/building-a-stronger-kenilworth-together",
+      "source_title": "CoreWeave — Building a stronger Kenilworth together (Dec. 24, 2026)",
+      "captured_at": "2026-12-27",
+      "published_at": "2026-12-24",
+      "project_id": "coreweave-kenilworth-nj",
+      "field_evidence": {
+        "statement": {
+          "value": "If future phases receive the required approvals and remain covered by a qualifying financial agreement, we would contribute $1 million a year for K-12 education and $1 million a year for local public and nonprofit programs.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-27",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.coreweave.com/blog/building-a-stronger-kenilworth-together",
+              "title": "CoreWeave — Building a stronger Kenilworth together (Dec. 24, 2026)",
+              "quote": "If future phases receive the required approvals and remain covered by a qualifying financial agreement, we would contribute $1 million a year for K-12 education and $1 million a year for local public and nonprofit programs.",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }
