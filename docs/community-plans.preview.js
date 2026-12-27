@@ -121,5 +121,195 @@ function renderEvidence(root) {
       <p>We link to the dashboard rather than copying its map, imagery or records. No redistribution license or independent facility-level audit was verified for this integration.</p></details>`;
 }
 
-return {renderPlans, renderEvidence};
+// Reading guide for existing tracker records. Each cell describes the cited
+// instrument alone. A missing record is never a delivery or compliance grade.
+const PROOF_SOURCES = {
+  cba: SOURCES.jupiter.url,
+  ledger: "https://www.donaana.gov/about_us/economic_development_projects.php",
+  pa: "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+  pledge: "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+  district: "https://www.effinghamschools.com/post-details/~board/district-homepage-news/post/openai-announces-48-million-grant-to-cover-effingham-county-student-meals-under-project-camellia",
+  county: "https://www.effinghamcounty.org/902/Project-Camellia-OpenAI-Data-Center",
+  psc: "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222325/103476",
+};
+
+function cite(source, label, page) {
+  const url = PROOF_SOURCES[source] + (page ? `#page=${page}` : "");
+  return { url, label };
+}
+
+function proofLinks(sources) {
+  return sources.map(({ url, label }) => `<a href="${esc(url)}">${esc(label)}</a>`).join(" · ");
+}
+
+const PROOF_STEPS = {
+  pledge: "Promise", signed: "Signed", duty: "Duty", paid: "Paid", outcome: "Outcome",
+};
+const PROOF_CASES = {
+  jupiter: {
+    label: "Jupiter", level: "local", title: "Project Jupiter · Doña Ana County, NM",
+    record: "#policy/dona-ana-county-nm-project-jupiter-cba-2025",
+    pledge: ["$1.5m", "Who benefits?",
+      "The county community fund designates $1.5 million for the first phase of a Boys and Girls Club in Las Cruces. The separate $4 million workforce commitment has a different purpose.",
+      cite("cba", "Exhibit B · p. 10", 10)],
+    signed: ["CBA", "Who signed?",
+      "On Nov 12, 2025, Doña Ana County, four Red Chiles companies and Yucca Growth Infrastructure executed the community benefits agreement. It names residents as beneficiaries. The county holds the remedies described here.",
+      cite("cba", "Parties · p. 1", 1), cite("cba", "Signatures · pp. 5–7", 5)],
+    duty: ["County", "What can the county enforce?",
+      "The companies owe the county the scheduled payments. After notice and a chance to cure, the county’s remedies run through the leases. It can also seek unpaid Exhibit B sums under a separate guaranty. The companies can terminate if all abandon the incentives by Dec 31, 2026.",
+      cite("cba", "§§I–III · pp. 2–3", 2), cite("cba", "Payment schedule", 10)],
+    paid: ["$1.5m", "What reached the county?",
+      "The county reports $1.5 million paid Jan 6, 2026 for the Boys and Girls Club. It lists $4 million for workforce education as due Dec 31, 2026. No bank reconciliation reviewed.",
+      cite("ledger", "County payment table"), cite("cba", "Exhibit B · p. 10", 10)],
+    outcome: ["Gap", "Did the club open?",
+      "The county records a payment for construction. To establish delivery, check a completion certificate and opening date. To measure access, compare enrollment and waitlists before and after opening. Neither result appears in the payment table.",
+      cite("ledger", "County payment table")],
+    option: ["Remedies and financial backing",
+      "Jupiter ties county remedies to leases and identifies a guarantor for unpaid amounts.",
+      "Publish the guaranty, covered sums, claim deadline and responsible official. A guarantee can cover a missed transfer while leaving construction delays outside its scope.",
+      cite("cba", "§III · pp. 2–3", 2)],
+  },
+  kline: {
+    label: "Kline", level: "local", title: "Amazon · Kline Township, PA",
+    record: "#policy/kline-township-pa-amazon-cba-2026",
+    pledge: ["Cap", "What does the ceiling mean?",
+      "The township approved up to $12.5 million on Nov 9, 2026. The attached terms tie $5.5 million to the development agreement and seven $1 million installments to separate buildings. A building that never opens may never trigger its installment.",
+      cite("pa", "Order ¶Z · p. 6", 6), cite("pa", "Schedule · p. 50", 50), cite("pa", "Contingencies · p. 44", 44)],
+    signed: ["Blank", "Which document is signed?",
+      "Amazon and Pennsylvania signed the Dec 4, 2026 consent order. Paragraph Z explicitly calls the attached township agreement unsigned. Its signature lines are blank. A dated township counterpart would establish execution.",
+      cite("pa", "¶Z · p. 6", 6), cite("pa", "State signatures · pp. 37–38", 37), cite("pa", "Township · p. 48", 48)],
+    duty: ["If signed", "Who could act on a missed payment?",
+      "Under the unsigned copy, the township could enforce an undisputed missed payment after written notice and 30 days without cure. Section 8 allows termination for nondevelopment. The state’s signed reporting duties are separate.",
+      cite("pa", "Township §§7–8 · p. 44", 44), cite("pa", "State ¶7 · pp. 24–25", 24)],
+    paid: ["Gap", "Was escrow funded?",
+      "The attached terms allow 60 days from execution of the second amended and restated development agreement for the initial deposit. Late account creation can shift the deadline. Look for the signed trigger, bank deposit and release ledger separately. None is established by the schedule.",
+      cite("pa", "Township §§3–5 · pp. 42–43", 42)],
+    outcome: ["Gap", "What must be verified?",
+      "The signed state order requires a third-party-verified report by May 1, 2031 on material performance changes, including any added costs to other ratepayers. That future report cannot establish household impacts today.",
+      cite("pa", "State ¶7(b) · pp. 24–25", 24), cite("pa", "State enforcement · pp. 28–29", 28)],
+    option: ["Milestones and escrow",
+      "Kline’s unsigned terms allow 60 days after each temporary occupancy certificate for a $1 million installment. Escrow releases are restricted to public purposes.",
+      "Compare up-front funding with per-building deposits. Early funding can cover early costs. Later deposits depend on buildout. Publish the trigger date, account balance and permitted withdrawals.",
+      cite("pa", "§§3–5 · p. 43", 43), cite("pa", "Schedule · p. 50", 50)],
+  },
+  meals: {
+    label: "Meals", level: "local", title: "Project Camellia · Effingham County, GA",
+    record: "#policy/effingham-county-ga-openai-camellia-community-benefits-2026",
+    pledge: ["$80m", "What did OpenAI announce?",
+      "On July 22, 2026, OpenAI announced $80 million over the project’s life, separate from taxes and software credits. Effingham County places the school meal grant inside that commitment. Counting both would double count the grant.",
+      cite("pledge", "Company announcement"), cite("county", "County overview")],
+    signed: ["Gap", "What did the district sign?",
+      "The school district announced support for breakfast and lunch from Sept 8 in the 2026–27 school year. The announcement does not show signed grant terms. Check the award, amendments and authorized signatures.",
+      cite("district", "District · Sept 2, 2026")],
+    duty: ["Pledge", "Who can require an audit?",
+      "OpenAI promised an annual public audit by an independent firm. Its announcement gives no grant enforcement procedure. Check who appoints the auditor, when findings are due and who can require corrections.",
+      cite("pledge", "Company · commitment 4")],
+    paid: ["Conflict", "How large was the meal grant?",
+      "The district announced $4.8 million on Sept 2, 2026. The county lists $4.3 million for the same school year. Neither figure is a verified transfer. Check the final grant and district cash receipts before using either figure.",
+      cite("district", "School district"), cite("county", "County overview")],
+    outcome: ["Gap", "What changed for families?",
+      "Check monthly breakfasts and lunches served against the same months a year earlier. Separate students already receiving free meals from those previously paying. Meal counts alone cannot measure family savings.",
+      cite("district", "District program scope")],
+    option: ["Reporting and independent checks",
+      "The sponsor promises annual audits. The county and school district give different grant amounts.",
+      "Pair a quarterly receipt ledger with an independent annual reconciliation. Publish corrections and participation by prior eligibility group. Annual review alone can leave errors unresolved during the school year.",
+      cite("pledge", "Audit pledge"), cite("district", "District"), cite("county", "County")],
+  },
+  power: {
+    label: "Power", level: "state", title: "Georgia Power · Docket 44280",
+    record: "#tariff/georgia-power-large-load-rules",
+    pledge: ["Rule", "Who is protected?",
+      "The commission directs Georgia Power to protect existing customers from costs of adding large loads of at least 100 MW on one tract or contiguous tracts. This is a utility rule. It offers no specific household credit.",
+      cite("psc", "Order · pp. 4–5", 4)],
+    signed: ["Order", "What did the regulator sign?",
+      "The commission voted April 15, 2025 and signed the order April 17. The order requires filing executed contracts. An individual customer’s signed contract and negotiated minimum bill need separate evidence.",
+      cite("psc", "Order · p. 5", 5)],
+    duty: ["PSC", "Who reviews the bill?",
+      "Georgia Power must submit qualifying contracts at least 30 days before signing. Commission staff may object to an insufficient minimum bill. The utility must update model inputs at least annually and provide staff the updated model.",
+      cite("psc", "Review and updates · pp. 4–5", 4)],
+    paid: ["Gap", "Did the customer pay?",
+      "A minimum bill can require payment for unused capacity. The order shows neither an invoice nor collections. Match a customer’s contract to billed minimums, amounts collected and any outstanding balance.",
+      cite("psc", "Minimum bill · p. 4", 4)],
+    outcome: ["Gap", "Did other bills fall?",
+      "The order specifies safeguards. Measuring a household effect requires actual project costs, collections and the resulting residential rate allocation compared with a no-project baseline. No household savings are established here.",
+      cite("psc", "Cost protection · p. 5", 5)],
+    option: ["Who bears incremental costs?",
+      "Georgia requires annual model updates and allows staff to question minimum bills.",
+      "Compare the minimum bill with an annual reconciliation of project-specific upgrades and collections. Separate shared upgrades, identify who bears shortfalls and show residential rates with and without the project. Results depend on that baseline.",
+      cite("psc", "Order · pp. 4–5", 4)],
+  },
+};
+
+function saveCaseBrief(id) {
+  const c = PROOF_CASES[id];
+  const lines = [c.title, "Community benefit evidence · Reviewed Dec 27, 2026",
+    "Missing evidence in these sources leaves the question open."];
+  const refs = new Map();
+  for (const [key, step] of Object.entries(PROOF_STEPS)) {
+    const [, question, finding, ...sources] = c[key];
+    for (const ref of sources) refs.set(ref.url, ref.label);
+    lines.push("", step + " · " + question, finding);
+  }
+  const [title, example, choice, ...sources] = c.option;
+  for (const ref of sources) refs.set(ref.url, ref.label);
+  lines.push("", title, example, "Illustrative option · " + choice, "", "Primary sources");
+  for (const [url, label] of refs) lines.push(label, url);
+  const link = document.createElement("a");
+  link.download = `community-benefits-${id}.txt`;
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], {type: "text/plain;charset=utf-8"}));
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+
+function renderProof(root, level, selection, onSelect, showAll) {
+  const cases = Object.entries(PROOF_CASES).filter(([, c]) => !level || c.level === level);
+  if (!cases.length) {
+    root.innerHTML = '<p>No federal case in this comparison. <button class="linkish" type="button">Show all levels</button></p>';
+    root.querySelector("button").onclick = showAll;
+    return;
+  }
+  const steps = Object.entries(PROOF_STEPS);
+  root.innerHTML = `<div class="proof-layout">
+    <table aria-label="Community benefit evidence ladder">
+      <thead><tr><th scope="col">Evidence</th>${cases.map(([, c]) =>
+        `<th scope="col" title="${c.title}">${c.label}</th>`).join("")}</tr></thead>
+      <tbody>${steps.map(([step, label]) => `<tr><th scope="row">${label}</th>${cases.map(([id, c]) =>
+        `<td><button type="button" data-proof="${id}.${step}" aria-label="${c.label}, ${label}, ${c[step][0]}" aria-controls="proof-reading">${c[step][0] === "Gap" ? "—" : c[step][0]}</button></td>`).join("")}</tr>`).join("")}</tbody>
+    </table>
+    <div>
+      <div id="proof-reading" aria-live="polite" aria-atomic="true"></div>
+      <button id="proof-save" class="linkish" type="button">Save case brief</button>
+      <details id="proof-options"><summary>Policy choices</summary>
+        <p>Illustrative options for discussion. Local authority and contract terms vary.</p>
+        ${cases.map(([, { option: [title, example, choice, ...sources] }]) =>
+          `<details><summary>${title}</summary><p>${example} ${proofLinks(sources)}</p><p><b>Option</b> · ${choice}</p></details>`).join("")}
+      </details>
+    </div>
+  </div>`;
+  const buttons = [...root.querySelectorAll("[data-proof]")];
+  function read(button) {
+    for (const cell of buttons) cell.setAttribute("aria-pressed", String(cell === button));
+    const [id, step] = button.dataset.proof.split(".");
+    const c = PROOF_CASES[id];
+    const [, question, finding, ...sources] = c[step];
+    root.querySelector("#proof-reading").innerHTML = `
+      <h3>${question}</h3>
+      <p class="proof-place">${c.title}</p>
+      <p>${finding}</p>
+      <p class="proof-links">${proofLinks(sources)} · <a href="${c.record}">Tracker record</a></p>`;
+    root.querySelector("#proof-save").onclick = () => saveCaseBrief(id);
+  }
+  for (const button of buttons) button.onclick = () => {
+    read(button);
+    onSelect(button.dataset.proof);
+  };
+  const current = buttons.find(b => b.dataset.proof === selection)
+    || buttons.find(b => b.dataset.proof === "jupiter.paid") || buttons[0];
+  read(current);
+  if (selection && current.dataset.proof !== selection) onSelect(current.dataset.proof);
+}
+
+return {renderPlans, renderEvidence, renderProof};
 })();

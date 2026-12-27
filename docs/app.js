@@ -901,6 +901,7 @@ function rerenderGovView() {
   try {
     if (v === "moratoriums" && state.moratoriums) renderMoratoriumsView();
     else if (v === "policies" && state.policies) renderPoliciesTable();
+    else if (v === "benefits" && benefitsPane() === "proof") loadPlanningGuide("proof");
     else if (v === "benefits" && state.policies) renderAgreementsView();
     else if (v === "tariffs") { if (state.tariffs) renderTariffsTable(); if (state.rateCases) renderRateCases(); }
     else if (v === "elections") _electionsView?.setLevel?.(state.govLevel);
@@ -1230,6 +1231,10 @@ function _routeFromLocation(boot) {
   if (recordLink) {
     openRecordRoute(recordLink[1], recordLink[2]);
   } else if (sub) {
+    if (sub.group === "ben" && sub.key === "proof") {
+      _activeSubtab.ben = "proof";
+      state.proofCell = params.get("check");
+    }
     if (sub.agreement === "drafts") {
       state.draftKind = params.get("p-draft") === "state" ? "state" : "county";
       const select = document.getElementById("draft-plan-kind");
@@ -5645,7 +5650,7 @@ const SUBTAB_GROUPS = {
   tar: ["tariffs", "ratecases", "elements"],
   // Community agreements share the Policy view; pauses have their own directory.
   pol: ["principles", "latest", "rules"],
-  ben: ["agreements", "plans", "compare"],
+  ben: ["agreements", "proof", "plans", "compare"],
   mor: ["directory", "options", "map", "trends"],
   cba: ["strongest", "all", "features", "drafts", "evidence"],
   world: ["countries", "instruments", "sites"],
@@ -5771,10 +5776,10 @@ let _planningGuideRetries = 0;
 const _planningGuidesRendered = new Set();
 function loadPlanningGuide(key) {
   if (_planningGuidesRendered.has(key)) return;
-  const root = document.getElementById(`subpane-cba-${key}`);
+  const root = document.getElementById(key === "proof" ? "proof-body" : `subpane-cba-${key}`);
   if (!_planningGuidePromise) {
     // Browsers cache a failed module fetch by URL; a new URL permits retry.
-    const path = _planningGuideRetries ? `./community-plans.js?v=20261128b&retry=${_planningGuideRetries}` : "./community-plans.js?v=20261128b";
+    const path = "./community-plans.js?v=20261227" + (_planningGuideRetries ? `&retry=${_planningGuideRetries}` : "");
     _planningGuidePromise = loadViewModule(() => import(path), path, "__PLANNING_GUIDE__").catch((err) => {
       _planningGuidePromise = null;
       _planningGuideRetries += 1;
@@ -5783,6 +5788,14 @@ function loadPlanningGuide(key) {
   }
   _planningGuidePromise.then((guide) => {
     if (_planningGuidesRendered.has(key)) return;
+    if (key === "proof") {
+      if (state.activeView !== "benefits" || benefitsPane() !== "proof") return;
+      guide.renderProof(root, state.govLevel, state.proofCell, (cell) => {
+        state.proofCell = cell;
+        writeBenefitsUrl();
+      }, () => setGovLevel(""));
+      return;
+    }
     if (key === "drafts") guide.renderPlans(root, state.draftKind, (kind) => {
       state.draftKind = kind;
       writeBenefitsUrl();
@@ -5863,6 +5876,7 @@ function writeBenefitsUrl() {
     if (cba === "drafts" && state.draftKind === "state") params.set("p-draft", "state");
   } else {
     hash += "/" + key;
+    if (key === "proof" && state.proofCell) params.set("check", state.proofCell);
     if (key === "compare" && civic.selected.length) params.set("records", civic.selected.join(","));
   }
   const qs = params.toString();
@@ -5875,6 +5889,12 @@ function wireBenefitsRetry() {
 
 function loadBenefitsPane(key) {
   wireBenefitsRetry();
+  document.getElementById("cba-stats").hidden = key === "proof";
+  if (key === "proof") {
+    document.getElementById("ben-load-error").hidden = true;
+    loadPlanningGuide(key);
+    return;
+  }
   if (key === "agreements") {
     loadPoliciesData()
       .then(() => {
@@ -12065,8 +12085,8 @@ function wireCivic() {
     if (!a || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const url = new URL(a.href, location.href);
     if (url.origin !== location.origin || url.pathname !== location.pathname || !url.hash) return;
-    if (a.closest(".policy-options") && a.getAttribute("href")?.startsWith("#")) url.search = "";
-    if (!a.closest('.policy-options, .directory-menu, .civic-presets, #civic-search-panel, #civic-compare-tray, #subpane-ben-compare, #ben-plans, #view-updates, .home-feed')) return;
+    if (a.closest(".policy-options, #proof-reading") && a.getAttribute("href")?.startsWith("#")) url.search = "";
+    if (!a.closest('.policy-options, #proof-reading, .directory-menu, .civic-presets, #civic-search-panel, #civic-compare-tray, #subpane-ben-compare, #ben-plans, #view-updates, .home-feed')) return;
     event.preventDefault(); a.closest('details.directory-menu')?.removeAttribute('open'); history.pushState(null, '', url); routeFromLocation(); window.scrollTo(0, 0);
   });
 }
