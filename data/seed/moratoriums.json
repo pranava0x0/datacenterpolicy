@@ -6459,15 +6459,22 @@
       "status": "enacted",
       "enacted_date": "2026-09-03",
       "duration_months": null,
-      "duration_description": "Until the next township meeting (Sept. 17, 2026)",
+      "duration_description": "Until the next township meeting (Sept. 17, 2026), when permanent ordinances were adopted",
       "key_reasons": [],
-      "summary": "The Springhill Township board approved a resolution prohibiting anyone from applying for a data center or power plant until its next meeting, and tabled two regulating ordinances to a Sept. 17 vote. The Herald-Standard's Sept. 5, 2026 report says this was Thursday, so the date of Sept. 3 is computed from that weekday. The Sept. 17 outcome has not been confirmed. The township is filed at city level because the schema has no township level.",
+      "summary": "The Springhill Township board approved a resolution prohibiting anyone from applying for a data center or power plant until its next meeting, and tabled two regulating ordinances to a Sept. 17 vote. The Herald-Standard's Sept. 5, 2026 report says this was Thursday, so the date of Sept. 3 is computed from that weekday. On Sept. 17 the board unanimously adopted both ordinances, which replaced the pause. The township is filed at city level because the schema has no township level.",
       "source_url": "https://www.heraldstandard.com/news/local_news/2026/sep/05/springhill-township-postpones-votes-on-data-center-power-plant-ordinances/",
       "source_title": "Herald-Standard — Springhill Township postpones votes on data center, power plant ordinances",
       "enacted_by": "Board of Supervisors",
       "session": "2026",
-      "captured_at": "2026-10-19",
-      "policy_type": "interim resolution"
+      "captured_at": "2026-12-27",
+      "policy_type": "interim resolution",
+      "resources": [
+        {
+          "url": "https://www.heraldstandard.com/news/local_news/2026/sep/19/springhill-township-adopts-data-center-power-generation-ordinances/",
+          "title": "Herald-Standard — Springhill Township adopts data center, power generation ordinances"
+        }
+      ],
+      "lifted_date": "2026-09-17"
     },
     {
       "id": "bannock-county-id-2026-07",
@@ -6536,16 +6543,22 @@
       "jurisdiction_type": "county",
       "state_code": "AR",
       "status": "enacted",
-      "duration_months": 12,
-      "duration_description": "12 months",
+      "duration_months": 36,
+      "duration_description": "3 years, to June 2029. History: one year from June 2026; extended by two years in December 2026.",
       "key_reasons": [],
-      "summary": "The Carroll County Quorum Court passed a one-year moratorium on data centers and other high-intensity digital infrastructure facilities while it works on an ordinance and regulations. KY3 reports the ordinance \"was passed unanimously Tuesday night\" and took effect immediately; the story was published Tuesday, June 16, 2026 at 10:49 p.m., so the vote was that night.",
+      "summary": "The Carroll County Quorum Court passed a one-year moratorium on data centers and other high-intensity digital infrastructure facilities while it works on an ordinance and regulations. KY3 reports the ordinance \"was passed unanimously Tuesday night\" and took effect immediately; the story was published Tuesday, June 16, 2026 at 10:49 p.m., so the vote was that night. In December 2026 the court unanimously approved a two-year extension, moving the deadline to June 2029, after the attorney due to help draft the ordinances left.",
       "source_url": "https://ky3.com/2026/06/17/carroll-county-unanimously-passes-1-year-moratorium-data-centers-other-high-intensity-digital-infrastructure-facilities/",
       "source_title": "KY3 — Carroll County unanimously passes 1-year moratorium on data centers",
       "enacted_by": "Quorum Court",
       "session": "2026",
-      "captured_at": "2026-10-19",
-      "enacted_date": "2026-06-16"
+      "captured_at": "2026-12-27",
+      "enacted_date": "2026-06-16",
+      "resources": [
+        {
+          "url": "https://www.ky3.com/2026/12/19/carroll-county-extends-high-intensity-digital-infrastructure-facilities-moratorium-3-years/?outputType=amp",
+          "title": "KY3 — Carroll County extends moratorium to 3 years (Dec. 19, 2026)"
+        }
+      ]
     },
     {
       "id": "new-denmark-wi-2026-06",
@@ -9681,6 +9694,242 @@
       "enacted_by": "Board of Supervisors",
       "session": "2026",
       "captured_at": "2026-12-26"
+    },
+    {
+      "id": "anne-arundel-county-md-2026-10",
+      "jurisdiction": "Anne Arundel County",
+      "jurisdiction_type": "county",
+      "state_code": "MD",
+      "status": "enacted",
+      "enacted_date": "2026-10-12",
+      "duration_months": null,
+      "duration_description": "Until January 31, 2028, or until comprehensive data center legislation takes effect, if earlier",
+      "key_reasons": [],
+      "summary": "Anne Arundel County stops accepting new applications for data storage centers while a work group prepares recommendations. Plans filed before the pause begins and later phases of existing centers on adjoining land may proceed. The County Council passed Bill 63-26 unanimously on October 5, 2026, and the bill is marked approved and enacted October 12; it takes effect 45 days after becoming law. The bill was first introduced as a ban.",
+      "source_url": "https://www.aacounty.org/sites/default/files/2026-07/bill-63-26.pdf",
+      "source_title": "Anne Arundel County — Bill No. 63-26 (as amended)",
+      "enacted_by": "County Council",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "ends_on": "2028-01-31",
+      "bill_number": "Bill 63-26",
+      "city_council_vote": "7-0",
+      "resources": [
+        {
+          "url": "https://www.aacounty.org/county-council/legislation/bill-no-63-26",
+          "title": "Anne Arundel County Council — Bill No. 63-26, schedule and final vote"
+        }
+      ]
+    },
+    {
+      "id": "howard-county-md-2026-06",
+      "jurisdiction": "Howard County",
+      "jurisdiction_type": "county",
+      "state_code": "MD",
+      "status": "enacted",
+      "enacted_date": "2026-06-01",
+      "effective_date": "2026-08-04",
+      "duration_months": null,
+      "duration_description": "Through November 2, 2027; may end sooner if new zoning rules are adopted",
+      "key_reasons": [],
+      "summary": "Howard County temporarily halts development plans for new data centers while a task force studies impacts and recommends rules. The County Council passed the S.M.A.R.T. Siting Act (Bill 31-2026) unanimously on June 1, 2026, and WMAR reports the pause took effect August 4. The enacted date is the council vote.",
+      "source_url": "https://www.wmar2news.com/local/bans-pauses-and-new-rules-where-maryland-counties-stand-on-data-centers",
+      "source_title": "WMAR — Maryland's data center debate: Where each county stands now",
+      "enacted_by": "County Council",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "ends_on": "2027-11-02",
+      "bill_number": "Bill 31-2026",
+      "city_council_vote": "unanimous",
+      "resources": [
+        {
+          "url": "https://streetcarsuburbs.news/data-center-developments-put-on-hold-in-howard-county",
+          "title": "Streetcar Suburbs — Data center developments put on hold in Howard County (June 1 vote)"
+        },
+        {
+          "url": "https://apps.howardcountymd.gov/olis/api/Documents/LegislationDocument/45424",
+          "title": "Howard County Council — Bill No. 31-2026"
+        }
+      ]
+    },
+    {
+      "id": "carroll-county-md-2026-02",
+      "jurisdiction": "Carroll County",
+      "jurisdiction_type": "county",
+      "state_code": "MD",
+      "status": "enacted",
+      "enacted_date": "2026-02-19",
+      "duration_months": null,
+      "duration_description": "Through February 19, 2028. History: one year from February 2026; on November 5, 2026 the commissioners extended it by a year.",
+      "key_reasons": [],
+      "summary": "Carroll County defers data center plans while it studies impacts and considers regulations or a countywide ban. The Board of County Commissioners approved a one-year deferral unanimously on February 19, 2026, then voted on November 5, 2026 to extend it through February 19, 2028.",
+      "source_url": "https://foxbaltimore.com/news/local/carroll-county-board-of-commissioners-extends-data-center-development-pause-through-2028-maryland",
+      "source_title": "FOX45 — Carroll County extends data center development pause through 2028",
+      "enacted_by": "Board of County Commissioners",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "ends_on": "2028-02-19",
+      "city_council_vote": "unanimous",
+      "resources": [
+        {
+          "url": "https://content.govdelivery.com/accounts/MDCARROLL/bulletins/40a9172",
+          "title": "Carroll County — Commissioners voting record, February 19, 2026"
+        }
+      ]
+    },
+    {
+      "id": "queen-annes-county-md-2026-05",
+      "jurisdiction": "Queen Anne's County",
+      "jurisdiction_type": "county",
+      "state_code": "MD",
+      "status": "enacted",
+      "enacted_date": "2026-05-26",
+      "effective_date": "2026-05-26",
+      "duration_months": 12,
+      "duration_description": "12 months; the commissioners may extend or modify it",
+      "key_reasons": [
+        "energy",
+        "water",
+        "noise"
+      ],
+      "summary": "Queen Anne's County departments may not accept, process or approve any data center application for 12 months while the county studies impacts and drafts zoning rules. The County Commissioners adopted Resolution 26-07 unanimously on May 26, 2026, effective immediately.",
+      "source_url": "https://www.qac.org/DocumentCenter/View/25794/Minutes",
+      "source_title": "Queen Anne's County — Commissioners' minutes, May 26, 2026 (Resolution 26-07)",
+      "enacted_by": "County Commissioners",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "bill_number": "Resolution 26-07",
+      "city_council_vote": "unanimous",
+      "resources": [
+        {
+          "url": "https://qac.org/m/newsflash/home/detail/3243",
+          "title": "Queen Anne's County — Commissioners approve temporary moratorium (June 4, 2026)"
+        }
+      ]
+    },
+    {
+      "id": "caroline-county-md-2026-07",
+      "jurisdiction": "Caroline County",
+      "jurisdiction_type": "county",
+      "state_code": "MD",
+      "status": "enacted",
+      "enacted_date": "2026-07-21",
+      "effective_date": "2026-07-21",
+      "duration_months": 12,
+      "duration_description": "1 year",
+      "key_reasons": [
+        "energy",
+        "water",
+        "noise"
+      ],
+      "summary": "Caroline County will not accept or decide data center applications, pending ones included, in its unincorporated areas for one year. Staff must report on possible rules by April 1, 2027. The County Commissioners adopted Resolution 2026-012 on July 21, 2026, effective immediately.",
+      "source_url": "https://www.carolinemd.org/DocumentCenter/View/12232/DATA-CENTER-MORATORIUM-RESOLUTION-6-012",
+      "source_title": "Caroline County — Resolution 2026-012, Temporary Moratorium on Data Centers",
+      "enacted_by": "County Commissioners",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "bill_number": "Resolution 2026-012",
+      "resources": [
+        {
+          "url": "https://www.wboc.com/news/caroline-county-commissioners-approve-a-one-year-moratorium-on-new-data-centers/article_e2b4c188-c810-4704-a33a-d95e0e029f28.html",
+          "title": "WBOC — Caroline County commissioners approve a one-year moratorium on new data centers"
+        }
+      ]
+    },
+    {
+      "id": "newark-nj-2026-12",
+      "jurisdiction": "Newark",
+      "jurisdiction_type": "city",
+      "state_code": "NJ",
+      "status": "enacted",
+      "enacted_date": "2026-12-16",
+      "duration_months": 12,
+      "duration_description": "1 year",
+      "key_reasons": [],
+      "summary": "The Newark City Council voted on December 16, 2026 for a one-year moratorium on new data centers. Local groups that led the effort cited industrial pollution, noise and electricity bills.",
+      "source_url": "https://www.roi-nj.com/2026/12/17/industry/energy-utilities/newark-the-largest-city-in-new-jersey-passes-one-year-halt-on-new-data-centers/",
+      "source_title": "ROI-NJ — Newark, the largest city in New Jersey, passes one-year halt on new data centers",
+      "enacted_by": "City Council",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "resources": [
+        {
+          "url": "https://newjerseyglobe.com/local/newark-imposes-one-year-moratorium-on-new-data-centers/",
+          "title": "New Jersey Globe — Newark imposes one-year moratorium on new data centers"
+        }
+      ]
+    },
+    {
+      "id": "champaign-city-il-2026-12",
+      "jurisdiction": "Champaign (city)",
+      "jurisdiction_type": "city",
+      "state_code": "IL",
+      "status": "enacted",
+      "enacted_date": "2026-12-15",
+      "duration_months": 12,
+      "duration_description": "1 year; applies to projects larger than 10 megawatts",
+      "key_reasons": [],
+      "summary": "Champaign will not issue permits for new data centers larger than 10 megawatts for one year while staff draft zoning rules. The City Council voted 8-0 on December 15, 2026; WAND reports the ordinance is retroactive to November 17. It is separate from Champaign County's moratorium, which covers unincorporated areas.",
+      "source_url": "https://sjodaily.com/2026/12/17/champaign-city-council-approves-one-year-pause-on-large-data-centers/",
+      "source_title": "SJO Daily — Champaign City council approves one-year pause on large data centers",
+      "enacted_by": "City Council",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "power_threshold_mw": 10,
+      "city_council_vote": "8-0",
+      "resources": [
+        {
+          "url": "https://ipmnewsroom.org/champaign-city-council-approves-one-year-data-center-moratorium/",
+          "title": "IPM Newsroom — Champaign City Council approves 1-year data center moratorium"
+        },
+        {
+          "url": "https://www.wandtv.com/2026/12/16/champaign-approves-one-year-pause-large-data-center-permits/",
+          "title": "WAND — Champaign approves one-year pause on large data center permits"
+        }
+      ]
+    },
+    {
+      "id": "barry-county-mi-2026-12",
+      "jurisdiction": "Barry County",
+      "jurisdiction_type": "county",
+      "state_code": "MI",
+      "status": "enacted",
+      "enacted_date": "2026-12-08",
+      "effective_date": "2026-12-08",
+      "duration_months": 12,
+      "duration_description": "1 year, to December 8, 2027; may end early if new rules are ready",
+      "key_reasons": [],
+      "summary": "Barry County will not accept data center applications for one year in the 11 of its 16 townships where the county handles planning and zoning. The Board of Commissioners approved the pause on December 8, 2026, effective immediately, to write zoning rules. No application had been received.",
+      "source_url": "https://www.yahoo.com/news/articles/barry-county-approves-one-data-191428986.html",
+      "source_title": "WOOD TV (via Yahoo News) — Barry County approves one-year data center moratorium",
+      "enacted_by": "Board of Commissioners",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "ends_on": "2027-12-08",
+      "resources": [
+        {
+          "url": "https://www.fox17online.com/news/local-news/barry/barry-county-pauses-data-center-approvals-for-one-year",
+          "title": "FOX 17 — Barry County pauses data center approvals for one year"
+        }
+      ]
+    },
+    {
+      "id": "talbot-county-md-2026-09",
+      "jurisdiction": "Talbot County",
+      "jurisdiction_type": "county",
+      "state_code": "MD",
+      "status": "enacted",
+      "enacted_date": "2026-09-08",
+      "duration_months": 12,
+      "duration_description": "12 months",
+      "key_reasons": [],
+      "summary": "The Talbot County Council unanimously approved a 12-month moratorium on new data center applications at its September 8, 2026 meeting while it considers how to regulate the facilities.",
+      "source_url": "https://talbotspy.org/2026/09/09/talbot-county-council-highlights-speed-cameras-data-centers-and-strs/",
+      "source_title": "Talbot Spy — Talbot County Council highlights (Sept. 9, 2026)",
+      "enacted_by": "County Council",
+      "session": "2026",
+      "captured_at": "2026-12-27",
+      "city_council_vote": "unanimous"
     }
   ]
 }
