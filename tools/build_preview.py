@@ -49,7 +49,7 @@ def build() -> Path:
     appjs = appjs.replace(OLD_FETCH, NEW_FETCH)
     # The normal site loads the guide lazily; the offline preview embeds it.
     guide = (DOCS / "community-plans.js").read_text().replace("export function ", "function ")
-    guide_js = "window.__PLANNING_GUIDE__ = (() => {\n" + guide + "\nreturn {renderPlans, renderEvidence};\n})();"
+    guide_js = "window.__PLANNING_GUIDE__ = (() => {\n" + guide + "\nreturn {renderPlans, renderEvidence, renderProof};\n})();"
     if "import(path)" not in appjs:
         raise SystemExit("Planning guide import changed — update build_preview.py.")
     appjs = appjs.replace("import(path)", "Promise.resolve(window.__PLANNING_GUIDE__)")
