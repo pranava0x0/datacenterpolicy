@@ -37,11 +37,8 @@ function extent(points) {
   const ys = points.map((p) => p[1]);
   return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
 }
-function status(record, kind) {
-  return kind === "moratorium" && record.lifted_date ? "lifted" : record.status;
-}
-
 function mount(root, data, hooks) {
+  const status = (record, kind) => kind === "moratorium" ? hooks.moratoriumStatus(record) : record.status;
   if (!Array.isArray(data.geography?.jurisdictions) || !Array.isArray(data.doe?.sites)
       || !Array.isArray(data.doe.announcements)) throw new Error("Geographic payload is incomplete");
   const moratoriums = new Map(data.moratoriums.map((item) => [item.id, item]));
@@ -105,7 +102,7 @@ function mount(root, data, hooks) {
   tooltip.id = "jurisdiction-map-tooltip"; tooltip.setAttribute("role", "tooltip"); tooltip.hidden = true;
   canvas.append(map, toolbar, tooltip);
   const legend = el("ul", "jurisdiction-legend"); legend.setAttribute("aria-label", "Map legend");
-  for (const [key, label] of [["moratorium", "Pause / ban"], ["policy", "Framework"], ["both", "Both"],
+  for (const [key, label] of [["moratorium", "Moratorium"], ["policy", "Framework"], ["both", "Both"],
     ["proposed", "Proposed: dashed border"], ["inactive", "Lifted / failed: dotted border"],
     ["doe", "DOE site"], ["announcement", "DOE site with announcement"]]) {
     const item = el("li"); const symbol = el("span", `map-swatch map-swatch-${key}`, ["doe", "announcement"].includes(key) ? "★" : "");
@@ -317,7 +314,7 @@ function mount(root, data, hooks) {
         .every((value) => !["enacted", "in_effect", "proposed"].includes(value)));
       path.dataset.jurisdictionId = item.id;
       hoverDetails(path, `${item.name} · ${hooks.stateNames[item.state_code]}`, [
-        ...item.moratoriums.map((record) => `Pause / ban · ${status(record, "moratorium")} · ${record.duration_description}`),
+        ...item.moratoriums.map((record) => `Moratorium · ${status(record, "moratorium")} · ${record.duration_description}`),
         ...item.policies.map((record) => `${record.title} · ${status(record, "policy").replaceAll("_", " ")}`)].slice(0, 4));
       path.addEventListener("click", () => { hideTooltip(); showRegion(item); revealDetail(); });
       path.addEventListener("keydown", (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); hideTooltip(); showRegion(item); } }); fills.append(path);

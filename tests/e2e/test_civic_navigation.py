@@ -26,6 +26,10 @@ def test_one_top_navigation_with_section_menus(page, base_url, width):
     expect(page.locator('#sections-moratoriums')).to_be_visible()
     page.locator('#subtab-mor-directory').focus()
     page.keyboard.press('ArrowRight')
+    expect(page.locator('#subtab-mor-options')).to_be_focused()
+    expect(page.locator('#subtab-mor-options')).to_have_attribute('aria-selected', 'true')
+    expect(page.locator('#subpane-mor-options')).to_be_visible()
+    page.keyboard.press('ArrowRight')
     expect(page.locator('#subtab-mor-map')).to_be_focused()
     expect(page.locator('#subtab-mor-map')).to_have_attribute('aria-selected', 'true')
 

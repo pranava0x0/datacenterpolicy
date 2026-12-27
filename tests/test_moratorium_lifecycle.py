@@ -63,3 +63,55 @@ def test_calvert_curated_extension_boundary_and_tulsa_conditional_end():
     tulsa = rows['tulsa-city-2026-03']
     assert tulsa.ends_on is None  # Agenda/unsigned packet is not a definite adopted endpoint.
     assert 'or sooner' in tulsa.duration_description
+
+
+def test_future_lift_is_not_a_past_event() -> None:
+    m = _try(lifted_date="2026-04-01")
+    assert refresh.moratorium_in_force(m, date(2026, 3, 31))
+    assert not refresh.moratorium_in_force(m, date(2026, 4, 1))
+
+
+def test_charlotte_extension_cannot_replace_original_adoption() -> None:
+    rows = refresh._load_payload("moratoriums", refresh.PAYLOAD_FILES["moratoriums"])
+    m = next(x for x in rows.moratoriums if x.id == "charlotte-city-2026-06")
+    assert m.enacted_date == date(2026, 6, 8)
+    assert m.ends_on == date(2027, 10, 18)
+    assert "earlier" in m.duration_description
+    assert "November 6" in m.duration_description
+    assert "Ordinance-Data-Centers-Moratorium-Extension.pdf" in str(m.source_url)
+
+
+def test_policy_options_link_to_existing_records_and_sources() -> None:
+    from html.parser import HTMLParser
+    from pathlib import Path
+
+    class OptionLinks(HTMLParser):
+        def __init__(self) -> None:
+            super().__init__()
+            self.rows = []
+            self.current = None
+
+        def handle_starttag(self, tag, attrs) -> None:
+            attr = dict(attrs)
+            if tag == "section" and "data-option-level" in attr:
+                self.current = []
+                self.rows.append(self.current)
+            if tag == "a" and self.current is not None:
+                self.current.append(attr["href"])
+
+        def handle_endtag(self, tag) -> None:
+            if tag == "section":
+                self.current = None
+
+    links = OptionLinks()
+    links.feed((Path(__file__).resolve().parents[1] / "docs/index.html").read_text())
+    assert links.rows
+    records = refresh._record_index({
+        key: refresh._load_payload(key, model) for key, model in refresh.PAYLOAD_FILES.items()
+    })
+    for row in links.rows:
+        assert any(url.startswith("https://") for url in row)
+        for url in row:
+            if url.startswith("#"):
+                kind, identifier = url[1:].split("/", 1)
+                assert identifier in records[kind], url

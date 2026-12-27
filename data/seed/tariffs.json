@@ -3705,88 +3705,103 @@
       "id": "georgia-power-large-load-rules",
       "utility": "Georgia Power",
       "state": "GA",
-      "tariff_name": "Rules for new large-load customers (>100 MW)",
+      "tariff_name": "Rules for new large-load customers (100 MW or more)",
       "tariff_type": "Large-load rule / tariff",
       "status": "approved",
-      "status_detail": "Georgia PSC approved the rule Jan 23, 2025 (Docket 55378).",
+      "status_detail": "Rule revisions approved January 23, 2025, order filed January 28. Tariff and contracting framework approved April 15, order filed April 17. Docket 55378 was the earlier resource plan.",
       "regulator": "Georgia Public Service Commission (GA PSC)",
-      "docket_number": "55378",
+      "docket_number": "44280",
       "decision_date": "2025-01-23",
       "min_load_mw": 100,
-      "summary": "A PSC rule allowing Georgia Power to apply special terms and conditions to any new customer using more than 100 MW, requiring large-load customers to pay the transmission and distribution costs they drive as construction progresses.",
+      "summary": "Georgia Power must file covered contracts at least 30 days before execution. The framework uses minimum bills, collateral and termination terms to address costs if load falls short. Staff can object to negotiated amounts. The orders do not establish actual cost recovery or household bill savings.",
       "parameters": {
         "min_demand_threshold": {
           "status": "included",
-          "detail": "Special terms apply to new customers using more than 100 MW.",
-          "verbatim": "any new customers using more than 100"
+          "detail": "The April order includes exactly 100 MW, aggregated on one tract or contiguous tracts. The January press release used a narrower threshold.",
+          "verbatim": "100 MW or greater at one or more premises located on one tract or contiguous tracts of land"
         },
         "min_contract_duration": {
           "status": "partial",
           "detail": "Rule allows contract lengths longer than the standard 5 years, up to 15 years; the length is not fixed by the rule as summarized.",
-          "verbatim": "longer contract lengths (from 5-year contracts to 15-year contracts)"
+          "verbatim": "longer contract lengths (from 5-year contracts to 15-year contracts)",
+          "source_url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf"
         },
         "min_bill": {
           "status": "partial",
-          "detail": "Rule allows minimum billing requirements for high-load customers; levels are not stated in the PSC release.",
-          "verbatim": "minimum billing requirements for high-load customers"
+          "detail": "The draft uses the higher of tariff charges and a negotiated minimum to recover generation and transmission costs. Staff retained review of the amounts. No uniform minimum is specified here.",
+          "verbatim": "minimum billing requirements for high-load customers",
+          "source_url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf"
         },
         "direct_cost_assignment": {
           "status": "included",
-          "detail": "Large-load customers pay site-specific costs plus upstream generation, transmission and distribution costs as construction progresses.",
-          "verbatim": "the data centers would pay for costs incurred by upstream generation, transmission and distribution to these large-load power users"
+          "detail": "PSC advisory on intended allocation. Large-load customers pay site-specific costs plus upstream generation, transmission and distribution costs as construction progresses. Actual collections are unverified.",
+          "verbatim": "the data centers would pay for costs incurred by upstream generation, transmission and distribution to these large-load power users",
+          "source_url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf"
         },
         "dca_generation_capacity": {
           "status": "included",
-          "detail": "Customers pay costs incurred by upstream generation as construction progresses.",
-          "verbatim": "the data centers would pay for costs incurred by upstream generation, transmission and distribution to these large-load power users"
+          "detail": "PSC advisory on intended allocation. Customers pay costs incurred by upstream generation as construction progresses. Actual collections are unverified.",
+          "verbatim": "the data centers would pay for costs incurred by upstream generation, transmission and distribution to these large-load power users",
+          "source_url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf"
         },
         "dca_network_transmission": {
           "status": "included",
-          "detail": "Customers pay costs incurred by upstream transmission as construction progresses.",
-          "verbatim": "the data centers would pay for costs incurred by upstream generation, transmission and distribution to these large-load power users"
+          "detail": "PSC advisory on intended allocation. Customers pay costs incurred by upstream transmission as construction progresses. Actual collections are unverified.",
+          "verbatim": "the data centers would pay for costs incurred by upstream generation, transmission and distribution to these large-load power users",
+          "source_url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf"
         },
         "dca_interconnection": {
           "status": "partial",
-          "detail": "Customers pay site-specific costs in addition to upstream costs.",
-          "verbatim": "In addition to site specific costs"
+          "detail": "PSC advisory on intended allocation. Customers pay site-specific costs in addition to upstream costs. Actual collections are unverified.",
+          "verbatim": "In addition to site specific costs",
+          "source_url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf"
         },
         "hold_harmless": {
           "status": "partial",
           "detail": "PSC states the rule is meant to protect ratepayers from cost shifting; no formula backstop is described.",
-          "verbatim": "charge new data centers in a manner that will protect ratepayers from cost shifting"
+          "verbatim": "charge new data centers in a manner that will protect ratepayers from cost shifting",
+          "source_url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf"
         }
       },
       "additional_terms": [],
       "legislation": [],
-      "source_url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf",
-      "source_title": "Georgia PSC — Media advisory: rule allowing new power-usage terms for data centers",
+      "source_url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222325/103476#page=1",
+      "source_title": "Georgia PSC — Docket 44280, tariff compliance order, document 222325 (April 17, 2025)",
       "resources": [
         {
+          "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221165/102362#page=1",
+          "title": "Georgia PSC — Docket 44280, rule revisions, document 221165 (January 28, 2025)"
+        },
+        {
+          "url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf",
+          "title": "Georgia PSC — Media advisory: rule allowing new power-usage terms for data centers"
+        },
+        {
           "url": "https://psc.ga.gov/facts-advanced-search/docket/?docketId=55378",
-          "title": "Georgia PSC — Docket 55378"
+          "title": "Georgia PSC — Earlier resource plan, Docket 55378"
         }
       ],
       "captured_at": "2026-11-16",
       "field_evidence": {
         "parameters.min_demand_threshold.verbatim": {
-          "value": "any new customers using more than 100",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
+          "value": "100 MW or greater at one or more premises located on one tract or contiguous tracts of land",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Georgia Power contract filing threshold, compliance order p. 4",
+          "unit": "MW",
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
           "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "event_date": "2025-04-15",
+          "checked_at": "2026-12-27",
+          "limitation": "This threshold alone does not establish a particular contract price.",
           "sources": [
             {
-              "url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf",
-              "title": "Georgia PSC — Media advisory: rule allowing new power-usage terms for data centers",
-              "quote": "any new customers using more than 100",
-              "published_at": null
+              "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222325/103476#page=1",
+              "title": "Georgia PSC — Docket 44280, tariff compliance order, document 222325 (April 17, 2025)",
+              "quote": "100 MW or greater at one or more premises located on one tract or contiguous tracts of land",
+              "published_at": "2025-04-17"
             }
           ]
         },

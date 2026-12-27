@@ -35,10 +35,10 @@
       }
     </script>
     <link rel="preload" as="fetch" href="data/companies.json" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261221-r1" />
+    <link rel="stylesheet" href="styles.css?v=20261227-r1" />
     <!-- html2pdf is lazy-loaded on demand by the moratorium PDF export (see
          loadHtml2Pdf in app.js) so it doesn't block first paint or tests. -->
-    <script defer src="app.js?v=20261221-r2"></script>
+    <script defer src="app.js?v=20261227-r1"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -133,7 +133,7 @@
               </button>
               <div class="ledger-body"><p class="ledger-line" data-line-for="government"></p><p class="ledger-latest" data-latest-for="government"></p><p class="ledger-latest" data-latest-for="tariffs"></p>
                 <p class="ledger-links home-tasks"><button type="button" data-path-target="moratoriums">Moratoriums</button><button type="button" data-path-target="policies">Laws and orders</button><button type="button" data-path-target="benefits">Community agreements</button><button type="button" data-path-target="tariffs">Tariffs and rate cases</button><button type="button" data-path-target="elections">Elections</button></p>
-                <p class="ledger-links home-tasks"><button type="button" data-guide-target="strongest">Signed agreements</button><button type="button" data-guide-target="drafts">Agreement templates</button><button type="button" data-guide-target="evidence">Impact case study</button></p>
+                <p class="ledger-links home-tasks"><button type="button" data-guide-target="strongest">Agreement terms</button><button type="button" data-guide-target="drafts">Agreement templates</button><button type="button" data-guide-target="evidence">Impact case study</button></p>
               </div>
               <div class="ledger-mark" data-mark-for="moratoriums"></div>
             </li>
@@ -1354,7 +1354,7 @@
             <p id="pmc-counts" class="mor-callout-counts"></p>
             <p class="mor-callout-sub">Latest:</p>
             <ul id="pmc-latest" class="mor-callout-latest"></ul>
-            <p class="mor-callout-more"><a href="#moratoriums">Map, trends and every moratorium on the Moratoriums tab →</a></p>
+            <p class="mor-callout-more"><a href="#moratoriums">Directory</a> · <a href="#moratoriums/options">Policy options</a> · <a href="#moratoriums/map">Map</a> · <a href="#moratoriums/trends">Trends</a></p>
           </aside>
             <h3 class="sr-only" id="policies-table-heading">All frameworks</h3>
             <div id="policy-filters" class="filter-bar filter-bar--slim directory-filters" role="group" aria-label="Filter policies">
@@ -1446,7 +1446,7 @@
         </div>
 
         <div class="subtab-panel" id="subpane-cba-strongest" role="tabpanel" aria-labelledby="subtab-cba-strongest">
-          <p class="cba-note">Ranked by how many of the nine terms each signed agreement puts in writing. Enforcement and delivery are not scored.</p>
+          <p class="cba-note">Ordered by the number of documented terms. An announcement alone cannot establish signature, payment or household savings.</p>
           <ol id="cba-strongest" class="cba-list" role="list"></ol>
         </div>
 
@@ -1456,7 +1456,7 @@
               <span class="sr-only">Status</span>
               <select id="cba-status-filter">
                 <option value="">Any status</option>
-                <option value="in_effect">Signed</option>
+                <option value="in_effect">Listed in effect</option>
                 <option value="proposed">Proposed</option>
                 <option value="failed">Rejected or withdrawn</option>
               </select>
@@ -1513,6 +1513,7 @@
           <button class="subtab" role="tab" type="button" id="subtab-mor-directory" aria-selected="true" tabindex="0" aria-controls="subpane-mor-directory">
             Directory <span class="subtab-count" id="moratoriums-count"></span>
           </button>
+          <button class="subtab" role="tab" type="button" id="subtab-mor-options" aria-selected="false" tabindex="-1" aria-controls="subpane-mor-options">Options</button>
           <button class="subtab" role="tab" type="button" id="subtab-mor-map" aria-selected="false" tabindex="-1" aria-controls="subpane-mor-map">Map</button>
           <button class="subtab" role="tab" type="button" id="subtab-mor-trends" aria-selected="false" tabindex="-1" aria-controls="subpane-mor-trends">
             Trends <span class="subtab-count" id="moratorium-themes-count"></span>
@@ -1520,6 +1521,7 @@
         </div>
         <div id="mor-load-error" hidden>Could not load moratoriums. <button id="mor-retry" type="button" class="linkish">Retry</button></div>
         <div class="subtab-panel" id="subpane-mor-directory" role="tabpanel" aria-labelledby="subtab-mor-directory">
+          <p id="mor-date-gaps" class="muted"></p>
           <div id="moratoriums-directory">
           <h3 class="sr-only" id="moratoriums-table-heading">Moratoriums directory</h3>
           <div id="moratorium-filters" class="filter-bar filter-bar--slim directory-filters" role="group" aria-label="Filter moratoriums">
@@ -1534,6 +1536,11 @@
                 <option value="failed">Failed</option>
                 <option value="lifted">Lifted</option>
                 <option value="expired">Expired</option>
+                <optgroup label="Enacted pauses">
+                  <option value="undated">No effective date</option>
+                  <option value="scheduled">Scheduled end</option>
+                  <option value="open">No fixed end date</option>
+                </optgroup>
               </select>
             </label>
             <label class="filter"><span class="filter-name">Level</span>
@@ -1557,7 +1564,7 @@
               <thead>
                 <tr>
                   <th aria-sort="none">Jurisdiction</th>
-                  <th aria-sort="none">Date</th>
+                  <th aria-sort="none">Adopted</th>
                   <th aria-sort="none" class="mor-col-type">Type</th>
                   <th aria-sort="none">Status</th>
                   <th aria-sort="none">Duration</th>
@@ -1569,6 +1576,64 @@
               </tbody>
             </table>
           </div>
+          </div>
+        </div>
+
+        <div class="subtab-panel" id="subpane-mor-options" role="tabpanel" aria-labelledby="subtab-mor-options" hidden>
+          <div id="mw-compare" data-option-level="state" hidden>
+            <h3>Compare power thresholds</h3>
+            <p id="mw-scope">Enter each measure separately or try the same MW across states. Size alone cannot settle permit eligibility.</p>
+            <div id="mw-presets" role="group" aria-label="Set all three power measures in megawatts">Set all to</div>
+            <div id="mw-rows"></div>
+            <p id="mw-summary" class="sr-only" role="status" aria-atomic="true"></p>
+          </div>
+          <h3>Policy options</h3>
+          <p id="mor-options-empty" class="muted" hidden>No comparison for this level yet. <a href="#moratoriums">Browse the directory</a></p>
+          <div class="policy-options">
+            <section data-option-level="local">
+              <h4>Pause new applications</h4>
+              <div>
+                <p><a href="#moratorium/fort-worth-tx-2026-08">Fort Worth</a> held a hearing Nov 10, 2026. Its proposed 90 days would begin only if a supermajority adopts the ordinance. The city lists Feb 23, 2027 as a tentative vote. <a href="https://www.fortworthtexas.gov/departments/city-manager/datacenters">City schedule</a></p>
+                <p><a href="#moratorium/charlotte-city-2026-06">Charlotte</a> extended its pause across the city and its extraterritorial jurisdiction. Prior approvals and qualifying internal facilities are exempt.</p>
+                <ol class="pause-dates" aria-label="Charlotte extension">
+                  <li>Adopted <time datetime="2026-10-26">Oct 26, 2026</time></li>
+                  <li>Term starts <time datetime="2026-11-06">Nov 6, 2026</time></li>
+                  <li>Ends by <time datetime="2027-10-18">Oct 18, 2027</time></li>
+                </ol>
+                <p>New rules can end the pause sooner. <a href="https://ww.charmeck.org/docs/Sustainability%20and%20Resilience/Data%20Centers/Ordinance-Data-Centers-Moratorium-Extension.pdf">Ordinance §§1, 2, 6</a> · <a href="https://www.charlottenc.gov/City-News/Data-Centers-Moratorium-FAQs">City FAQ</a></p>
+              </div>
+            </section>
+            <section data-option-level="local">
+              <h4>Allow time before a pause starts</h4>
+              <div><p>Anne Arundel County passed its bill Oct 5, 2026. The pause took effect Nov 26. It stops new applications but preserves specified earlier filings. A replacement law can end it before Jan 31, 2028. <a href="https://www.aacounty.org/sites/default/files/2026-07/bill-63-26.pdf#page=7">Bill 63-26, pp. 7–9</a></p></div>
+            </section>
+            <section data-option-level="state">
+              <h4>Hold permits or require a hearing</h4>
+              <div>
+                <p><a href="#moratorium/ny-state-eo62-2026-07">New York’s executive order</a> covers certain state applications for facilities capable of using at least 50 MW. The hold ends with submission of environmental findings. The order excludes local permits. <a id="source-ny-order" href="https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops">Order 62 §§1, 6</a></p>
+                <p><a href="#moratorium/ny-state-2026-06">Chapter 595</a> separately pauses state environmental approvals for one year from Dec 23, 2026 for facilities with peak demand of at least 20 MW. Exceptions include renewals and construction already underway. The law requires a host hearing at least three months before approval and 30 days’ notice covering projected power and water use, wastewater and incentives. <a id="source-ny-law" href="https://www.nysenate.gov/legislation/bills/2025/A11560">Act §§31-0101–0105, 12</a></p>
+              </div>
+            </section>
+            <section data-option-level="local">
+              <h4>Replace a pause with zoning</h4>
+              <div><p><a href="#moratorium/boulder-county-co-2026-06">Boulder County</a> ended its pause when new rules took effect Nov 10, 2026. In unincorporated areas, data centers need industrial zoning and special review. The 50 kW cap measures IT load. Incidental server rooms have a separate exception. <a href="https://bouldercounty.gov/news/data-centers-and-detention-centers-land-use-code-updates/">County code summary</a></p>
+                <p><a href="#moratorium/scarborough-city-me-2026-06">Scarborough</a> approved a town-wide prohibition after its temporary pause. The repeal vote concerns the pause. The <a href="https://www.scarboroughmaine.org/government/town-council/council-outlook/default/~board/town-council-corner/post/2026-town-council-year-in-review-1794949523579">council review</a> confirms the zoning decision but gives no repeal effective date.</p>
+              </div>
+            </section>
+            <section data-option-level="federal">
+              <h4>Set conditions for lifting a pause</h4>
+              <div><p>The <a href="#moratorium/federal-sanders-ocasio-cortez-2026-03">federal AI data center proposal</a> ties reopening to national safeguards instead of a calendar date. The <a href="https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act/">sponsors’ announcement</a> describes a bill. It establishes no permit freeze.</p></div>
+            </section>
+            <section data-option-level="state">
+              <h4>Assign grid costs</h4>
+              <div><p><a href="#tariff/georgia-power-large-load-rules">Georgia Power</a> must submit contracts for new loads of 100 MW or more on one tract or contiguous tracts at least 30 days before signing. Minimum bills and termination terms address unused capacity. Check the negotiated amounts and actual collections before attributing savings to other customers. <a id="source-ga-filing" href="https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222325/103476#page=4">PSC order pp. 2–5</a></p></div>
+            </section>
+            <section data-option-level="local">
+              <h4>Track who receives benefits</h4>
+              <div>
+                <p>The <a href="#policy/dona-ana-county-nm-project-jupiter-cba-2025">Project Jupiter agreement</a> requires the companies to pay Doña Ana County. The companies may terminate if all abandon the incentives by Dec 31, 2026. County remedies run through the leases, subject to notice and an opportunity to cure. <a href="https://cms2.revize.com/revize/donaanacounty/Documents/About%20Us/Economic%20Development%20Projects/Community%20Benefits%20Agreement%20(CBA)%20Executed.pdf">Agreement §§I, III and Exhibit B</a></p>
+                <p>The <a href="#policy/dona-ana-county-nm-oracle-project-jupiter-pilot-2025">county</a> reports $1.5 million paid Jan 6, 2026 for Boys and Girls Club construction. It lists $4 million for workforce education as due Dec 31, 2026. The payment entry alone cannot establish completed construction or a reduction in household bills. <a href="https://www.donaana.gov/about_us/economic_development_projects.php">County payment table</a></p></div>
+            </section>
           </div>
         </div>
 
@@ -1605,8 +1670,8 @@
             ×
           </button>
           <header class="detail-header">
-            <p class="detail-kind" id="md-jurisdiction-type">—</p>
             <h3 id="md-jurisdiction">—</h3>
+            <p class="detail-kind" id="md-jurisdiction-type">—</p>
             <p class="detail-sub">
               <span id="md-status" class="badge">—</span> ·
               <span id="md-duration">—</span>
@@ -1620,8 +1685,10 @@
             <dd id="md-enacted">—</dd>
             <dt id="md-effective-dt" hidden>Effective date</dt>
             <dd id="md-effective" hidden>—</dd>
-            <dt>Duration</dt>
-            <dd id="md-duration-detail">—</dd>
+            <dt id="md-end-dt" hidden>Scheduled end</dt>
+            <dd id="md-end" hidden>—</dd>
+            <dt id="md-lifted-dt" hidden>Recorded end</dt>
+            <dd id="md-lifted" hidden>—</dd>
             <dt>Power threshold</dt>
             <dd id="md-threshold">—</dd>
             <dt>Key reasons</dt>
