@@ -289,3 +289,18 @@ def test_ratepayer_cards_have_sources_helper() -> None:
         f"rpCardSourcesHtml is only invoked {calls} time(s); expected it in both "
         "renderRatepayerCard and renderPrePledgeCard."
     )
+
+
+def test_georgia_threshold_uses_compliance_order_and_preserves_advisory_sources(tariffs: TariffsPayload) -> None:
+    t = next(t for t in tariffs.tariffs if t.id == "georgia-power-large-load-rules")
+    assert t.docket_number == "44280"
+    assert t.min_load_mw == 100
+    assert "222325/103476" in str(t.source_url)
+    threshold = t.parameters["min_demand_threshold"]
+    assert threshold.verbatim.startswith("100 MW or greater")
+    reviewed = t.field_evidence["parameters.min_demand_threshold.verbatim"]
+    assert reviewed.value == threshold.verbatim
+    assert reviewed.sources[0].url == t.source_url
+    for key, term in t.parameters.items():
+        field = t.field_evidence[f"parameters.{key}.verbatim"]
+        assert (term.source_url or t.source_url) in {source.url for source in field.sources}

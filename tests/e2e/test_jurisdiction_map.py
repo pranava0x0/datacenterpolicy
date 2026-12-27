@@ -93,7 +93,7 @@ def test_map_hover_legend_and_keyboard_record_links(page: Page, base_url: str) -
     expect(page.locator('[data-jurisdiction-id="states-15"]')).to_have_attribute('tabindex', '0')
     page.get_by_role('button', name='Contiguous United States', exact=True).click()
     legend = page.get_by_role('list', name='Map legend')
-    for text in ['Pause / ban', 'Framework', 'Both', 'Proposed: dashed border',
+    for text in ['Moratorium', 'Framework', 'Both', 'Proposed: dashed border',
                  'Lifted / failed: dotted border', 'DOE site with announcement']:
         expect(legend).to_contain_text(text)
     site = page.locator('.map-doe-point[data-site-ids="doe-rockies-golden"]')
