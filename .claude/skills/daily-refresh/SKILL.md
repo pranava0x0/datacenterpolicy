@@ -72,12 +72,12 @@ to stop and ask about.
 - Every PR a run opens or adopts is merged before the run ends once the §4
   gate and CI pass. This overrides the 3-day bullets above: an open refresh
   PR is unfinished work, so finish and merge it first, then do this run's units.
-- The only allowed open refresh PR is a "(NEEDS REVIEW)" draft whose gate or
-  CI failed. Say so at the top of the run report so the owner sees it.
+- The only allowed open refresh PR is one whose CI never finished (§4), or a
+  "(NEEDS REVIEW)" draft whose gate or CI failed. Say so at the top of the run report so the owner sees it.
 - A PR that is not a refresh PR (another session's) is not yours to merge or
   close; list it in the run report with its age.
 
-- **Time box: 20 minutes total.** Don't start a new unit after minute 12.
+- **Time box: 20 minutes total,** not counting the wait for CI (§4). Don't start a new unit after minute 12.
   Begin wrap-up (§4) by minute 15 at the latest, even mid-unit. An
   unfinished unit is simply not marked, and the next run picks it up.
 - Before `pip install`, check the dependency-advisory feed, per CLAUDE.md:
@@ -353,27 +353,30 @@ python3 -m pytest tests -q --ignore=tests/e2e -x
 masthead's "Last refreshed" line reads that date, so there is no date to edit
 by hand.
 
-**Gate.** Merge only if `refresh.py` and every unit test pass. If a test
+**Gate.** Merge only if `refresh.py`, every unit test and the finished CI run
+(browser tests included) pass. If a test
 fails, fix your own change or revert it. Never edit a test to make it pass.
 If the gate still fails, push the branch, open the PR as a draft titled
 "daily refresh YYYY-MM-DD (NEEDS REVIEW)", and stop.
 
 **CI.** `.github/workflows/ci.yml` runs the unit and e2e suites on every PR
 (about 9 minutes) and again on main; GitHub Pages deploys `main:/docs` on
-merge. The merge gate is still `refresh.py` plus the unit tests, but check CI
-before merging:
+merge. **Never merge while CI is running (owner, 2026-12-28).** Wait until every
+check on the PR's latest commit is `completed`, browser tests included:
 ```bash
 gh api "repos/$REPO/commits/$(git rev-parse HEAD)/check-runs" \
   --jq '.check_runs[] | [.name, .status, .conclusion] | @tsv'
 ```
-- **Passed:** merge.
+- **All passed:** merge.
 - **Failed:** read the failing test. If this run's data caused it, fix or
   revert that data; if you can't, leave the PR a draft "(NEEDS REVIEW)". If
   it is unrelated (a timing failure), re-run the failed job. Merge only once
   it passes; if it still fails, leave the PR a draft "(NEEDS REVIEW)" and name
   the test in the report.
-- **Still running at minute 19:** merge on the unit-test gate and say in the
-  report that CI had not finished.
+- **Still running:** keep waiting, in polls of a minute or two. Waiting for CI,
+  and re-running a failed job, may go past minute 20; research may not. If CI
+  has not finished 30 minutes after the push, leave the PR open and unmerged
+  and say so first in the report; the next run finishes it.
 
 **New records need two companions,** or the unit tests fail: `field_evidence`
 for each new claim `statement` and policy `key_terms[i]` (copy a neighbor's
