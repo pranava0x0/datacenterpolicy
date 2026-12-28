@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # Rules that hold for files, commit messages and PR text alike.
 PATTERNS: dict[str, re.Pattern[str]] = {
     "local path": re.compile(
-        r"/Users/(?!<|\.\.\.)[\w.-]+|(?<![\w./-])/home/(?:user|claude|ubuntu)/"
+        r"/Users/(?!<|\.\.\.)[\w.-]+|(?<![\w./-])/home/(?!<)[\w.-]+/"
         r"|/tmp/claude-\d+|-Users-\w+-|~/(?:Projects|Library|Downloads|Desktop|Documents|\.claude|\.codex)/"
     ),
     "computer name": re.compile(
@@ -33,7 +33,7 @@ PATTERNS: dict[str, re.Pattern[str]] = {
         r"(?i:\b[\w-]+\.mynetworksettings\.com\b|\b\w+s-(?:MacBook|Mac-?mini)\b)|\b[A-Z][a-z]+s-Mini\b"
     ),
     "session link or id": re.compile(
-        r"(?:claude\.ai/(?:code/(?:session|project)|chat|project)|chatgpt\.com/(?:c|s|codex/tasks))/?[\w/?=-]*\w"
+        r"(?:claude\.ai/(?:code/session_|code/project/|chat/|project/)|chatgpt\.com/(?:c|s|codex/tasks)/)\w[\w-]*"
         r"|\b(?:session|cse|cmsg|chan|env|trig|toolu)_01\w{10,}"
     ),
     "personal email": re.compile(

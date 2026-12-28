@@ -16,6 +16,8 @@ def test_tracked_files_hold_no_private_details() -> None:
     [
         ("see /Users/someone/Projects/x", "local path"),
         ("saved to /private/tmp/claude-501/shots", "local path"),
+        ("Saved under /home/alice/project", "local path"),
+        ("https://chatgpt.com/c/0a1b2c3d-example", "session link or id"),
         ("read ~/.claude/skills/x", "local path"),
         ("https://claude.ai/code/session_019abcDEF123456", "session link or id"),
         ("https://claude.ai/code/project/chan_x?thread=y", "session link or id"),
@@ -48,6 +50,8 @@ def test_message_trailers_are_caught_only_in_messages(text: str) -> None:
         "https://www.king-george.va.us/m/newsflash/home/detail/2251",
         "https://www.duke-energy.com/home/billing/dec-nc-rate-case",
         "https://example.com/news/reactors-mini",
+        "https://chatgpt.com/codex",
+        "https://chatgpt.com/search",
         "press@nscale.com",
         "2497510+pranava0x0@users.noreply.github.com",
         "Set up runs at claude.ai/code/routines.",
