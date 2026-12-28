@@ -1,6 +1,6 @@
 # REFRESH.md — Data Center Policy Tracker data refresh playbook
 
-> Project refresh playbook, read by the generic `data-refresh` skill (data-refresh). Keep current: every refresh run appends learned patterns; structural pipeline changes get edited into the body.
+> Project refresh playbook, read by the generic `data-refresh` skill. Keep current: every refresh run appends learned patterns; structural pipeline changes get edited into the body.
 
 > **Daily routine (2026-09-25).** Most refresh work now happens in small
 > daily increments. The 10:00 cloud routine follows
