@@ -7,6 +7,9 @@ name: Private info
 on:
   pull_request:
     types: [opened, reopened, synchronize, edited]
+  # Merge messages and direct pushes never pass through a pull request check.
+  push:
+    branches: [main]
 
 permissions:
   contents: read
@@ -23,7 +26,16 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
+      - name: No private details or co-authors on main
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # After a force-push the old tip is gone; check the newest commit.
+          git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE=HEAD~1
+          python3 tools/check_private_info.py --commits "$BEFORE..HEAD"
       - name: No private details in commits or PR text
+        if: github.event_name == 'pull_request'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}

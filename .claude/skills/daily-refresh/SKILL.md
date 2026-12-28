@@ -354,7 +354,8 @@ position. If the GitHub tool creates it as a draft, mark it ready
 (`draft: false`), because a draft can't be merged. Then squash-merge it into
 `main`. **Commit
 messages and PR bodies must carry no AI attribution:** no Co-Authored-By
-trailer, no "Generated with" footer, no "Requested by" line, no session or
+trailer for any agent (Claude, Codex or other), in the squash-merge message
+too, no "Generated with" footer, no "Requested by" line, no session or
 project link. Run `python3 tools/check_private_info.py --commits
 origin/main..HEAD` before the push and `--text FILE` on the PR body before
 posting it; fix every hit. Saving PR text from the cloud re-adds a plain

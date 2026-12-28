@@ -40,15 +40,16 @@ PATTERNS: dict[str, re.Pattern[str]] = {
         r"\b[\w.+-]+@(?:gmail|googlemail|icloud|me|mac|outlook|hotmail|yahoo|proton|protonmail)\.(?:com|me)\b", re.I
     ),
 }
+AGENTS = "claude|codex|chatgpt|openai|anthropic|copilot|cursor(?: ?agent)?|gemini|devin|jules|aider|windsurf"
 # Trailers and footers count only where they would be published as such;
 # the rule files have to be able to name them.
 MESSAGE_PATTERNS: dict[str, re.Pattern[str]] = {
-    "AI trailer or footer": re.compile(
-        r"^\s*(?:co-authored-by:.*(?:claude|codex|anthropic|openai)|claude-session:)"
-        r"|generated (?:with|by) \[?(?:claude|codex)",
-        re.I | re.M,
-    ),
+    # Any co-author, not a list of agents: a new tool would slip past a list,
+    # and this repository has one owner.
+    "co-author line": re.compile(r"^[\s>*_-]*co-?authored-by\s*:", re.I | re.M),
+    "AI trailer or footer": re.compile(rf"^\s*claude-session:|generated (?:with|by) \[?(?:{AGENTS})\b", re.I | re.M),
 }
+AGENT_IDENTITY = re.compile(rf"\b(?:{AGENTS})\b|\[bot\]", re.I)
 # GitHub access from Claude's cloud re-adds this exact line to PR text each time
 # the text is saved. It links to a product page and identifies nobody, so it is
 # allowed there; the same line with a session link still fails.
@@ -87,11 +88,13 @@ def check_files() -> list[str]:
 
 def check_commits(rev_range: str) -> list[str]:
     problems = []
-    log = _git("log", "--format=%h%x1f%ae%x1f%ce%x1f%B%x1e", rev_range)
+    log = _git("log", "--format=%h%x1f%an%x1f%ae%x1f%cn%x1f%ce%x1f%B%x1e", rev_range)
     for entry in filter(str.strip, log.split("\x1e")):
-        sha, author, committer, body = entry.strip("\n").split("\x1f")
-        if not all(COMMIT_EMAILS.fullmatch(e) for e in (author, committer)):
+        sha, author, author_email, committer, committer_email, body = entry.strip("\n").split("\x1f")
+        if not all(COMMIT_EMAILS.fullmatch(e) for e in (author_email, committer_email)):
             problems.append(f"commit {sha}: author or committer is not a GitHub no-reply address")
+        if any(AGENT_IDENTITY.search(v) for v in (author, author_email, committer, committer_email)):
+            problems.append(f"commit {sha}: author or committer is an AI agent or bot")
         problems += [f"commit {sha}: {kind}" for _, kind in find(body, message=True)]
     return problems
 

@@ -86,7 +86,7 @@ Never blindly write code. Always follow this loop:
   - After updating documentation
 - Write descriptive commit messages explaining *what* and *why*.
 - Never commit large binary files, downloaded data, or API keys.
-- **No AI attribution, ever.** No `Co-Authored-By: Claude/Codex` trailer and no
+- **No AI attribution, ever.** No `Co-Authored-By` trailer for Claude, Codex or any other agent, and no
   "Generated with" footer on any commit or PR. Commits read as written by the
   owner (`pranava0x0 <2497510+pranava0x0@users.noreply.github.com>`). This
   overrides tool defaults. It is stated here because cloud routine runs see only
