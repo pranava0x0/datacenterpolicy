@@ -222,7 +222,9 @@ def test_rate_case_milestone_is_due_the_day_after(monkeypatch) -> None:
     assert rq.derived_follow_ups()["state:NC"][0]["due"] == "2026-10-01"
     rc["status"] = "approved"
     # federal deadlines are derived from data/federal_watch.json, not from these records
-    assert {k for k in rq.derived_follow_ups() if not k.startswith("federal:")} == set()
+    # (nor from the watches, which are also configured, not derived from records)
+    watched = {w["unit"] for w in rq.load_federal_watch().get("watches", [])}
+    assert {k for k in rq.derived_follow_ups() if not k.startswith("federal:") and k not in watched} == set()
 
 
 # --- the generated backlog block ---------------------------------------------------
@@ -419,3 +421,45 @@ def test_run_plan_includes_a_federal_unit_in_a_normal_run(tmp_ledger, monkeypatc
     monkeypatch.setattr(rq, "derived_follow_ups", lambda: {})
     plan = rq.run_plan(rq.merged_units(), date(2026, 12, 18), n=4)
     assert any(u.kind == "federal" for u, _ in plan)
+
+
+# --- standing watches (data/federal_watch.json "watches") ---------------------------
+
+_WATCH = {"id": "t-watch", "unit": "state:NY", "from": "2027-01-01", "every_days": 3,
+          "until": "2027-03-31", "what": "amendment",
+          "sources": [{"name": "bill page", "url": "https://example.gov/bill"}]}
+
+
+@pytest.fixture
+def synthetic_watch(monkeypatch):
+    """Synthetic: the real watch is deleted when its event happens."""
+    real = rq.load_federal_watch()
+    monkeypatch.setattr(rq, "load_federal_watch", lambda: {**real, "watches": [_WATCH]})
+
+
+def test_every_configured_watch_is_well_formed() -> None:
+    units = rq.derive_units()
+    for w in rq.load_federal_watch().get("watches", []):
+        assert w["unit"] in units, w["id"]
+        assert w["sources"] and w["every_days"] > 0 and w["what"], w["id"]
+        assert date.fromisoformat(w["from"]) <= date.fromisoformat(w["until"]), w["id"]
+        assert all(s["url"].startswith("https://") for s in w["sources"]), w["id"]
+
+
+def _mine():
+    return [f for f in rq.derived_follow_ups().get("state:NY", []) if "t-watch" in f["what"]]
+
+
+def test_a_watch_comes_due_repeats_and_is_clamped(tmp_ledger, synthetic_watch) -> None:
+    key = "state:NY"
+    assert [f["due"] for f in _mine()] == ["2027-01-01"]
+    rq.mark(key, "bill not yet filed", [], date(2027, 1, 5), False, None, followups_only=True)
+    assert [f["due"] for f in _mine()] == ["2027-01-08"]
+    rq.mark(key, "late", [], date(2027, 3, 30), False, None, followups_only=True)
+    assert [f["due"] for f in _mine()] == ["2027-03-31"]  # 3/30 + 3 days is clamped to `until`
+
+
+def test_an_ended_watch_asks_to_be_deleted(tmp_ledger, synthetic_watch) -> None:
+    rq.mark("state:NY", "nothing", [], date(2027, 3, 31), False, None, followups_only=True)
+    out = _mine()
+    assert [f["due"] for f in out] == ["2027-04-01"] and "delete the watch" in out[0]["what"]

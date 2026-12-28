@@ -221,6 +221,18 @@ Config is `data/federal_watch.json`; `--unit <key>` prints its `sources` and
    agency's page. Anything uncertain becomes a lead under `#### federal:<x>`.
    Do not add or edit a BAAJA statute record here; that is a curated task.
 
+### 2f. Standing watches
+A `watches` entry in `data/federal_watch.json` puts a recurring check on any
+unit (now `state:NY`: the January chapter amendment to S10642/A11560). It
+arrives as a derived follow-up whose text names the sources to open. Open them
+all, look for the amendment under its *own* bill number, then
+`--mark <unit> --followups-only --summary "<what you found>"`; the watch comes
+due again after `every_days`. A check of that unit for any other reason also
+resets it, so name the watched item in the summary. When the event happens,
+update the records, then delete the watch entry in the same PR. Script-blocked
+sites (nysenate.gov, governor.ny.gov) need WebFetch. If WebFetch is unavailable,
+still mark the check but name each source you could not read in `--summary`.
+
 ## 3. Editorial rules (each one has burned this project)
 
 - **`country:XX` units (international, v6) — English sources only.** Records
