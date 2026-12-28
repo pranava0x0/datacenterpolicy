@@ -273,6 +273,21 @@ def derived_follow_ups() -> dict[str, list[dict]]:
                     "derived": True,
                 })
     ledger_units = load_ledger()["units"]
+    for w in load_federal_watch().get("watches", []):
+        # A standing check: due every `every_days` from the unit's last review or
+        # check (or from `from`), until `until`. Review or check clears it.
+        entry = ledger_units.get(w["unit"], {})
+        seen = [date.fromisoformat(x) for x in
+                (entry.get("last_reviewed"), (entry.get("last_check") or {}).get("date")) if x]
+        start = date.fromisoformat(w["from"])
+        due = max(start, max(seen) + timedelta(days=w["every_days"])) if seen else start
+        if due <= date.fromisoformat(w["until"]):
+            out.setdefault(w["unit"], []).append({
+                "due": due.isoformat(),
+                "what": f"watch `{w['id']}`: {w['what']} Sources: "
+                        + "; ".join(f"{x['name']} {x['url']}" for x in w["sources"]),
+                "derived": True,
+            })
     for dl in federal_deadlines():
         entry = ledger_units.get(dl["unit"], {})
         seen = [date.fromisoformat(x) for x in

@@ -222,7 +222,9 @@ def test_rate_case_milestone_is_due_the_day_after(monkeypatch) -> None:
     assert rq.derived_follow_ups()["state:NC"][0]["due"] == "2026-10-01"
     rc["status"] = "approved"
     # federal deadlines are derived from data/federal_watch.json, not from these records
-    assert {k for k in rq.derived_follow_ups() if not k.startswith("federal:")} == set()
+    # (nor from the watches, which are also configured, not derived from records)
+    watched = {w["unit"] for w in rq.load_federal_watch()["watches"]}
+    assert {k for k in rq.derived_follow_ups() if not k.startswith("federal:") and k not in watched} == set()
 
 
 # --- the generated backlog block ---------------------------------------------------
@@ -419,3 +421,29 @@ def test_run_plan_includes_a_federal_unit_in_a_normal_run(tmp_ledger, monkeypatc
     monkeypatch.setattr(rq, "derived_follow_ups", lambda: {})
     plan = rq.run_plan(rq.merged_units(), date(2026, 12, 18), n=4)
     assert any(u.kind == "federal" for u, _ in plan)
+
+
+# --- standing watches (data/federal_watch.json "watches") ---------------------------
+
+
+def test_every_watch_names_a_unit_sources_and_a_window() -> None:
+    units = rq.derive_units()
+    for w in rq.load_federal_watch()["watches"]:
+        assert w["unit"] in units, w["id"]
+        assert w["sources"] and w["every_days"] > 0 and w["what"], w["id"]
+        assert date.fromisoformat(w["from"]) <= date.fromisoformat(w["until"]), w["id"]
+        assert all(s["url"].startswith("https://") for s in w["sources"]), w["id"]
+
+
+def test_a_watch_comes_due_repeats_and_ends(tmp_ledger) -> None:
+    w = rq.load_federal_watch()["watches"][0]
+    key = w["unit"]
+
+    def mine():
+        return [f for f in rq.derived_follow_ups().get(key, []) if f["what"].startswith(f"watch `{w['id']}`")]
+
+    assert [f["due"] for f in mine()] == [w["from"]]
+    rq.mark(key, "bill not yet filed", [], date(2027, 1, 5), False, None, followups_only=True)
+    assert [f["due"] for f in mine()] == ["2027-01-08"]  # every_days after the check
+    rq.mark(key, "still nothing", [], date.fromisoformat(w["until"]), False, None, followups_only=True)
+    assert mine() == []  # past `until`, the watch stops
