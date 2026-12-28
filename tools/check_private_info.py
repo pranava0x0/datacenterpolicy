@@ -28,7 +28,10 @@ PATTERNS: dict[str, re.Pattern[str]] = {
         r"/Users/(?!<|\.\.\.)[\w.-]+|(?<![\w./-])/home/(?:user|claude|ubuntu)/"
         r"|/tmp/claude-\d+|-Users-\w+-|~/(?:Projects|Library|Downloads|Desktop|Documents|\.claude|\.codex)/"
     ),
-    "computer name": re.compile(r"\b[\w-]+\.mynetworksettings\.com\b|\b\w+s-(?:MacBook|Mac-?mini|Mini)\b", re.I),
+    "computer name": re.compile(
+        # "-Mini" alone is case-sensitive so that source URLs ending "...s-mini" pass.
+        r"(?i:\b[\w-]+\.mynetworksettings\.com\b|\b\w+s-(?:MacBook|Mac-?mini)\b)|\b[A-Z][a-z]+s-Mini\b"
+    ),
     "session link or id": re.compile(
         r"(?:claude\.ai/(?:code/(?:session|project)|chat|project)|chatgpt\.com/(?:c|s|codex/tasks))/?[\w/?=-]*\w"
         r"|\b(?:session|cse|cmsg|chan|env|trig|toolu)_01\w{10,}"

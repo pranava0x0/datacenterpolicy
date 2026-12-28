@@ -21,6 +21,7 @@ def test_tracked_files_hold_no_private_details() -> None:
         ("https://claude.ai/code/project/chan_x?thread=y", "session link or id"),
         ("run trig_01AbCdEfGhIjKlMn", "session link or id"),
         ("write to someone@gmail.com", "personal email"),
+        ("Someones-Mini", "computer name"),
         ("me@someones-air.mynetworksettings.com", "computer name"),
     ],
 )
@@ -46,6 +47,7 @@ def test_message_trailers_are_caught_only_in_messages(text: str) -> None:
     [
         "https://www.king-george.va.us/m/newsflash/home/detail/2251",
         "https://www.duke-energy.com/home/billing/dec-nc-rate-case",
+        "https://example.com/news/reactors-mini",
         "press@nscale.com",
         "2497510+pranava0x0@users.noreply.github.com",
         "Set up runs at claude.ai/code/routines.",
