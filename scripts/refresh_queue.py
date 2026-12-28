@@ -280,10 +280,18 @@ def derived_follow_ups() -> dict[str, list[dict]]:
         seen = [date.fromisoformat(x) for x in
                 (entry.get("last_reviewed"), (entry.get("last_check") or {}).get("date")) if x]
         start = date.fromisoformat(w["from"])
+        until = date.fromisoformat(w["until"])
         due = max(start, max(seen) + timedelta(days=w["every_days"])) if seen else start
-        if due <= date.fromisoformat(w["until"]):
+        if seen and max(seen) >= until:
             out.setdefault(w["unit"], []).append({
-                "due": due.isoformat(),
+                "due": (until + timedelta(days=1)).isoformat(),
+                "what": f"watch `{w['id']}` ended {until}: record the outcome, then delete the watch "
+                        "from data/federal_watch.json (or extend `until` if the event is still pending)",
+                "derived": True,
+            })
+        else:
+            out.setdefault(w["unit"], []).append({
+                "due": min(due, until).isoformat(),  # a late check never skips the last window
                 "what": f"watch `{w['id']}`: {w['what']} Sources: "
                         + "; ".join(f"{x['name']} {x['url']}" for x in w["sources"]),
                 "derived": True,
