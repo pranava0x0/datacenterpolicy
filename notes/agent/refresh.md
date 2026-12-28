@@ -57,8 +57,9 @@ claude.ai/code/routines.
   version of the v1.19 "live link ≠ verified claim" rule. A BLOCKED site
   (bot wall) needs a WebFetch read in the run, and the run lists it as not
   machine-verified.
-- **Merge policy:** the routine squash-merges to `main` when `refresh.py` and
-  the unit tests pass, matching the owner's other refresh routines, because
+- **Merge policy:** the routine squash-merges to `main` when `refresh.py`,
+  the unit tests and the finished CI run, browser tests included, all pass
+  (owner, 2026-12-28: never merge while CI is running), matching the owner's other refresh routines, because
   a merge is a deploy. This is an open decision (BACKLOG §1). It also keeps
   the ledger moving: unmerged runs would start from a stale ledger and redo
   the same units. The routine never adds companies, marks `contested`,
