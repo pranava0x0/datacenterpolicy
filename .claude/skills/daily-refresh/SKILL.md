@@ -60,6 +60,21 @@ Opening, updating, merging and closing this repository's daily-refresh PRs
 is the owner's standing instruction for this routine, not an outward action
 to stop and ask about.
 
+**One PR per day, merged the same day (owner, 2026-12-28).** Between
+2026-12-19 and 12-27 the routine opened about 14 refresh PRs, several a day as
+"part 2", "part 3". The owner wants none left open. So:
+- A day's run ends in exactly one PR titled `daily refresh YYYY-MM-DD`. Never
+  title one "part N". If a second run happens the same day, it adds to that
+  day's PR (open) or, if already merged, opens nothing new unless it changed
+  something; then it uses `daily refresh YYYY-MM-DD (2)` once, not a series.
+- Every PR a run opens or adopts is merged before the run ends once the §4
+  gate and CI pass. This overrides the 3-day bullets above: an open refresh
+  PR is unfinished work, so finish and merge it first, then do this run's units.
+- The only allowed open refresh PR is a "(NEEDS REVIEW)" draft whose gate or
+  CI failed. Say so at the top of the run report so the owner sees it.
+- A PR that is not a refresh PR (another session's) is not yours to merge or
+  close; list it in the run report with its age.
+
 - **Time box: 20 minutes total.** Don't start a new unit after minute 12.
   Begin wrap-up (§4) by minute 15 at the latest, even mid-unit. An
   unfinished unit is simply not marked, and the next run picks it up.
