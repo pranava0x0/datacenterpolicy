@@ -15090,6 +15090,221 @@
           ]
         }
       }
+    },
+    {
+      "id": "crusoe-abilene-stem-trades-scholarships-2026",
+      "company_slug": "crusoe",
+      "theme": "education",
+      "statement": "Crusoe will commit $150,000 to each district’s education foundation to fund one-time awards for graduating seniors pursuing STEM degrees, skilled-trade training, technical certifications or apprenticeships, and for high school students taking dual-credit STEM and career and technical education (CTE) courses.",
+      "source_url": "https://www.crusoe.ai/resources/newsroom/crusoe-stem-skilled-trades-scholarships-abilene-wylie-isd",
+      "source_title": "Crusoe — $300,000 for STEM and skilled trades scholarships, Abilene ISD and Wylie ISD (Nov. 23, 2026)",
+      "captured_at": "2026-12-28",
+      "published_at": "2026-11-23",
+      "project_id": "crusoe-abilene-tx",
+      "metric": {
+        "value": 300000.0,
+        "unit": "usd",
+        "kind": "community_investment"
+      },
+      "field_evidence": {
+        "statement": {
+          "value": "Crusoe will commit $150,000 to each district’s education foundation to fund one-time awards for graduating seniors pursuing STEM degrees, skilled-trade training, technical certifications or apprenticeships, and for high school students taking dual-credit STEM and career and technical education (CTE) courses.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.crusoe.ai/resources/newsroom/crusoe-stem-skilled-trades-scholarships-abilene-wylie-isd",
+              "title": "Crusoe — $300,000 for STEM and skilled trades scholarships, Abilene ISD and Wylie ISD (Nov. 23, 2026)",
+              "quote": "Crusoe will commit $150,000 to each district’s education foundation to fund one-time awards for graduating seniors pursuing STEM degrees, skilled-trade training, technical certifications or apprenticeships, and for high school students taking dual-credit STEM and career and technical education (CTE) courses.",
+              "published_at": "2026-11-23"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "crusoe-abilene-united-way-housing-2026",
+      "company_slug": "crusoe",
+      "theme": "community_grants",
+      "statement": "Oracle, OpenAI, Crusoe, and Vantage have committed $1,500,000 to United Way of Abilene’s United We CARE (Community Assistance for Rent and Essentials) relief fund to support families in the Big Country.",
+      "source_url": "https://www.crusoe.ai/resources/newsroom/united-way-abilene-housing-assistance",
+      "source_title": "Crusoe newsroom — United Way of Abilene housing assistance with Oracle, OpenAI, Crusoe and Vantage (Dec. 8, 2026)",
+      "captured_at": "2026-12-28",
+      "published_at": "2026-12-08",
+      "project_id": "crusoe-abilene-tx",
+      "field_evidence": {
+        "statement": {
+          "value": "Oracle, OpenAI, Crusoe, and Vantage have committed $1,500,000 to United Way of Abilene’s United We CARE (Community Assistance for Rent and Essentials) relief fund to support families in the Big Country.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.crusoe.ai/resources/newsroom/united-way-abilene-housing-assistance",
+              "title": "Crusoe newsroom — United Way of Abilene housing assistance with Oracle, OpenAI, Crusoe and Vantage (Dec. 8, 2026)",
+              "quote": "Oracle, OpenAI, Crusoe, and Vantage have committed $1,500,000 to United Way of Abilene’s United We CARE (Community Assistance for Rent and Essentials) relief fund to support families in the Big Country.",
+              "published_at": "2026-12-08"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "crusoe-goodnight-wind-surplus-2026",
+      "company_slug": "crusoe",
+      "theme": "energy",
+      "statement": "When wind generation exceeds campus demand, surplus power is supplied back to the grid – benefiting local ratepayers and reducing curtailment of West Texas wind energy.",
+      "source_url": "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+      "source_title": "Crusoe — Crusoe developing data center campus in Armstrong County, Texas (Sept. 28, 2026)",
+      "captured_at": "2026-12-28",
+      "published_at": "2026-09-28",
+      "project_id": "crusoe-goodnight-tx",
+      "field_evidence": {
+        "statement": {
+          "value": "When wind generation exceeds campus demand, surplus power is supplied back to the grid – benefiting local ratepayers and reducing curtailment of West Texas wind energy.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+              "title": "Crusoe — Crusoe developing data center campus in Armstrong County, Texas (Sept. 28, 2026)",
+              "quote": "When wind generation exceeds campus demand, surplus power is supplied back to the grid – benefiting local ratepayers and reducing curtailment of West Texas wind energy.",
+              "published_at": "2026-09-28"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "crusoe-goodnight-water-closed-loop-2026",
+      "company_slug": "crusoe",
+      "theme": "water",
+      "statement": "The project will utilize a closed-loop, non-evaporative liquid cooling system, which is designed to significantly limit the facility's water footprint to primarily domestic uses such as kitchens.",
+      "source_url": "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+      "source_title": "Crusoe — Crusoe developing data center campus in Armstrong County, Texas (Sept. 28, 2026)",
+      "captured_at": "2026-12-28",
+      "published_at": "2026-09-28",
+      "project_id": "crusoe-goodnight-tx",
+      "field_evidence": {
+        "statement": {
+          "value": "The project will utilize a closed-loop, non-evaporative liquid cooling system, which is designed to significantly limit the facility's water footprint to primarily domestic uses such as kitchens.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+              "title": "Crusoe — Crusoe developing data center campus in Armstrong County, Texas (Sept. 28, 2026)",
+              "quote": "The project will utilize a closed-loop, non-evaporative liquid cooling system, which is designed to significantly limit the facility's water footprint to primarily domestic uses such as kitchens.",
+              "published_at": "2026-09-28"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "crusoe-goodnight-tax-revenue-ser-2026",
+      "company_slug": "crusoe",
+      "theme": "tax_revenue",
+      "statement": "According to a recent study by SER, the project will generate an estimated $28 million in local tax revenue each year, and more than $2.4 billion in local tax revenue over the life of the project.",
+      "source_url": "https://www.crusoe.ai/resources/blog/building-community-in-texas",
+      "source_title": "Crusoe — Building community in Texas (Oct. 9, 2026)",
+      "captured_at": "2026-12-28",
+      "published_at": "2026-10-09",
+      "project_id": "crusoe-goodnight-tx",
+      "field_evidence": {
+        "statement": {
+          "value": "According to a recent study by SER, the project will generate an estimated $28 million in local tax revenue each year, and more than $2.4 billion in local tax revenue over the life of the project.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.crusoe.ai/resources/blog/building-community-in-texas",
+              "title": "Crusoe — Building community in Texas (Oct. 9, 2026)",
+              "quote": "According to a recent study by SER, the project will generate an estimated $28 million in local tax revenue each year, and more than $2.4 billion in local tax revenue over the life of the project.",
+              "published_at": "2026-10-09"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "google-armstrong-energy-impact-fund-tema-2026",
+      "company_slug": "google",
+      "theme": "energy",
+      "statement": "The Energy Management Alliance (TEMA) to expand energy manager training to rural communities and fund efficiency upgrades in public buildings in Armstrong, Ellis, Haskell and Wilbarger Counties.",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/texas-energy-impact-fund/",
+      "source_title": "Google — Texas Energy Impact Fund first recipients",
+      "captured_at": "2026-12-28",
+      "published_at": "2026-05-21",
+      "project_id": "google-armstrong-tx",
+      "field_evidence": {
+        "statement": {
+          "value": "The Energy Management Alliance (TEMA) to expand energy manager training to rural communities and fund efficiency upgrades in public buildings in Armstrong, Ellis, Haskell and Wilbarger Counties.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/texas-energy-impact-fund/",
+              "title": "Google — Texas Energy Impact Fund first recipients",
+              "quote": "The Energy Management Alliance (TEMA) to expand energy manager training to rural communities and fund efficiency upgrades in public buildings in Armstrong, Ellis, Haskell and Wilbarger Counties.",
+              "published_at": "2026-05-21"
+            }
+          ]
+        }
+      }
     }
   ]
 }

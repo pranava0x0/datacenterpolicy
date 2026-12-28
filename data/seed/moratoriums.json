@@ -6050,10 +6050,17 @@
       "summary": "The Paulding County Board of Commissioners voted unanimously on July 28, 2026 to suspend new data center applications, zoning requests and civil plan reviews until January 1, 2027, while the county updates its development codes.",
       "source_url": "https://www.fox5atlanta.com/news/paulding-county-approves-data-center-moratorium-freezing-projects",
       "source_title": "FOX 5 Atlanta — Paulding County approves data center moratorium, freezing projects",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-28",
       "city_council_vote": "unanimous",
       "enacted_by": "Board of Commissioners",
-      "session": "2026"
+      "session": "2026",
+      "ends_on": "2027-01-01",
+      "resources": [
+        {
+          "url": "https://spectrumlocalnews.com/ga/georgia/news/2026/08/03/paulding-county-hits-pause-on-new-data-centers",
+          "title": "Spectrum News — Paulding County hits pause on new data centers (Aug. 3, 2026)"
+        }
+      ]
     },
     {
       "id": "denton-tx-2026-08",
@@ -6276,16 +6283,27 @@
       "state_code": "MO",
       "status": "enacted",
       "enacted_date": "2026-06-22",
-      "duration_months": 6,
-      "duration_description": "180 days",
+      "duration_months": 9,
+      "duration_description": "180 days, extended 90 days on December 7, 2026 (Ordinance 6166): runs from December 23, 2026 until March 23, 2027.",
       "key_reasons": [],
-      "summary": "The Jackson County Legislature passed an ordinance implementing a 180-day moratorium on processing data center and battery energy storage system land use applications on June 22, 2026, with eight votes in favor and one excused. The measure is meant to allow time to develop long-term policy and County Code provisions.",
+      "summary": "The Jackson County Legislature passed an ordinance implementing a 180-day moratorium on processing data center and battery energy storage system land use applications on June 22, 2026, with eight votes in favor and one excused. The measure is meant to allow time to develop long-term policy and County Code provisions. On December 7, 2026 the Legislature passed Ordinance 6166, 6-0 with two absent and one excused, extending it by 90 days until March 23, 2027; the County Executive signed it on December 9.",
       "source_url": "https://www.kctv5.com/2026/06/22/jackson-county-legislature-passes-180-day-moratorium-data-center-applications/",
       "source_title": "KCTV5 — Jackson County legislature passes 6-month moratorium on data center applications",
       "enacted_by": "County Legislature",
       "session": "2026",
-      "captured_at": "2026-10-19",
-      "city_council_vote": "8 in favor, 1 excused"
+      "captured_at": "2026-12-28",
+      "city_council_vote": "8 in favor, 1 excused",
+      "ends_on": "2027-03-23",
+      "resources": [
+        {
+          "url": "https://jacksonco.legistar1.com/jacksoncounty/attachments/b0bb806d-deed-49b6-9eec-c2d1d8a339de.pdf",
+          "title": "Jackson County, MO — Ordinance 6166 as adopted (90-day extension)"
+        },
+        {
+          "url": "https://www.examiner.net/2026/12/09/news/h1-county-extends-data-center-moratorium-h1/",
+          "title": "The Examiner — Jackson County extends data center moratorium (Dec. 9, 2026)"
+        }
+      ]
     },
     {
       "id": "jasper-county-sc-2026-09",
@@ -7319,9 +7337,9 @@
       "status": "enacted",
       "enacted_date": "2026-10-20",
       "effective_date": "2026-10-20",
-      "captured_at": "2026-12-18",
+      "captured_at": "2026-12-28",
       "enacted_by": "City Council",
-      "duration_description": "Extended December 1, 2026. The city confirms the vote but gives no new end date on its project page. Original term of 45 days.",
+      "duration_description": "45 days from October 20, 2026; extended December 1, 2026 for up to 10 months and 15 days (Ordinance 26-13).",
       "key_reasons": [
         "energy",
         "water",
@@ -7329,7 +7347,7 @@
         "noise"
       ],
       "session": "2026",
-      "summary": "Hayward City Council voted unanimously on October 20, 2026 to impose an immediate 45-day moratorium on approval of new data centers and expansions of existing data centers while staff studies their impacts and potential regulations. The ordinance allows renewals of valid business licenses and building permits for existing or approved facilities; a two-year pause would require extensions. On December 1, 2026 the City Council extended the moratorium.",
+      "summary": "Hayward City Council voted unanimously on October 20, 2026 to impose an immediate 45-day moratorium on approval of new data centers and expansions of existing data centers while staff studies their impacts and potential regulations. The ordinance allows renewals of valid business licenses and building permits for existing or approved facilities; a two-year pause would require extensions. On December 1, 2026 the City Council adopted Ordinance 26-13, extending the moratorium for up to 10 months and 15 days.",
       "source_url": "https://www.hayward-ca.gov/discover/news/oct26/hayward-city-council-enacts-immediate-moratorium-new-data-centers",
       "source_title": "City of Hayward — Council enacts immediate moratorium on new data centers",
       "resources": [
@@ -7340,8 +7358,17 @@
         {
           "url": "https://hayward-ca.gov/business/for-developers/data-center-development-applications",
           "title": "City of Hayward — Data Center Development Applications (December 1, 2026 extension)"
+        },
+        {
+          "url": "https://hayward.legistar1.com/hayward/attachments/d091bf20-46ba-4a5b-93db-d532c0d69c06.pdf",
+          "title": "City of Hayward — Attachment II, urgency extension ordinance (agenda draft, December 1, 2026)"
+        },
+        {
+          "url": "https://webapi.legistar.com/v1/hayward/matters/11131/histories",
+          "title": "City of Hayward Legistar record — PH 26-044, December 1, 2026 council action"
         }
-      ]
+      ],
+      "duration_months": 12
     },
     {
       "id": "sabattus-me-2026-11",
@@ -9430,16 +9457,27 @@
       "bill_number": null,
       "source_url": "https://sanjosespotlight.com/san-jose-enacts-temporary-data-center-moratorium/",
       "source_title": "San José Spotlight — San Jose enacts temporary data center moratorium (Nov. 17, 2026)",
-      "captured_at": "2026-11-23",
+      "captured_at": "2026-12-28",
       "enacted_by": "City Council",
-      "duration_description": "Lapses once the city's new data center standards take effect; the council was scheduled to take up the standards on Dec. 8, 2026.",
+      "duration_description": "Ended December 8, 2026, when the council adopted data center standards. It paused land use approvals until those standards were approved.",
       "key_reasons": [
         "energy",
         "water",
         "air_quality",
         "noise"
       ],
-      "summary": "San Jose's City Council unanimously approved a temporary moratorium on Tuesday, November 17, 2026, pausing all land use approvals for data centers and other large energy-use projects while it finalizes data center standards setting minimum benchmarks for energy and water use, air pollution and noise. The moratorium lapses once those standards take effect."
+      "summary": "San Jose's City Council unanimously approved a temporary moratorium on Tuesday, November 17, 2026, pausing all land use approvals for data centers and other large energy-use projects while it finalizes data center standards setting minimum benchmarks for energy and water use, air pollution and noise. The pause ran until the council approved the standards, which it did on December 8, 2026, by 10-1. At that meeting the council rejected a separate 45-day moratorium.",
+      "lifted_date": "2026-12-08",
+      "resources": [
+        {
+          "url": "https://legistar.granicus.com/sanjose/attachments/606a2feb-7963-48e4-af7d-ded74f42e041.pdf",
+          "title": "City of San José — council memorandum, Pause on Data Center and Large Energy Use Project Approvals (November 17, 2026 agenda)"
+        },
+        {
+          "url": "https://sanjosespotlight.com/san-jose-adopts-development-standards-for-data-centers/",
+          "title": "San José Spotlight — San Jose adopts development standards for data centers (Dec. 8, 2026)"
+        }
+      ]
     },
     {
       "id": "lea-county-nm-2026-11",
