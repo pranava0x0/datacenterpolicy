@@ -158,13 +158,13 @@ or navigation change and report the before/after in the PR.
   every third-party script (html2pdf, Leaflet).
 - Bugs and fixes go in commit messages; leads and deferred work in
   `BACKLOG.md`; reusable lessons in the matching companion file.
-- Attribution: AI involvement is disclosed in plain text in each commit body
-  and PR description ("Models and agents: …"). **No agent is ever a
-  co-author** (owner, 2026-12-28): Claude, Codex, Copilot or any other tool is
-  never a commit's author, committer or `Co-Authored-By`, in a commit, a
-  squash-merge message or PR text, whatever the tool's default says. No
-  tool-branded footer. `.claude/settings.json` turns Claude Code's off, and CI
-  fails any co-author line. Pass your own `commit_message` when
+- Attribution: commits and PRs name no AI tool or model. No `Co-Authored-By`
+  AI trailer, no tool-branded footer and no "Models and agents" line
+  (owner, 2026-12-28). **No agent is ever a co-author**: Claude, Codex, Copilot
+  or any other tool is never a commit's author, committer or
+  `Co-Authored-By`, in a commit, a squash-merge message or PR text, whatever
+  the tool's default says. `.claude/settings.json` turns Claude Code's off,
+  and CI fails any of these. Pass your own `commit_message` when
   squash-merging, since GitHub's default copies every commit's text.
 - Everything pushed is public (owner, 2026-12-27): files, commit messages,
   branch names, PR titles, PR text and comments carry no session or project

@@ -47,6 +47,14 @@ MESSAGE_PATTERNS: dict[str, re.Pattern[str]] = {
     # Any co-author, not a list of agents: a new tool would slip past a list,
     # and this repository has one owner.
     "co-author line": re.compile(r"^[\s>*_-]*co-?authored-by\s*:", re.I | re.M),
+    # Not bare vendor names: Anthropic, OpenAI and Microsoft are tracked companies.
+    "AI tool or model named": re.compile(
+        r"\bmodels? and agents?\s*:|\bclaude (?:code|opus|sonnet|haiku|fable)\b|(?<!/)\bcodex\b|\bchatgpt\b(?!\.com)|\bgpt-\d"
+        # Names with other meanings (a cursor, a product) count only when credited with work.
+        r"|\b(?:review|writ|implement|generat|author|buil|ma[dk]e|creat|draft|edit|fix|assist|refactor|code)\w*"
+        rf"\s+(?:by|with|using|via)\s+\[?(?:{AGENTS})\b",
+        re.I,
+    ),
     "AI trailer or footer": re.compile(rf"^\s*claude-session:|generated (?:with|by) \[?(?:{AGENTS})\b", re.I | re.M),
 }
 AGENT_IDENTITY = re.compile(rf"\b(?:{AGENTS})\b|\[bot\]", re.I)
