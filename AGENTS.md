@@ -167,4 +167,5 @@ or navigation change and report the before/after in the PR.
   people's details, whatever a tool's default adds. Before a push run
   `python3 tools/check_private_info.py` and again with
   `--commits origin/main..HEAD`; check PR text with `--text FILE` before
-  posting it. CI runs all three.
+  posting it. Creating a PR from a cloud session can append a footer by
+  itself: read the body back and edit it out. CI runs all three.

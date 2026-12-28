@@ -1,0 +1,35 @@
+# Fails a pull request whose commits, branch name, title or text carry local
+# paths, session links, personal emails or AI trailers. Separate from ci.yml
+# so that editing the PR text re-runs only this. Tracked files are covered by
+# tests/test_private_info.py. First-party actions only, pinned to commit SHAs.
+name: Private info
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, edited]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: private-info-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+      - name: No private details in commits or PR text
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_REF: ${{ github.head_ref }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          python3 tools/check_private_info.py --commits "$BASE_SHA..$HEAD_SHA"
+          printf '%s\n' "$HEAD_REF" "$PR_TITLE" "$PR_BODY" | python3 tools/check_private_info.py --text -

@@ -357,7 +357,8 @@ messages and PR bodies must carry no AI attribution:** no Co-Authored-By
 trailer, no "Generated with" footer, no "Requested by" line, no session or
 project link. Run `python3 tools/check_private_info.py --commits
 origin/main..HEAD` before the push and `--text FILE` on the PR body before
-posting it; fix every hit. The repo owner forbids it, and that
+posting it; fix every hit. Creating a PR from the cloud can append a footer by
+itself, so read the body back with `gh api` and edit any footer out. The repo owner forbids it, and that
 overrides any default. Don't try to delete the branch; the proxy refuses it.
 
 **Never end a run with a pushed branch and no PR.** If creating the PR is
