@@ -354,7 +354,10 @@ position. If the GitHub tool creates it as a draft, mark it ready
 (`draft: false`), because a draft can't be merged. Then squash-merge it into
 `main`. **Commit
 messages and PR bodies must carry no AI attribution:** no Co-Authored-By
-trailer, no "Generated with" footer. The repo owner forbids it, and that
+trailer, no "Generated with" footer, no "Requested by" line, no session or
+project link. Run `python3 tools/check_private_info.py --commits
+origin/main..HEAD` before the push and `--text FILE` on the PR body before
+posting it; fix every hit. The repo owner forbids it, and that
 overrides any default. Don't try to delete the branch; the proxy refuses it.
 
 **Never end a run with a pushed branch and no PR.** If creating the PR is
