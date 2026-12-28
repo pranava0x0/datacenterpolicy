@@ -18043,6 +18043,167 @@
           ]
         }
       }
+    },
+    {
+      "id": "san-jose-ca-large-energy-projects-standards-2026",
+      "title": "San José, CA — uniform development standards for data centers and large energy projects",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "San José, CA",
+      "state_code": "CA",
+      "identifier": "Council Policy 6-39 and urgency ordinance (files 26-1280, 26-1282)",
+      "date": "2026-12-08",
+      "benefit_themes": [
+        "energy",
+        "water",
+        "jobs",
+        "infrastructure"
+      ],
+      "principles": [
+        "local_control",
+        "water",
+        "community_benefits"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "The standards will apply immediately to all data center projects in the city, including 12 now up for approval.",
+        "They include requirements that data centers use 100% carbon-neutral electricity, limit the use of diesel-powered back-up generators and report out important metrics like water and energy usage, as well as noise generation and sewer discharge.",
+        "the rules also prohibit so-called open loop cooling systems — those that continuously pump in water — from using potable water",
+        "developers must pay fees to help fund affordable housing and defray the costs of new electrical infrastructure needed to support such developments",
+        "require developers to employ skilled workers while constructing data centers and pay prevailing wages"
+      ],
+      "summary": "On December 8, 2026 the San José City Council voted 10-1, with Councilmember Pamela Campos opposed, to adopt standards for data centers and other large energy projects, effective immediately. They cover carbon-neutral electricity, backup generators, potable water use in cooling, metric reporting, labor and development fees. San José Spotlight reports a 10-megawatt threshold; the draft urgency ordinance in the agenda packet said 20 megawatts, and the final text was not found. The vote ended the approvals pause adopted November 17.",
+      "source_url": "https://sanjosespotlight.com/san-jose-adopts-development-standards-for-data-centers/",
+      "source_title": "San José Spotlight — San Jose adopts development standards for data centers (Dec. 8, 2026)",
+      "resources": [
+        {
+          "url": "https://legistar.granicus.com/sanjose/attachments/49fa4f07-8f66-4b7d-a8af-8dd1b1519c1d.pdf",
+          "title": "City of San José — draft urgency ordinance, item 8.1(a), December 8, 2026"
+        },
+        {
+          "url": "https://legistar.granicus.com/sanjose/attachments/1f91a012-95c1-4ffe-90af-4e20d6c6ec86.pdf",
+          "title": "City of San José — staff memorandum, Large Energy Projects Uniform Development Standards"
+        },
+        {
+          "url": "https://www.kqed.org/news/12113684/san-jose-welcomes-data-centers-with-new-standards",
+          "title": "KQED — San José Welcomes Data Centers, With New Standards"
+        }
+      ],
+      "related_moratorium_id": "san-jose-ca-2026-11",
+      "captured_at": "2026-12-28",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "The standards will apply immediately to all data center projects in the city, including 12 now up for approval.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sanjosespotlight.com/san-jose-adopts-development-standards-for-data-centers/",
+              "title": "San José Spotlight — San Jose adopts development standards for data centers (Dec. 8, 2026)",
+              "quote": "The standards will apply immediately to all data center projects in the city, including 12 now up for approval.",
+              "published_at": "2026-12-08"
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "They include requirements that data centers use 100% carbon-neutral electricity, limit the use of diesel-powered back-up generators and report out important metrics like water and energy usage, as well as noise generation and sewer discharge.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sanjosespotlight.com/san-jose-adopts-development-standards-for-data-centers/",
+              "title": "San José Spotlight — San Jose adopts development standards for data centers (Dec. 8, 2026)",
+              "quote": "They include requirements that data centers use 100% carbon-neutral electricity, limit the use of diesel-powered back-up generators and report out important metrics like water and energy usage, as well as noise generation and sewer discharge.",
+              "published_at": "2026-12-08"
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "the rules also prohibit so-called open loop cooling systems — those that continuously pump in water — from using potable water",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sanjosespotlight.com/san-jose-adopts-development-standards-for-data-centers/",
+              "title": "San José Spotlight — San Jose adopts development standards for data centers (Dec. 8, 2026)",
+              "quote": "the rules also prohibit so-called open loop cooling systems — those that continuously pump in water — from using potable water",
+              "published_at": "2026-12-08"
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "developers must pay fees to help fund affordable housing and defray the costs of new electrical infrastructure needed to support such developments",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sanjosespotlight.com/san-jose-adopts-development-standards-for-data-centers/",
+              "title": "San José Spotlight — San Jose adopts development standards for data centers (Dec. 8, 2026)",
+              "quote": "developers must pay fees to help fund affordable housing and defray the costs of new electrical infrastructure needed to support such developments",
+              "published_at": "2026-12-08"
+            }
+          ]
+        },
+        "key_terms[4]": {
+          "value": "require developers to employ skilled workers while constructing data centers and pay prevailing wages",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-28",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sanjosespotlight.com/san-jose-adopts-development-standards-for-data-centers/",
+              "title": "San José Spotlight — San Jose adopts development standards for data centers (Dec. 8, 2026)",
+              "quote": "require developers to employ skilled workers while constructing data centers and pay prevailing wages",
+              "published_at": "2026-12-08"
+            }
+          ]
+        }
+      }
     }
   ]
 }
