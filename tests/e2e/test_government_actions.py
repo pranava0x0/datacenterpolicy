@@ -38,7 +38,8 @@ def test_federal_tariffs_follow_their_jurisdiction_level(page: Page, base_url: s
 def test_laws_and_orders_stats_exclude_company_plans_on_every_pane(page: Page, base_url: str):
     # Codex on #163: the Latest pane's load callback restored the full count.
     page.goto(base_url + "/#policies/latest")
-    page.wait_for_function("() => state.moratoriums && state.policies", timeout=E2E_WAIT)
+    # Both start as [], which is truthy: wait for rows, or the count reads 0.
+    page.wait_for_function("() => state.moratoriums.length && governmentPolicies().length", timeout=E2E_WAIT)
     total = page.evaluate("() => governmentPolicies().length")
     expect(page.locator("#policy-stats")).to_contain_text(f"{total} Policy records")
 

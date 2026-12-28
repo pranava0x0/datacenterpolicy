@@ -2926,6 +2926,72 @@
       "source_url": "https://binje.com/tom-columns/in-kenilworth-coreweave-gets-its-pilot-after-a-night-of-misinformation-and-a-bit-of-mayhem/",
       "source_title": "BINJE — In Kenilworth, CoreWeave gets its PILOT (Dec. 17, 2026)",
       "single_source": true
+    },
+    {
+      "id": "resp-crusoe-abilene-tceq-preliminary-2026-08",
+      "project_id": "crusoe-abilene-tx",
+      "date": "2026-08-05",
+      "stance": "mixed",
+      "constituency": "regulator",
+      "summary": "TCEQ issued notices on Crusoe's three air permit applications for a gas power plant at the campus. The executive director's preliminary decision found the emissions subject to PSD review would not violate air quality regulations and prepared a draft permit; final approval has not been given.",
+      "source_url": "https://sanangelolive.com/news/business/2026-12-22/abilene-residents-question-crusoe-air-permits-stargate-power-plant-expansion",
+      "source_title": "San Angelo LIVE! — Abilene Residents Question Crusoe Air Permits for Stargate Power Plant Expansion (Dec. 22, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-crusoe-abilene-residents-air-permit-meeting-2026-12",
+      "project_id": "crusoe-abilene-tx",
+      "date": "2026-12-21",
+      "stance": "mixed",
+      "constituency": "residents",
+      "summary": "At a TCEQ public meeting on the proposed gas power plant, residents asked about pollution, emissions monitoring and quality of life. Some called for more communication, transparency and buffers between the facility and nearby homes, and said lost access to TCEQ records had made the applications harder to review.",
+      "source_url": "https://sanangelolive.com/news/business/2026-12-22/abilene-residents-question-crusoe-air-permits-stargate-power-plant-expansion",
+      "source_title": "San Angelo LIVE! — Abilene Residents Question Crusoe Air Permits for Stargate Power Plant Expansion (Dec. 22, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-crusoe-goodnight-resident-magar-2026-09",
+      "project_id": "crusoe-goodnight-tx",
+      "date": "2026-09-22",
+      "stance": "negative",
+      "constituency": "residents",
+      "summary": "At a community open house held by Google and Crusoe, Claude resident Elizabeth Magar said the development was taking away her ability to protect her family's ranch.",
+      "source_url": "https://abc7amarillo.com/newsletter-daily/open-house-held-as-data-center-impact-concerns-grow-in-armstrong-county-project-llano-google-crusoe",
+      "source_title": "KVII ABC 7 Amarillo — Open house held as data center impact concerns grow in Armstrong County (Sept. 22, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-crusoe-goodnight-judge-ensey-2026-09",
+      "project_id": "crusoe-goodnight-tx",
+      "date": "2026-09-22",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Armstrong County Judge Adam Ensey said the open house's one-on-one format could give the public meaningful answers about the project.",
+      "source_url": "https://abc7amarillo.com/newsletter-daily/open-house-held-as-data-center-impact-concerns-grow-in-armstrong-county-project-llano-google-crusoe",
+      "source_title": "KVII ABC 7 Amarillo — Open house held as data center impact concerns grow in Armstrong County (Sept. 22, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-xai-southaven-permit-board-appeal-2026-11",
+      "project_id": "xai-southaven-ms",
+      "date": "2026-11-10",
+      "stance": "mixed",
+      "constituency": "regulator",
+      "summary": "Mississippi's permit board rejected an appeal by the NAACP, Young, Gifted & Green and the Safe and Sound Coalition, leaving in place the March air permit for 41 permanent gas turbines. State Agriculture Commissioner Andy Gipson cast the lone dissenting vote.",
+      "source_url": "https://desotocountynews.com/mississippi-news/state-permit-board-rejects-appeal-of-spacexai-air-permits-in-southaven",
+      "source_title": "DeSoto County News — State permit board rejects appeal of SpaceXAI air permits in Southaven (Nov. 12, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-xai-southaven-memphis-noise-suit-2026-09",
+      "project_id": "xai-southaven-ms",
+      "date": "2026-09-22",
+      "stance": "negative",
+      "constituency": "residents",
+      "summary": "Two Memphis residents sued SpaceXAI and its subsidiary MZX Tech in federal court in Tennessee, alleging that round-the-clock noise from turbines and construction at the Southaven and Memphis-area data centers disrupted neighborhoods and decreased property values.",
+      "source_url": "https://www.yahoo.com/news/us/articles/memphians-sue-spacexai-subsidiary-over-165859401.html",
+      "source_title": "Yahoo News (syndicated) — Memphians sue SpaceXAI, subsidiary over noise tied to Southaven data center (Sept. 25, 2026)",
+      "single_source": false
     }
   ]
 }

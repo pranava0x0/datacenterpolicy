@@ -42,6 +42,9 @@ claude.ai/code/routines.
   up. A tariff or rate case whose own filing cites the act gets
   `related: [{kind: "policy", id: "us-baaja-2026", relation: "implements"}]`
   and appears under "Where it shows up".
+- **Standing watches (2026-12-28):** `watches` in `data/federal_watch.json` add a
+  recurring derived follow-up to any unit until an end date (NY chapter
+  amendment). Delete the entry when the event is recorded.
 - **Run rhythm:** due follow-ups first, as targeted checks marked with
   `--followups-only`, which does *not* count as a review. Then full reviews
   in the order site, state or company on alternating days, site, then one

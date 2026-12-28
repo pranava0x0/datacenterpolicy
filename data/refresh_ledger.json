@@ -76,8 +76,14 @@
       "summary": "Checked KUER, Deseret, SL Tribune. Added 3 site timeline updates (May 28 referendum rejection, June 3 lawsuit, July 29 MIDA pause); last_reviewed bumped. Dedicated page is a PR Newswire release; no new first-party claims found."
     },
     "company:xai": {
-      "last_reviewed": "2026-11-20",
-      "summary": "Checked claims (Mayo quote present but transcribed 'xAl'; Chalkbeat HIT; x.ai 403) and news since May: two more Southaven buildings under construction (notes), added Southaven mayor's positive response. last_reviewed bumped."
+      "last_reviewed": "2026-12-28",
+      "summary": "Checked x.ai/news (no community posts), permit appeal, noise suit, turbine count and wall. Added 2 Southaven responses and notes; no new first-party claims found.",
+      "follow_ups": [
+        {
+          "due": "2027-02-01",
+          "what": "Southaven: did temporary turbines fall to 12 by end of December, and is the noise wall built (mayor: by end of January)?"
+        }
+      ]
     },
     "country:CA": {
       "blocked": {
@@ -85,8 +91,8 @@
         "reason": "Québec R-4333-2026: Régie docket (French) still 'En cours'; hearing part 2 ran Dec 7-18 (A-0056 calendar), HQD argumentation B-0131 filed Dec 15, transcripts through Dec 17; no merits decision or decision date. No English source found this run (CBC 403). Unblock with an English report of the decision or of a deliberation date; French-only finding is a lead per the English-sources rule."
       },
       "last_check": {
-        "date": "2026-12-27",
-        "summary": "R-4333-2026: Dec 27 search finds no decision; last English coverage is mid-December. Record unchanged; Jan 12 follow-up stands."
+        "date": "2026-12-28",
+        "summary": "R-4333-2026: Dec 28 search finds no decision in English coverage; hearings closed mid-December. Record unchanged; Jan 12 follow-up stands."
       },
       "follow_ups": [
         {
@@ -253,6 +259,20 @@
       "last_reviewed": "2026-10-31",
       "summary": "Searched and fetched Bisnow (Aug 25 2025); no construction start or local approval found newer than record. Unchanged."
     },
+    "site:crusoe-abilene-tx": {
+      "last_reviewed": "2026-12-28",
+      "summary": "Checked TCEQ notices, San Angelo LIVE!, Crusoe newsroom, DCD. Added pending air permits 182126 et al., 2 responses, 2 claims. Status left at construction.",
+      "follow_ups": [
+        {
+          "due": "2027-02-01",
+          "what": "Crusoe Abilene air permits 182126/PSDTX1688/GHGPSDTX263: TCEQ response to comments, contested-case referral or decision?"
+        }
+      ]
+    },
+    "site:crusoe-goodnight-tx": {
+      "last_reviewed": "2026-12-28",
+      "summary": "Checked TCEQ notices, Crusoe release and blog, DCD, KVII. Set offtaker Google and project page; added pending air permit 182880, 3 claims, 2 responses."
+    },
     "site:crusoe-inl-id": {
       "last_reviewed": "2026-12-05",
       "summary": "Re-fetched DCD source and Crusoe's July 30 2026 release (2027 proof-of-concept Spark at INL, Pods across portfolio by end of 2029); no newer first-party milestone found; status stays announced; captured_at bumped."
@@ -268,6 +288,10 @@
     "site:crusoe-warrenton-mo": {
       "last_reviewed": "2026-12-17",
       "summary": "Checked status, Crusoe community page (warrenton URL now redirects to /about/communities, no site page), local news. Status announced→construction per Warren County Record (Oct 15 2026); notes appended. No newer coverage of the promised mid-November end-user announcement found. Ratepayer: announced/approved Jan 2026, before Crusoe's 2026-07-23 signing, so no pledge_only attached. Lead: resident Laura Schaefer's damage complaint at a Board of Aldermen meeting (same article) is a CommunityResponse candidate."
+    },
+    "site:google-armstrong-tx": {
+      "last_reviewed": "2026-12-28",
+      "summary": "Checked Crusoe release, TCEQ notice, Google fund post. Added energy fund claim, wind connection and pending air permit to notes. Acreage still unsourced."
     },
     "site:google-berkeley-county-sc": {
       "last_reviewed": "2026-11-29",
@@ -657,10 +681,6 @@
     "state:CA": {
       "follow_ups": [
         {
-          "due": "2026-12-28",
-          "what": "Hayward (hayward-ca-2026-10): extension length and new expiration from the Dec 1 extension ordinance (Legistar ID 7400268); Dublin moratorium vote date"
-        },
-        {
           "due": "2027-01-06",
           "what": "San Luis Obispo County: outcome of the Jan 5, 2027 reconsideration vote"
         },
@@ -686,8 +706,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-26",
-        "summary": "Added Dublin (Dec 1, 45 days) and San Luis Obispo County (proposed). Hayward question still open."
+        "date": "2026-12-28",
+        "summary": "Hayward: Dec 1 Ordinance 26-13 extends up to 10 months 15 days (Legistar API). San Jose pause ended Dec 8 with standards adopted 10-1; added policy. Dublin vote date already recorded (Dec 1)."
       },
       "last_reviewed": "2026-11-23",
       "summary": "Checked new CA local moratoriums since Nov 9: added San Jose (Nov 17 unanimous, lapses when standards take effect; San José Spotlight). Pittsburg (no meeting date), Moreno Valley and Dixon (blocked/aggregator) filed as leads. CA bills already recorded in_effect; resolved stale Oakland/Escondido and SB lead."
@@ -708,8 +728,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-27",
-        "summary": "Archuleta: Dec 27 search finds no extension, lapse notice or permanent rule; record unchanged, Jan 6 follow-up stands."
+        "date": "2026-12-28",
+        "summary": "Archuleta: Dec 28 search finds no extension or lapse notice; county Dec proceedings PDF not at the guessed address, Pagosa Sun 403s. Record unchanged."
       },
       "blocked": {
         "date": "2026-12-22",
@@ -748,8 +768,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-22",
-        "summary": "Coweta: searched for the Dec 2026 extension vote/resolution; only 2025 WSB/Citizen Portal coverage and the paywalled Times-Herald Dec 3 story surfaced. Vote date and resolution still unconfirmed; record unchanged. Feb 3 2027 follow-up stands."
+        "date": "2026-12-28",
+        "summary": "Paulding: sources say in force through Jan 1 2027; ends_on set. No December extension found."
       },
       "blocked": {
         "date": "2026-12-10",
@@ -885,13 +905,17 @@
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-12-27",
-        "summary": "Jackson County: Dec 27 search finds no December extension or lapse report. Record unchanged; Jan 5 follow-up stands."
+        "date": "2026-12-28",
+        "summary": "Jackson County: extended 90 days to Mar 23 2027 by Ordinance 6166 (passed Dec 7, 6-0; signed Dec 9), from the county's adopted PDF via Legistar API."
       },
       "follow_ups": [
         {
           "due": "2027-01-05",
           "what": "Jackson County MO (jackson-county-mo-2026-06): did the moratorium lapse ~Dec 19 2026, or was it extended or replaced? Check the county legislature's December journal/ordinances."
+        },
+        {
+          "due": "2027-03-24",
+          "what": "Jackson County MO: moratorium extension ends Mar 23 2027: permanent code, extended or lapsed?"
         }
       ]
     },

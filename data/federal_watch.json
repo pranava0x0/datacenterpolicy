@@ -1,5 +1,5 @@
 {
-  "about": "Federal review units for the daily refresh (scripts/refresh_queue.py, kind 'federal'). Curated config, not a payload: `covers` lists the `authority` strings of BAAJA's dated actions that a unit watches (tests keep every one covered); sources are first-party pages a reviewer opens, deadlines are statutory clocks computed from a dated event so a date can't drift from its basis. Review dates live in data/refresh_ledger.json like every other unit.",
+  "about": "Federal review units for the daily refresh (scripts/refresh_queue.py, kind 'federal'). Curated config, not a payload: `covers` lists the `authority` strings of BAAJA's dated actions that a unit watches (tests keep every one covered); sources are first-party pages a reviewer opens, deadlines are statutory clocks computed from a dated event so a date can't drift from its basis. Review dates live in data/refresh_ledger.json like every other unit. The `watches` list attaches a standing check to any existing unit (for example a pending state amendment): sources to open, what to look for, and a re-check cadence until an end date.",
   "events": {
     "baaja_enactment": {
       "date": "2026-12-03",
@@ -130,6 +130,34 @@
         "days": 90
       },
       "what": "BAAJA sec. 2114(b): EIA to revise Form EIA-861 to report computational load sites separately"
+    }
+  ],
+  "watches": [
+    {
+      "id": "ny-ch595-amendment",
+      "unit": "state:NY",
+      "from": "2027-01-01",
+      "every_days": 3,
+      "until": "2027-03-31",
+      "what": "New York chapter amendment to S10642/A11560 (Ch. 595, signed 2026-12-23): announced, not law. Reported terms: 36 MW threshold, pause extended, binding benefits agreement. It will probably carry its own bill number, so search for it rather than watching only A11560. When signed, update `ny-state-2026-06` and `ny-responsible-data-center-development-act-2026`, then delete this watch.",
+      "sources": [
+        {
+          "name": "Assembly bill page for A11560 (readable by scripts)",
+          "url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y"
+        },
+        {
+          "name": "Assembly bill search: data center (find the amendment's own bill number)",
+          "url": "https://assembly.state.ny.us/leg/"
+        },
+        {
+          "name": "NY Senate bill A11560 (blocks scripts; read with WebFetch)",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A11560"
+        },
+        {
+          "name": "Governor's press and bill actions (blocks scripts; read with WebFetch)",
+          "url": "https://www.governor.ny.gov/news"
+        }
+      ]
     }
   ]
 }
