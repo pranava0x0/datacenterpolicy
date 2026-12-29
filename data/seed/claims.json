@@ -15305,6 +15305,113 @@
           ]
         }
       }
+    },
+    {
+      "id": "google-chesterfield-engagement-nda-2026",
+      "company_slug": "google",
+      "project_id": "google-chesterfield-va",
+      "country": "US",
+      "theme": "engagement",
+      "statement": "Going forward we’re not going to seek NDAs except in very limited circumstances. We’ve heard your feedback and we are no longer going to pursue those",
+      "source_url": "https://www.12onyourside.com/2026/10/28/chesterfield-residents-question-data-center-representatives-forum/",
+      "source_title": "WWBT — 'A really big issue': Chesterfield residents question data center representatives (Oct. 28, 2026)",
+      "published_at": "2026-10-28",
+      "captured_at": "2026-12-29",
+      "field_evidence": {
+        "statement": {
+          "value": "Going forward we’re not going to seek NDAs except in very limited circumstances. We’ve heard your feedback and we are no longer going to pursue those",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.12onyourside.com/2026/10/28/chesterfield-residents-question-data-center-representatives-forum/",
+              "title": "WWBT — 'A really big issue': Chesterfield residents question data center representatives (Oct. 28, 2026)",
+              "quote": "Going forward we’re not going to seek NDAs except in very limited circumstances. We’ve heard your feedback and we are no longer going to pursue those",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "google-beaver-county-ut-engagement-2026",
+      "company_slug": "google",
+      "project_id": "google-beaver-county-ut",
+      "country": "US",
+      "theme": "engagement",
+      "statement": "This project is designed to respect shared local resources and serve as a major economic engine, delivering benefits for Beaver County and Utah residents statewide.",
+      "source_url": "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/",
+      "source_title": "Utah Inland Port Authority — UIPA approves data center agreement (Dec. 28, 2026)",
+      "published_at": "2026-12-28",
+      "captured_at": "2026-12-29",
+      "field_evidence": {
+        "statement": {
+          "value": "This project is designed to respect shared local resources and serve as a major economic engine, delivering benefits for Beaver County and Utah residents statewide.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/",
+              "title": "Utah Inland Port Authority — UIPA approves data center agreement (Dec. 28, 2026)",
+              "quote": "This project is designed to respect shared local resources and serve as a major economic engine, delivering benefits for Beaver County and Utah residents statewide.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "google-beaver-county-ut-tax-2026",
+      "company_slug": "google",
+      "project_id": "google-beaver-county-ut",
+      "country": "US",
+      "theme": "tax_revenue",
+      "statement": "Our proposed tax agreement will deliver billions of dollars in new, long-term revenue for Beaver County and greater Utah —directly funding local schools, emergency services, and residential tax relief — without placing any financial burden on local taxpayers.",
+      "source_url": "https://www.fox13now.com/news/politics/critics-question-utahs-6-1-billion-tax-deal-for-google-data-center-project",
+      "source_title": "FOX 13 — Google's new Utah data center project comes with $6.1 billion in incentives (Dec. 2026)",
+      "captured_at": "2026-12-29",
+      "field_evidence": {
+        "statement": {
+          "value": "Our proposed tax agreement will deliver billions of dollars in new, long-term revenue for Beaver County and greater Utah —directly funding local schools, emergency services, and residential tax relief — without placing any financial burden on local taxpayers.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.fox13now.com/news/politics/critics-question-utahs-6-1-billion-tax-deal-for-google-data-center-project",
+              "title": "FOX 13 — Google's new Utah data center project comes with $6.1 billion in incentives (Dec. 2026)",
+              "quote": "Our proposed tax agreement will deliver billions of dollars in new, long-term revenue for Beaver County and greater Utah —directly funding local schools, emergency services, and residential tax relief — without placing any financial burden on local taxpayers.",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }

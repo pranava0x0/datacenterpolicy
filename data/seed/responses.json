@@ -2992,6 +2992,83 @@
       "source_url": "https://www.yahoo.com/news/us/articles/memphians-sue-spacexai-subsidiary-over-165859401.html",
       "source_title": "Yahoo News (syndicated) — Memphians sue SpaceXAI, subsidiary over noise tied to Southaven data center (Sept. 25, 2026)",
       "single_source": false
+    },
+    {
+      "id": "resp-google-barber-county-commission-approval-2026-08",
+      "project_id": "google-barber-county-ks",
+      "date": "2026-08-31",
+      "stance": "positive",
+      "constituency": "local_government",
+      "summary": "The Barber County Commission approved and signed the Project Helium agreements with Google in a 2-0-1 vote. The commissioners said the agreement \"positions Barber County for transformational economic growth while protecting local taxpayers and preserving County oversight.\"",
+      "source_url": "https://barber.ks.gov/uploads/5/6/1/9/56198487/press_release.pdf",
+      "source_title": "Barber County Commissioners — Announce Agreement Terms for Project Helium Data Center Development (press release, Aug 31, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-barber-county-resident-lawsuit-2026-09",
+      "project_id": "google-barber-county-ks",
+      "date": "2026-09-28",
+      "stance": "negative",
+      "constituency": "residents",
+      "summary": "A Barber County resident sued the county commissioners and Google over the Project Helium agreement, arguing the county did not have the legal authority to make certain promises to Google. The family, which owns properties less than 1.5 miles from the site, cites noise and lighting. The county and Google have filed motions to dismiss, and a hearing is set for January 13, 2027.",
+      "source_url": "https://www.kake.com/news/barber-county-resident-sues-county-google-over-proposed-project-helium-data-center/article_326e819f-d401-42f9-ae2b-7f30b942de20.html",
+      "source_title": "KAKE — Barber County resident sues county, Google over proposed 'Project Helium' data center (Nov. 5, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-google-chesterfield-deq-nov-2026-09",
+      "project_id": "google-chesterfield-va",
+      "date": "2026-09-29",
+      "stance": "negative",
+      "constituency": "regulator",
+      "summary": "Virginia's Department of Environmental Quality issued a Notice of Violation to Peanut LLC alleging seven sediment runoff incidents from December 2025 to August 2026, affecting 7,735 linear feet of stream channel and 1.4 acres of wetlands, some not reported within the required 24 hours. Google said heavy rain overwhelmed stormwater controls and that most items had been addressed.",
+      "source_url": "https://www.12onyourside.com/2026/10/05/state-regulators-allege-environmental-violations-google-data-center-site-chesterfield/",
+      "source_title": "WWBT — State regulators allege environmental violations at Google data center site in Chesterfield (Oct. 5, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-chesterfield-deq-nov-2026-10",
+      "project_id": "google-chesterfield-va",
+      "date": "2026-10-30",
+      "stance": "negative",
+      "constituency": "regulator",
+      "summary": "DEQ issued a second Notice of Violation, saying it had reason to believe Peanut LLC may be in violation of the state erosion and stormwater management act, its regulation and the construction stormwater permit at the site. The letter is not a case decision.",
+      "source_url": "https://www.vpm.org/wp-content/uploads/2026/11/Peanut-1030-NOV.pdf",
+      "source_title": "Virginia DEQ — Notice of Violation No. 2026-10-PRO-202, Peanut, LLC (Oct. 30, 2026; copy posted by VPM)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-beaver-county-commission-2026-12",
+      "project_id": "google-beaver-county-ut",
+      "date": "2026-12-21",
+      "stance": "positive",
+      "constituency": "local_government",
+      "summary": "The Beaver County Commission called the project one of the most significant economic development opportunities in the county's history. It said it negotiated to keep all real property tax while trading most personal property tax for energy-based revenue, along with $5 million in predevelopment payments and $21 million in community investments.",
+      "source_url": "https://inlandportauthority.utah.gov/wp-content/uploads/Beaver-County-Google-Data-Center-Official-Statement.pdf",
+      "source_title": "Beaver County Commission — Official statement on the Google data center project near Milford (Dec. 21, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-beaver-county-residents-2026-12",
+      "project_id": "google-beaver-county-ut",
+      "date": "2026-12-28",
+      "stance": "mixed",
+      "constituency": "residents",
+      "summary": "About 35 county residents attended the port authority vote in Milford. Some supported the deal for economic stability, some had mixed feelings about growth, and some opposed giving any tax break to Google. People watching online could not comment.",
+      "source_url": "https://utahnewsdispatch.com/2026/12/28/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers/",
+      "source_title": "Utah News Dispatch — Utah leaders approve $6.1B, 73-year tax incentive deal with Google (Dec. 28, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-beaver-county-port-coalition-2026-12",
+      "project_id": "google-beaver-county-ut",
+      "date": "2026-12-22",
+      "stance": "negative",
+      "constituency": "ngo",
+      "summary": "Deeda Seed of the Stop the Polluting Port Coalition questioned giving billions of dollars in tax breaks to Google and said the vote was a rush ahead of the 2027 legislative session. The coalition is gathering signatures asking the governor to intervene.",
+      "source_url": "https://www.fox13now.com/news/politics/critics-question-utahs-6-1-billion-tax-deal-for-google-data-center-project",
+      "source_title": "FOX 13 — Google's new Utah data center project comes with $6.1 billion in incentives (Dec. 2026)",
+      "single_source": false
     }
   ]
 }
