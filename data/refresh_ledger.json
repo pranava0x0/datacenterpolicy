@@ -73,7 +73,17 @@
     },
     "company:wonder-valley": {
       "last_reviewed": "2026-11-19",
-      "summary": "Checked KUER, Deseret, SL Tribune. Added 3 site timeline updates (May 28 referendum rejection, June 3 lawsuit, July 29 MIDA pause); last_reviewed bumped. Dedicated page is a PR Newswire release; no new first-party claims found."
+      "summary": "Checked KUER, Deseret, SL Tribune. Added 3 site timeline updates (May 28 referendum rejection, June 3 lawsuit, July 29 MIDA pause); last_reviewed bumped. Dedicated page is a PR Newswire release; no new first-party claims found.",
+      "last_check": {
+        "date": "2026-12-29",
+        "summary": "Dec 22 hearing held on the BEAR referendum suit; judge took it under advisement and expects to rule within 60 days. No MIDA board action found since July."
+      },
+      "follow_ups": [
+        {
+          "due": "2027-02-21",
+          "what": "Box Elder/Stratos: has Judge Walsh ruled on the referendum lawsuit (60 days from Dec 22, 2026)?"
+        }
+      ]
     },
     "company:xai": {
       "last_reviewed": "2026-12-28",
@@ -293,6 +303,26 @@
       "last_reviewed": "2026-12-28",
       "summary": "Checked Crusoe release, TCEQ notice, Google fund post. Added energy fund claim, wind connection and pending air permit to notes. Acreage still unsourced."
     },
+    "site:google-barber-county-ks": {
+      "last_reviewed": "2026-12-29",
+      "summary": "Read the signed development agreement (barber.ks.gov, scanned): 2,026 acres, 50-year term, 300-FTE milestone not a default, exemption from later county rules. Added the Sept 28 resident lawsuit, acreage, pledge_only, two responses; upgraded the agreement record.",
+      "follow_ups": [
+        {
+          "due": "2027-01-14",
+          "what": "Barber County/Google lawsuit: outcome of the Jan 13, 2027 hearing on the motions to dismiss"
+        }
+      ]
+    },
+    "site:google-beaver-county-ut": {
+      "last_reviewed": "2026-12-29",
+      "summary": "New site. UIPA Resolution 2026-55 (Dec 28) authorizes a Google rebate capped at $6.14B over up to 73 years; read resolution, presentation, release and county statement.",
+      "follow_ups": [
+        {
+          "due": "2027-02-01",
+          "what": "Beaver County/Google: are the signed incentive agreement and Community Benefits Agreement posted?"
+        }
+      ]
+    },
     "site:google-berkeley-county-sc": {
       "last_reviewed": "2026-11-29",
       "summary": "Re-fetched Google location page ($13B+ statewide since 2007, STAR program confirmed). Governor's Sept 26 2024 release confirms the $1.3B Berkeley expansion: claimed_investment_usd evidence now supported. Added Oct 13 2025 $9B statewide announcement to notes (no Berkeley-only share). Jobs (900) and power (380 MW) still unverified at site scope; no 2026 Santee Cooper news found."
@@ -300,6 +330,16 @@
     "site:google-botetourt-va": {
       "last_reviewed": "2026-11-19",
       "summary": "Checked county Google Data Center page + botetourtcountydatacenter.com. Status announced→construction (grading began Sept 2026); announced_date 2025-06-24; acreage 312; project_page_url set; notes appended (air-cooled bldg 1, performance agreement). Lead: performance agreement as Policy."
+    },
+    "site:google-chesterfield-va": {
+      "last_reviewed": "2026-12-29",
+      "summary": "Added two DEQ notices of violation (Sept 29, Oct 30), the Dec 16 deferral of the data center revenue ordinance, Google's NDA statement and the signed 2020 Peanut tax-rate and water agreement; corrected the status of the two other county sites.",
+      "follow_ups": [
+        {
+          "due": "2027-04-01",
+          "what": "Chesterfield: did supervisors act on the data center revenue ordinance at their second March 2027 meeting? Any DEQ order on Project Peanut?"
+        }
+      ]
     },
     "site:google-council-bluffs-ia": {
       "last_reviewed": "2026-12-17",
@@ -542,14 +582,13 @@
       "summary": "Added Sep 1 (NM Supreme Court keeps air-permit hearing paused, KRWG) and Sep 17 (stays lifted, ABQ Journal) updates. Source NM 403. NMED Law Center county suit and AG support not added (unread). Air permit decision expected by Nov 23.",
       "follow_ups": [
         {
-          "due": "2026-12-29",
-          "what": "Project Jupiter air permit (AQB 26-57): has the hearing officer set a new hearing date after the Air Quality Bureau recommendation?",
-          "hint": "https://www.env.nm.gov/opf/docketed-matters/"
+          "due": "2027-01-19",
+          "what": "Project Jupiter air permit (AQB 26-57): new hearing date set after the Air Quality Bureau recommendation?"
         }
       ],
       "last_check": {
-        "date": "2026-12-15",
-        "summary": "2026-12-15: no new NMED hearing date found for AQB 26-57 (docket page entry is JS-rendered, showed no filings); searches return only the earlier vacatur of the Dec 7 hearing."
+        "date": "2026-12-29",
+        "summary": "Dec 29: no new AQB 26-57 hearing date found; NMED docket entry still loads by script and shows no dates. Latest reporting is the vacated Dec 7 hearing."
       }
     },
     "site:oracle-port-washington-wi": {
@@ -728,8 +767,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-28",
-        "summary": "Archuleta: Dec 28 search finds no extension or lapse notice; county Dec proceedings PDF not at the guessed address, Pagosa Sun 403s. Record unchanged."
+        "date": "2026-12-29",
+        "summary": "Archuleta: Dec 29 search finds no extension or lapse notice. Record unchanged; Jan 6 follow-up stands."
       },
       "blocked": {
         "date": "2026-12-22",
@@ -802,16 +841,15 @@
     },
     "state:IN": {
       "last_check": {
-        "date": "2026-12-16",
-        "summary": "Starke County: WKVI Oct 19 2026 says Commissioners approved an ordinance banning commercial data centers in unincorporated county (PC 6-0 Oct 14), effective after legal publication; added to moratorium summary. No source says the moratorium was repealed or extended; ban ordinance (ORD 2026-34 per search) filed as Policy lead."
+        "date": "2026-12-29",
+        "summary": "Starke County: Dec 29 search finds no December minutes, extension or lapse notice; WKVI Oct 19 ban report re-read. Adopted ordinance not found on starke.in.gov."
       },
       "last_reviewed": "2026-11-25",
       "summary": "Checked pending/proposed IN records (one rate case, milestone June 2027), searched new local moratoriums and IURC orders since Nov 7; added Starke County (Dec 15 2025, 12 months); Fulton County duration set to one year; Madison County still lacks a vote date; White and Putnam counties filed as leads. Projects not re-checked this run.",
       "follow_ups": [
         {
-          "due": "2026-12-29",
-          "what": "Starke County (starke-county-in-2025-12): commissioners' December minutes for an extension, lapse or data center zoning amendment.",
-          "hint": "https://starke.in.gov/wp-content/uploads/2026/03/DRAFT-RESOLUTION-NO-XX-Regulation-and-Restriction-of-Data-Centers-1.pdf"
+          "due": "2027-01-26",
+          "what": "Starke County: adopted ban ordinance text and legal publication date; did the Dec 15, 2025 moratorium lapse?"
         }
       ]
     },

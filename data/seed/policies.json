@@ -10820,10 +10820,10 @@
         "Google will not drill or construct new water wells on the property",
         "Project Helium will be a closed-loop, air-cooled facility, not a water-cooled facility."
       ],
-      "summary": "The Barber County Board of Commissioners announced on August 31, 2026 that it had signed agreements with Google for Project Helium, a data center development planned in the county. Google will pay full ad valorem property taxes with no abatement, plus $5.5 million in community benefit payments scheduled from 2026 through 2029 to help address county costs during construction. The county's release also lists $5 million in road-protection security, a 300-job minimum by the fifth year of operations and a closed-loop, air-cooled design with no new water wells. The agreement text itself was not reviewed; terms are as described in the county's own release.",
+      "summary": "The Barber County Board of Commissioners and Google signed a development agreement for Project Helium on August 31, 2026, with separate road-use and decommissioning agreements. Google pays no-abatement property tax and $5.5 million in community contributions through April 2029. The signed text runs 50 years, exempts the project from later county laws or zoning that would limit it, and treats the 300-job figure as a milestone: missing it \"shall not constitute a default.\" A resident's lawsuit challenging the agreement was filed September 28, 2026; both defendants have moved to dismiss.",
       "source_url": "https://barber.ks.gov/uploads/5/6/1/9/56198487/press_release.pdf",
       "source_title": "Barber County Commissioners — Announce Agreement Terms for Project Helium Data Center Development (press release, Aug 31, 2026)",
-      "captured_at": "2026-10-08",
+      "captured_at": "2026-12-29",
       "agreement_features": [
         "dollar_commitment"
       ],
@@ -10982,7 +10982,28 @@
             }
           ]
         }
-      }
+      },
+      "resources": [
+        {
+          "url": "https://barber.ks.gov/uploads/5/6/1/9/56198487/development_agreement_-_barber_county_-_helium.pdf",
+          "title": "Barber County — Development Agreement with Google LLC, Project Helium (signed copy, Aug. 31, 2026)"
+        },
+        {
+          "url": "https://barber.ks.gov/uploads/5/6/1/9/56198487/road_use_agreement_-_barber_county_-_helium.pdf",
+          "title": "Barber County — Road Use Agreement, Project Helium"
+        },
+        {
+          "url": "https://barber.ks.gov/uploads/5/6/1/9/56198487/decommissioning_agreement_-_barber_county_-_helium.pdf",
+          "title": "Barber County — Decommissioning Agreement, Project Helium"
+        },
+        {
+          "url": "https://www.kake.com/news/barber-county-resident-sues-county-google-over-proposed-project-helium-data-center/article_326e819f-d401-42f9-ae2b-7f30b942de20.html",
+          "title": "KAKE — Barber County resident sues county, Google over proposed 'Project Helium' data center (Nov. 5, 2026)"
+        }
+      ],
+      "related_project_ids": [
+        "google-barber-county-ks"
+      ]
     },
     {
       "id": "tuscaloosa-county-al-applied-digital-delta-forge-2-2026",
@@ -18303,6 +18324,316 @@
               "url": "https://www.phila.gov/2026-09-21-mayor-parker-highlights-administration-priorities-as-philadelphia-city-council-returns-to-session/",
               "title": "City of Philadelphia — Mayor Parker highlights administration priorities as City Council returns (Sept. 21, 2026)",
               "quote": "The Task Force will bring together City departments and outside external stakeholders to study issues including energy and water use, infrastructure, public health and safety, environmental impacts, neighborhood quality of life, jobs and economic development.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "chesterfield-county-va-google-peanut-tax-water-agreement-2020",
+      "title": "Chesterfield County, VA — Google (Peanut LLC) fixed tax rate and water agreement",
+      "instrument": "benefit_agreement",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Chesterfield County, VA",
+      "state_code": "VA",
+      "date": "2020-02-11",
+      "company_slugs": [
+        "google"
+      ],
+      "counterparties": [
+        "Chesterfield County",
+        "Peanut LLC"
+      ],
+      "benefit_themes": [
+        "tax_revenue",
+        "water"
+      ],
+      "principles": [
+        "incentive_terms",
+        "water"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "will be fixed at $0.24 per $100.00 of assessed value",
+        "refund to the Customer an amount equal to the marginal increase in the tax rate above $0.24 per $100 of assessed value",
+        "which equates to a range of 1 MGD up to 6 MGD",
+        "for a period of thirty (30) years from the Effective Date"
+      ],
+      "summary": "Chesterfield County signed this agreement with Peanut LLC, the company behind Google's Project Peanut campus, dated February 11, 2020. It fixes the property tax rate on data center computer equipment at $0.24 per $100 of assessed value for 30 years; if the county raises the rate, it refunds the difference through annual grants. It also reserves process water capacity of 1 to 6 million gallons a day and has the county use best efforts to keep water flowing to the project in a shortage. The signed copy does not state the date the Board of Supervisors approved it.",
+      "source_url": "https://www.chesterfield.gov/DocumentCenter/View/48235/Peanut-Tax-Rate-and-Water-Agreement-PDF",
+      "source_title": "Chesterfield County — Fixed Tax Rate and Water and Wastewater Capacity and Service Agreement, Peanut LLC (signed copy)",
+      "resources": [
+        {
+          "url": "https://www.chesterfield.gov/datacenters",
+          "title": "Chesterfield County — Data Centers"
+        }
+      ],
+      "related_project_ids": [
+        "google-chesterfield-va"
+      ],
+      "captured_at": "2026-12-29",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "will be fixed at $0.24 per $100.00 of assessed value",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.chesterfield.gov/DocumentCenter/View/48235/Peanut-Tax-Rate-and-Water-Agreement-PDF",
+              "title": "Chesterfield County — Fixed Tax Rate and Water and Wastewater Capacity and Service Agreement, Peanut LLC (signed copy)",
+              "quote": "will be fixed at $0.24 per $100.00 of assessed value",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "refund to the Customer an amount equal to the marginal increase in the tax rate above $0.24 per $100 of assessed value",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.chesterfield.gov/DocumentCenter/View/48235/Peanut-Tax-Rate-and-Water-Agreement-PDF",
+              "title": "Chesterfield County — Fixed Tax Rate and Water and Wastewater Capacity and Service Agreement, Peanut LLC (signed copy)",
+              "quote": "refund to the Customer an amount equal to the marginal increase in the tax rate above $0.24 per $100 of assessed value",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "which equates to a range of 1 MGD up to 6 MGD",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.chesterfield.gov/DocumentCenter/View/48235/Peanut-Tax-Rate-and-Water-Agreement-PDF",
+              "title": "Chesterfield County — Fixed Tax Rate and Water and Wastewater Capacity and Service Agreement, Peanut LLC (signed copy)",
+              "quote": "which equates to a range of 1 MGD up to 6 MGD",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "for a period of thirty (30) years from the Effective Date",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.chesterfield.gov/DocumentCenter/View/48235/Peanut-Tax-Rate-and-Water-Agreement-PDF",
+              "title": "Chesterfield County — Fixed Tax Rate and Water and Wastewater Capacity and Service Agreement, Peanut LLC (signed copy)",
+              "quote": "for a period of thirty (30) years from the Effective Date",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "beaver-county-ut-google-uipa-resolution-2026-55",
+      "title": "Beaver County, UT — Google tax rebate agreement terms",
+      "instrument": "benefit_agreement",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Beaver County, UT",
+      "state_code": "UT",
+      "identifier": "UIPA Resolution 2026-55",
+      "date": "2026-12-28",
+      "company_slugs": [
+        "google"
+      ],
+      "counterparties": [
+        "Utah Inland Port Authority",
+        "Beaver County",
+        "Prism Performance LLC"
+      ],
+      "benefit_themes": [
+        "tax_revenue",
+        "community_grants",
+        "energy",
+        "infrastructure"
+      ],
+      "principles": [
+        "incentive_terms",
+        "community_benefits"
+      ],
+      "community_benefits_framework": true,
+      "value_usd": 26000000,
+      "key_terms": [
+        "up to a lifetime cap of $6,137,033,351.00 over up to 73 years, in a post-performance tax rebate",
+        "$1,100,000.00 per year to Beaver County to fund a property tax rate reduction",
+        "subject to annual limits of $30 million for the first ten (10) years after the first data center becomes operational and $60 million annually thereafter",
+        "Payment by Company to Beaver County of a pre-construction community impact payment in an amount of $5,000,000.00",
+        "receive one hundred percent (100%) of the real property tax differential"
+      ],
+      "summary": "The Utah Inland Port Authority Board voted unanimously on December 28, 2026 to authorize a post-performance property tax rebate for Google's proposed campus near Milford, capped at about $6.14 billion over up to 73 years. Local taxing bodies keep all real property tax, and Beaver County gets $1.1 million a year to lower its tax rate. The rebate is conditioned on minimum local revenue, a payment equal to 4% of Google's electricity purchases, and a community benefits agreement with the county; the authority puts Google's community commitments at $26 million. The resolution authorizes staff to negotiate and sign the final agreements, and no signed agreement was found.",
+      "source_url": "https://www.utah.gov/pmn/files/1536925.pdf",
+      "source_title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)",
+      "resources": [
+        {
+          "url": "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/",
+          "title": "Utah Inland Port Authority — UIPA approves data center agreement (Dec. 28, 2026)"
+        },
+        {
+          "url": "https://inlandportauthority.utah.gov/wp-content/uploads/Google-Incentive-presentation-DEC-2026-1.pdf",
+          "title": "Utah Inland Port Authority — Google Incentive Proposal, Mineral Mountains Inland Port (Dec. 28, 2026)"
+        },
+        {
+          "url": "https://inlandportauthority.utah.gov/wp-content/uploads/Beaver-County-Google-Data-Center-Official-Statement.pdf",
+          "title": "Beaver County Commission — Official statement on the Google data center project near Milford (Dec. 21, 2026)"
+        },
+        {
+          "url": "https://utahnewsdispatch.com/2026/12/28/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers/",
+          "title": "Utah News Dispatch — Utah leaders approve $6.1B, 73-year tax incentive deal with Google (Dec. 28, 2026)"
+        }
+      ],
+      "related_project_ids": [
+        "google-beaver-county-ut"
+      ],
+      "captured_at": "2026-12-29",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "up to a lifetime cap of $6,137,033,351.00 over up to 73 years, in a post-performance tax rebate",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.utah.gov/pmn/files/1536925.pdf",
+              "title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)",
+              "quote": "up to a lifetime cap of $6,137,033,351.00 over up to 73 years, in a post-performance tax rebate",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "$1,100,000.00 per year to Beaver County to fund a property tax rate reduction",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.utah.gov/pmn/files/1536925.pdf",
+              "title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)",
+              "quote": "$1,100,000.00 per year to Beaver County to fund a property tax rate reduction",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "subject to annual limits of $30 million for the first ten (10) years after the first data center becomes operational and $60 million annually thereafter",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.utah.gov/pmn/files/1536925.pdf",
+              "title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)",
+              "quote": "subject to annual limits of $30 million for the first ten (10) years after the first data center becomes operational and $60 million annually thereafter",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "Payment by Company to Beaver County of a pre-construction community impact payment in an amount of $5,000,000.00",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.utah.gov/pmn/files/1536925.pdf",
+              "title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)",
+              "quote": "Payment by Company to Beaver County of a pre-construction community impact payment in an amount of $5,000,000.00",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[4]": {
+          "value": "receive one hundred percent (100%) of the real property tax differential",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.utah.gov/pmn/files/1536925.pdf",
+              "title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)",
+              "quote": "receive one hundred percent (100%) of the real property tax differential",
               "published_at": null
             }
           ]
