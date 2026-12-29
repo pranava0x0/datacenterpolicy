@@ -3460,7 +3460,7 @@
       "notes": "Joint venture between O'Leary Digital Limited (Kevin O'Leary, chairman; Paul Palandjian, CEO) and West GenCo LLC, announced Feb 17, 2026. Located in the Golden Spike District of Box Elder County. On May 4, 2026 the Box Elder County Commission approved the Stratos Project Area (~40,000 acres of private land + ~1,200 acres of military/state parcels) at Phase 1 ~3 GW scaling to a long-term 7.5–9 GW buildout — without a completed environmental review. Construction now expected to begin 2028. Self-generating power via on-site gas turbines ('Shadow Grid' model, Ruby Pipeline natural gas). Also referred to as the 'Stratos Project.' Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
       "source_title": "O'Leary Digital Forms Joint Venture to Advance 7.5 GW Wonder Valley Utah Campus; Alberta Permitting Underway",
-      "captured_at": "2026-11-19",
+      "captured_at": "2026-12-29",
       "project_page_url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
       "acreage": null,
       "power_mw": null,
@@ -3539,6 +3539,16 @@
           "upcoming": false,
           "source_url": "https://sltrib.com/news/2026/07/29/oleary-box-elder-county-data",
           "source_title": "Salt Lake Tribune — O'Leary: Box Elder County data center is 'full steam ahead' despite hurdles (July 29, 2026)"
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "hearing",
+          "title": "Judge hears arguments on whether Box Elder County voters can decide on Stratos",
+          "summary": "Judge Spencer Walsh took the referendum lawsuit under advisement after a 90-minute hearing and expects to rule within 60 days.",
+          "authority": "Utah 1st District Court",
+          "upcoming": false,
+          "source_url": "https://www.deseret.com/business/2026/12/23/delta-airlines-issues-travel-waivers-for-wednesday-thursday/",
+          "source_title": "Deseret News/KSL — Box Elder County data center plans focus of court hearing (Dec. 23, 2026)"
         }
       ],
       "field_evidence": {
@@ -7136,10 +7146,10 @@
       "announced_year": 2025,
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "notes": "Part of Google's $9B Virginia investment, announced Aug 27, 2025; Virginia Business reported then that construction had already begun. 307-acre, 855,846 sq ft campus at 2700 Bermuda Hundred Road; three buildings (~285K sq ft each). Two additional county sites (Moseley 880 ac, Westchester Commons 350 ac) under evaluation but not yet committed. Numeric source check, November 28, 2026: acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Part of Google's $9B Virginia investment, announced Aug 27, 2025; Virginia Business reported then that construction had already begun. 307-acre, 855,846 sq ft campus at 2700 Bermuda Hundred Road; three buildings (~285K sq ft each). The county lists two more Google sites, at 4201 Moseley Road (Upper Magnolia Green) and 750 Watkins Centre Parkway, as zoning approved. Its agreement with Google allows up to 6 million gallons of water a day at the Bermuda Hundred Road site (county data center page, status as of July 2026). Numeric source check, November 28, 2026: acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://virginiabusiness.com/google-announces-chesterfield-data-center-as-part-of-9b-investment/",
       "source_title": "Virginia Business — Google announces Chesterfield data center as part of $9B investment (Aug 27, 2025)",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-29",
       "acreage": 307,
       "offtaker": "Google",
       "announced_date": "2025-08-27",
@@ -7166,6 +7176,16 @@
           "upcoming": false,
           "source_url": "https://www.richmondbizsense.com/?p=178484",
           "source_title": "Richmond BizSense — Chesterfield says it won't approve any more data center projects"
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "vote",
+          "title": "Supervisors defer data center tax revenue ordinance to March 2027",
+          "summary": "The ordinance would use all data center tax revenue to cut the vehicle property tax rate. Revenue after January 1, 2027 will be held in reserve.",
+          "authority": "Chesterfield County Board of Supervisors",
+          "upcoming": false,
+          "source_url": "https://www.chesterfield.gov/m/newsflash/Home/Detail/7676",
+          "source_title": "Chesterfield County — Board of Supervisors meeting roundup (Dec. 18, 2026)"
         }
       ],
       "field_evidence": {
@@ -14211,10 +14231,10 @@
       "claimed_investment_usd": null,
       "claimed_jobs": 500,
       "offtaker": "Google",
-      "notes": "Google's first Kansas data center. The Barber County Commission approved the agreement in a 2-0-1 vote; KWCH reports it will be air-cooled and create 500 jobs once finished plus thousands of temporary construction jobs, with a 1.7 million square foot facility per Google. No investment or MW figure was published.",
+      "notes": "Google's first Kansas data center. The Barber County Commission approved the agreement in a 2-0-1 vote on August 31, 2026; KWCH reports it will be air-cooled and create 500 jobs once finished plus thousands of temporary construction jobs, with a 1.7 million square foot facility per Google and work beginning in the first few months of 2027. No investment or MW figure was published. The signed development agreement covers about 2,026 acres and sets a 300 full-time-equivalent job milestone, by the fifth anniversary of the second data center facility opening, which counts contractors and is not a default if missed.",
       "source_url": "https://www.kwch.com/2026/08/31/barber-county-commission-approves-agreement-google-data-center/",
       "source_title": "KWCH — Barber County Commission approves agreement for Google data center",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-29",
       "updates": [
         {
           "date": "2026-08-31",
@@ -14249,7 +14269,35 @@
               "published_at": null
             }
           ]
+        },
+        "acreage": {
+          "value": 2026,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Property described in Exhibit A",
+          "unit": "acres",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "Acreage of the whole property Google owns, not the smaller project site shown in Exhibit B.",
+          "sources": [
+            {
+              "url": "https://barber.ks.gov/uploads/5/6/1/9/56198487/development_agreement_-_barber_county_-_helium.pdf",
+              "title": "Barber County — Development Agreement with Google LLC, Project Helium (signed copy, Aug. 31, 2026)",
+              "quote": "Developer owns approximately 2,026 acres of unimproved real property located in the County",
+              "published_at": null
+            }
+          ]
         }
+      },
+      "acreage": 2026,
+      "ratepayer": {
+        "status": "pledge_only",
+        "summary": "Google is a pledge signatory. The signed development agreement has Google pay for water and wastewater upgrades, and no Google-published, site-specific commitment on power or grid costs was found, so the site is recorded as covered by the national signature.",
+        "assessed_at": "2026-12-29"
       }
     },
     {
@@ -17422,6 +17470,69 @@
           "source_title": "WPR — Microsoft scraps plans for Caledonia data center site"
         }
       ]
+    },
+    {
+      "id": "google-beaver-county-ut",
+      "company_slug": "google",
+      "name": "Google Mineral Mountains data center campus, Milford",
+      "city": "Milford",
+      "state": "UT",
+      "country": "US",
+      "lat": 38.397,
+      "lon": -113.011,
+      "status": "announced",
+      "announced_year": 2026,
+      "announced_date": "2026-09-01",
+      "claimed_investment_usd": null,
+      "claimed_jobs": null,
+      "acreage": 3950,
+      "power_mw": null,
+      "offtaker": "Google",
+      "notes": "Proposed by Google subsidiary Prism Performance LLC north of Milford in Beaver County, in the Utah Inland Port Authority's Mineral Mountains Project Area; the map point is Milford, not the site. Initial plans include two data center buildings, with up to twelve more over time. Google signed a 396 MW geothermal power deal with Fervo Energy, which is a supply contract and not the site's stated load. The port authority describes closed-loop, non-evaporative cooling using up to 360 acre-feet of water a year. Its $626.1 billion figure is the potential total capital spending over up to 73 years used to size the tax incentive, not an investment Google has announced. A county official said Google estimates 750 to 900 permanent jobs (Utah News Dispatch, Dec. 28, 2026); the incentive agreement sets no job minimum. The port authority board authorized the rebate on December 28, 2026 (Resolution 2026-55).",
+      "source_url": "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/",
+      "source_title": "Utah Inland Port Authority — UIPA approves data center agreement (Dec. 28, 2026)",
+      "captured_at": "2026-12-29",
+      "ratepayer": {
+        "status": "pledge_only",
+        "summary": "Google is a pledge signatory. The port authority says Google committed to pay for all roadway and utility improvements, and the county says it will fund its own infrastructure, but no Google-published, site-specific commitment on power or grid costs was found, so the site is recorded as covered by the national signature.",
+        "assessed_at": "2026-12-29"
+      },
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "kind": "vote",
+          "title": "Beaver County Commission backs a port authority tax incentive for Google",
+          "summary": "Resolution 2026-20 supports a business recruitment incentive to Google subsidiary Prism Performance LLC.",
+          "authority": "Beaver County Commission",
+          "upcoming": false,
+          "source_url": "https://www.utah.gov/pmn/files/1536925.pdf",
+          "source_title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)"
+        }
+      ],
+      "field_evidence": {
+        "acreage": {
+          "value": 3950,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Full buildout",
+          "unit": "acres",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-29",
+          "limitation": "Total acres for full buildout; the first two buildings would use less.",
+          "sources": [
+            {
+              "url": "https://inlandportauthority.utah.gov/wp-content/uploads/Google-Incentive-presentation-DEC-2026-1.pdf",
+              "title": "Utah Inland Port Authority — Google Incentive Proposal, Mineral Mountains Inland Port (Dec. 28, 2026)",
+              "quote": "Approximately 3,950 total acres for full buildout",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }
