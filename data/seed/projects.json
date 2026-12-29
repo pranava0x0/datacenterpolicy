@@ -17488,7 +17488,7 @@
       "acreage": 3950,
       "power_mw": null,
       "offtaker": "Google",
-      "notes": "Proposed by Google subsidiary Prism Performance LLC north of Milford in Beaver County, in the Utah Inland Port Authority's Mineral Mountains Project Area; the map point is Milford, not the site. Initial plans include two data center buildings, with up to twelve more over time. Google signed a 396 MW geothermal power deal with Fervo Energy, which is a supply contract and not the site's stated load. The port authority describes closed-loop, non-evaporative cooling using up to 360 acre-feet of water a year. Its $626.1 billion figure is the potential total capital spending over up to 73 years used to size the tax incentive, not an investment Google has announced. A county official said Google estimates 750 to 900 permanent jobs (Utah News Dispatch, Dec. 28, 2026); the incentive agreement sets no job minimum.",
+      "notes": "Proposed by Google subsidiary Prism Performance LLC north of Milford in Beaver County, in the Utah Inland Port Authority's Mineral Mountains Project Area; the map point is Milford, not the site. Initial plans include two data center buildings, with up to twelve more over time. Google signed a 396 MW geothermal power deal with Fervo Energy, which is a supply contract and not the site's stated load. The port authority describes closed-loop, non-evaporative cooling using up to 360 acre-feet of water a year. Its $626.1 billion figure is the potential total capital spending over up to 73 years used to size the tax incentive, not an investment Google has announced. A county official said Google estimates 750 to 900 permanent jobs (Utah News Dispatch, Dec. 28, 2026); the incentive agreement sets no job minimum. The port authority board authorized the rebate on December 28, 2026 (Resolution 2026-55).",
       "source_url": "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/",
       "source_title": "Utah Inland Port Authority — UIPA approves data center agreement (Dec. 28, 2026)",
       "captured_at": "2026-12-29",
@@ -17504,16 +17504,6 @@
           "title": "Beaver County Commission backs a port authority tax incentive for Google",
           "summary": "Resolution 2026-20 supports a business recruitment incentive to Google subsidiary Prism Performance LLC.",
           "authority": "Beaver County Commission",
-          "upcoming": false,
-          "source_url": "https://www.utah.gov/pmn/files/1536925.pdf",
-          "source_title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)"
-        },
-        {
-          "date": "2026-12-28",
-          "kind": "vote",
-          "title": "Utah Inland Port Authority approves up to $6.1 billion in tax rebates for Google",
-          "summary": "The resolution authorizes property tax rebates over up to 73 years, paid only after Google invests and meets the conditions.",
-          "authority": "Utah Inland Port Authority Board",
           "upcoming": false,
           "source_url": "https://www.utah.gov/pmn/files/1536925.pdf",
           "source_title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)"
