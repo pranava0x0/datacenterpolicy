@@ -154,7 +154,7 @@
     },
     {
       "code": "GB",
-      "summary": "The UK government's policy paper on AI Growth Zones describes a mechanism to reserve grid capacity at a specific connection point and a discount on electricity costs for data centres in designated zones. Google opened a data centre at Waltham Cross, Hertfordshire, in September 2025 as part of a two-year £5 billion UK investment. Planning officers at Loughton Town Council called for a fresh application for Nscale's revised Essex scheme and objected that it would need more cooling and energy. The decision lies with Epping Forest District Council.",
+      "summary": "The UK government's policy paper on AI Growth Zones describes a mechanism to reserve grid capacity at a specific connection point and a discount on electricity costs for data centres in designated zones. Google opened a data centre at Waltham Cross, Hertfordshire, in September 2025 as part of a two-year £5 billion UK investment. Planning officers at Loughton Town Council called for a fresh application for Nscale's revised Essex scheme and objected that it would need more cooling and energy. The decision lies with Epping Forest District Council. In October 2026 the government published a Data Centre Covenant and a draft national planning policy for the largest sites in England. Scotland is consulting on its own framework.",
       "regulators": [],
       "primary_languages": [
         "en"
@@ -170,7 +170,7 @@
           "captured_at": "2026-10-19"
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "£14 billion and 13,250 jobs committed by private leading tech firms following AI Action Plan",
@@ -198,7 +198,7 @@
     },
     {
       "code": "FR",
-      "summary": "The Île-de-France region adopted a data-centre siting strategy on 25 June 2026, supporting a move from first-come-first-served to first-ready-first-served. RTE reports that in May 2026 it had reserved nearly 18 GW of grid capacity for about 80 data-centre projects. At Le Bourget, a newly elected mayor is demanding cancellation of a 75 MW Segro project, and the environmental authority MRAe queried its limited waste-heat recovery. A national heat-recovery obligation is not recorded because its legal text was not read.",
+      "summary": "The Île-de-France region adopted a data-centre siting strategy on 25 June 2026, supporting a move from first-come-first-served to first-ready-first-served. RTE reports that in May 2026 it had reserved nearly 18 GW of grid capacity for about 80 data-centre projects. At Le Bourget, a newly elected mayor is demanding cancellation of a 75 MW Segro project, and the environmental authority MRAe queried its limited waste-heat recovery. A national heat-recovery obligation is not recorded because its legal text was not read. A May 2026 law lets the government designate data centres as projects of major national interest.",
       "regulators": [],
       "primary_languages": [
         "fr",
@@ -220,7 +220,7 @@
           "captured_at": "2026-10-19"
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "En mai 2026, RTE avait réservé près de 18 GW de capacité, pour environ 80 projets. Fin 2024, il y avait une quarantaine de projets totalisant environ 5 GW.",
@@ -248,7 +248,7 @@
     },
     {
       "code": "SE",
-      "summary": "The Riksdag decided on 13 December 2022 to abolish the energy-tax reduction for electricity used in data centres, effective 1 July 2023. Stockholm Data Parks is a city-led initiative, with Stockholm Exergi, Ellevio and Stokab, aimed at using data-centre excess heat. Microsoft states that its three planned Sandviken facilities will create an estimated 300 permanent jobs. Svenska kraftnät told SVT in June 2025 that the 750 MW load of Brookfield's planned Strängnäs campus is far too large for the local grid.",
+      "summary": "The Riksdag decided on 13 December 2022 to abolish the energy-tax reduction for electricity used in data centres, effective 1 July 2023. Stockholm Data Parks is a city-led initiative, with Stockholm Exergi, Ellevio and Stokab, aimed at using data-centre excess heat. Microsoft states that its three planned Sandviken facilities will create an estimated 300 permanent jobs. Svenska kraftnät told SVT in June 2025 that the 750 MW load of Brookfield's planned Strängnäs campus is far too large for the local grid. In December 2026 Svenska kraftnät paused new connection decisions for all loads of 50 MW or more until 30 June 2027.",
       "regulators": [
         {
           "name": "Svenska kraftnät",
@@ -314,7 +314,7 @@
           "captured_at": "2026-10-19"
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "The City's objective is to be entirely fossil fuel free by 2040, and we have invited data centers to play a key role",
@@ -408,7 +408,7 @@
     },
     {
       "code": "FI",
-      "summary": "The Finnish Tax Administration states that electricity used in data centres moves to electricity tax class I on 1 July 2026. Fingrid reports that planned data-centre capacity with signed connection agreements exceeded 3 GW by the end of June 2026. Microsoft confirmed in April 2026 the second-phase build decision for its Espoo, Kirkkonummi and Vihti data-centre area, which is designed to supply waste heat to district heating with Fortum. Business Finland reports that Google's €1 billion Hamina expansion includes a heat-recovery project, and a CapMan Infra release reports first heat supplied in the fourth quarter of 2025.",
+      "summary": "The Finnish Tax Administration states that electricity used in data centres moves to electricity tax class I on 1 July 2026. Fingrid reports that planned data-centre capacity with signed connection agreements exceeded 3 GW by the end of June 2026. Microsoft confirmed in April 2026 the second-phase build decision for its Espoo, Kirkkonummi and Vihti data-centre area, which is designed to supply waste heat to district heating with Fortum. Business Finland reports that Google's €1 billion Hamina expansion includes a heat-recovery project, and a CapMan Infra release reports first heat supplied in the fourth quarter of 2025. A bill sent to Parliament in December 2026 would set an order of priority for grid connections.",
       "regulators": [
         {
           "name": "Business Finland",
@@ -498,7 +498,7 @@
           "captured_at": "2026-10-19"
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "The volume of the recovered heat represents an estimated 80% of Hamina's district-heating needs",
@@ -723,7 +723,7 @@
     },
     {
       "code": "AU",
-      "summary": "The New South Wales government released a Data Centre Policy Framework on 17 August 2026, saying future data-centre investment will be matched with investment in renewable energy and water infrastructure. Goodman Group withdrew its development application for a proposed 90 MW data centre, Project Mars, in Lane Cove. At national level, the Australian Energy Market Commission has recommended to ministers that data centres bring their own clean, firmed energy, operate flexibly and connect efficiently. Amazon announced plans to invest AU$20 billion from 2025 to 2029, and Microsoft A$25 billion by the end of 2029.",
+      "summary": "The New South Wales government released a Data Centre Policy Framework on 17 August 2026, saying future data-centre investment will be matched with investment in renewable energy and water infrastructure. Goodman Group withdrew its development application for a proposed 90 MW data centre, Project Mars, in Lane Cove. At national level, the Australian Energy Market Commission has recommended to ministers that data centres bring their own clean, firmed energy, operate flexibly and connect efficiently. Amazon announced plans to invest AU$20 billion from 2025 to 2029, and Microsoft A$25 billion by the end of 2029. Victoria set planning expectations for data-centre applications lodged from 23 September 2026.",
       "regulators": [
         {
           "name": "Australian Energy Market Commission",
@@ -767,7 +767,7 @@
           "captured_at": "2026-10-19"
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "There are 19 data centre projects valued at $50.3 billion in the State Significant Development pipeline.",
@@ -1150,7 +1150,7 @@
     },
     {
       "code": "AR",
-      "summary": "Argentina's large-investment incentive regime (RIGI, Ley 27.742, Título VII) is regulated by Decreto 749/2024. A \"Súper RIGI\" bill covering new and experimental activities, with data centres among those named, was sent to the Chamber of Deputies as Mensaje 181/2026. AWS received authorization in 2019 for a data centre in a Bahía Blanca free-trade zone. In October 2025 Sur Energy and OpenAI announced a letter of intent for a data centre of up to 500 MW; no official page names its site.",
+      "summary": "Argentina's large-investment incentive regime (RIGI, Ley 27.742, Título VII) is regulated by Decreto 749/2024. Congress passed a larger \"Súper RIGI\" (Ley 27.847) for new activities on 22 December 2026; it had not been published in the Official Gazette by 28 December. AWS received authorization in 2019 for a data centre in a Bahía Blanca free-trade zone. In October 2025 Sur Energy and OpenAI announced a letter of intent for a data centre of up to 500 MW; no official page names its site.",
       "regulators": [
         {
           "name": "Ministerio de Economía (Autoridad de Aplicación del RIGI)",
@@ -1192,7 +1192,7 @@
           }
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "El listado actualizado por el Ministerio de Economía muestra 17 proyectos autorizados por el RIGI, por u$s 31.192 millones y casi 55.000 empleos proyectados.",
@@ -1259,7 +1259,7 @@
     },
     {
       "code": "JP",
-      "summary": "Japan's Ministry of Economy, Trade and Industry and Ministry of Internal Affairs and Communications announced a public-private council on 18 March 2025 to coordinate electricity and telecommunications infrastructure for data centres. Company commitments are stated in dollars and yen: Microsoft announced a $10 billion (approx. ¥1.6 trillion) investment for 2026 through 2029, and AWS announced plans to invest 2.26 trillion yen in Tokyo and Osaka by 2027. SoftBank states that its Tomakomai AI data center in Hokkaido, where a groundbreaking was held on 15 April 2025, will run entirely on renewable energy procured within Hokkaido.",
+      "summary": "Japan's Ministry of Economy, Trade and Industry and Ministry of Internal Affairs and Communications announced a public-private council on 18 March 2025 to coordinate electricity and telecommunications infrastructure for data centres. Company commitments are stated in dollars and yen: Microsoft announced a $10 billion (approx. ¥1.6 trillion) investment for 2026 through 2029, and AWS announced plans to invest 2.26 trillion yen in Tokyo and Osaka by 2027. SoftBank states that its Tomakomai AI data center in Hokkaido, where a groundbreaking was held on 15 April 2025, will run entirely on renewable energy procured within Hokkaido. Locally, Koto Ward in Tokyo requires early notice of large data centres, and Inzai in Chiba is restricting them near stations.",
       "regulators": [
         {
           "name": "Ministry of Economy, Trade and Industry (METI)",
@@ -1307,7 +1307,7 @@
           "captured_at": "2026-10-19"
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "Having already invested 1.51 trillion yen in Japan from 2011 to 2022",
@@ -1861,7 +1861,7 @@
     },
     {
       "code": "ES",
-      "summary": "Aragón is the centre of Spain's data-centre build-out. Press reports an environmental authorisation for an AWS campus near Zaragoza in July 2026 that includes a city water cap, and a civil-society campaign contests the water and energy impacts of data centres in the region.",
+      "summary": "Aragón is the centre of Spain's data-centre build-out. Press reports an environmental authorisation for an AWS campus near Zaragoza in July 2026 that includes a city water cap, and a civil-society campaign contests the water and energy impacts of data centres in the region. A national decree in force since 22 November 2026 sets renewable-supply, energy and water requirements for data centres of 10 MW or more. Barcelona suspended new data-centre licences for up to a year on 18 December 2026.",
       "regulators": [
         {
           "name": "Comisión Nacional de los Mercados y la Competencia",
@@ -1886,11 +1886,11 @@
         "es"
       ],
       "context": [],
-      "last_reviewed": "2026-10-19"
+      "last_reviewed": "2026-12-30"
     },
     {
       "code": "BE",
-      "summary": "Wallonia hosts Google's St. Ghislain campus, and Google announced a two-year €5 billion expansion there in October 2025. Grid capacity is allocated by the operator Elia; this record holds no regulatory finding yet.",
+      "summary": "Wallonia hosts Google's St. Ghislain campus, and Google announced a two-year €5 billion expansion there in October 2025. Grid capacity is allocated by the operator Elia; this record holds no regulatory finding yet. In November 2026 the Walloon government made data centres of 25 MW or more conditional on a partnership contract with the Region.",
       "regulators": [
         {
           "name": "Commission de Régulation de l'Électricité et du Gaz",
@@ -1939,7 +1939,7 @@
           "captured_at": "2026-10-19"
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "Elia meldt dat dat cijfer slaat op de gereserveerde capaciteit voor nieuwe datacenters en niet op het te verwachten stroomverbruik.",
@@ -1989,7 +1989,7 @@
     },
     {
       "code": "NO",
-      "summary": "Norway requires commercial data center operators to register with the Norwegian Communications Authority (Nkom). The public list names commercial operators; it withholds identifying details about in-house facilities. Registration does not grant a permit.",
+      "summary": "Norway requires commercial data center operators to register with the Norwegian Communications Authority (Nkom). The public list names commercial operators; it withholds identifying details about in-house facilities. Registration does not grant a permit. Statnett stopped reserving new grid capacity for data centres on 9 November 2026, and the Storting rejected a wider halt on 11 December 2026.",
       "regulators": [],
       "primary_languages": [
         "nb",
@@ -2011,7 +2011,7 @@
           }
         }
       ],
-      "last_reviewed": "2026-11-16",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "Antall registrerte datasentre (inkl. virksomhetsinterne): 113",
@@ -2090,7 +2090,7 @@
     },
     {
       "code": "DK",
-      "summary": "In Odense, heat from Meta’s servers goes into the district heating network run by Fjernvarme Fyn. The operator reported the start of heat delivery in 2020 and separately forecast how much more heat an expansion could supply.",
+      "summary": "In Odense, heat from Meta’s servers goes into the district heating network run by Fjernvarme Fyn. The operator reported the start of heat delivery in 2020 and separately forecast how much more heat an expansion could supply. Since October 2026 a national order places most data centres last in the queue for grid capacity.",
       "regulators": [],
       "primary_languages": [
         "da"
@@ -2106,7 +2106,7 @@
           "period": "2020-10"
         }
       ],
-      "last_reviewed": "2026-11-16",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "The first phase of the data center has been completed and is now fully online.",
@@ -2370,11 +2370,100 @@
     },
     {
       "code": "DE",
-      "summary": "Germany's Energy Efficiency Act sets efficiency, heat-reuse and renewable-electricity duties for data centres in its section 11. The record quotes the statute's own text with a machine translation.",
+      "summary": "Germany's Energy Efficiency Act sets efficiency, heat-reuse and renewable-electricity duties for data centres in its section 11. The record quotes the statute's own text with a machine translation. The Bundestag passed changes to those duties in December 2026. Frankfurt limits stand-alone data centres in its commercial areas.",
       "primary_languages": [
         "de"
       ],
-      "last_reviewed": "2026-12-19"
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "NL",
+      "summary": "A national rule has barred new hyperscale data centres since 1 January 2024, except at locations in Het Hogeland and Hollands Kroon. Smaller data centres are decided locally: Leiden adopted a citywide ban in March 2026, and Heusden a temporary one in May 2026.",
+      "regulators": [
+        {
+          "name": "TenneT",
+          "role": "grid_operator",
+          "url": "https://www.tennet.eu/"
+        },
+        {
+          "name": "Autoriteit Consument & Markt",
+          "role": "energy_regulator",
+          "url": "https://www.acm.nl/",
+          "acronym": "ACM"
+        }
+      ],
+      "primary_languages": [
+        "nl"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "IT",
+      "summary": "A 2026 decree-law created a single permit procedure for data centres and their grid connections, split between the state and the regions by size. Lombardy approved its own siting law in May 2026.",
+      "regulators": [
+        {
+          "name": "Terna",
+          "role": "grid_operator",
+          "url": "https://www.terna.it/"
+        },
+        {
+          "name": "Autorità di Regolazione per Energia Reti e Ambiente",
+          "role": "energy_regulator",
+          "url": "https://www.arera.it/",
+          "acronym": "ARERA"
+        }
+      ],
+      "primary_languages": [
+        "it"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "AT",
+      "summary": "Burgenland set electricity and water limits for a planned data centre at Nickelsdorf by regulation in December 2026. A federal bill would require environmental impact assessments for new data centres of 100 MW or more.",
+      "regulators": [
+        {
+          "name": "Austrian Power Grid",
+          "role": "grid_operator",
+          "url": "https://www.apg.at/",
+          "acronym": "APG"
+        },
+        {
+          "name": "E-Control",
+          "role": "energy_regulator",
+          "url": "https://www.e-control.at/"
+        }
+      ],
+      "primary_languages": [
+        "de"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "PT",
+      "summary": "The government approved a National Data Centre Plan in 2026. Its action plan includes a model for sharing benefits with local communities.",
+      "regulators": [
+        {
+          "name": "Redes Energéticas Nacionais",
+          "role": "grid_operator",
+          "url": "https://www.ren.pt/",
+          "acronym": "REN"
+        },
+        {
+          "name": "Entidade Reguladora dos Serviços Energéticos",
+          "role": "energy_regulator",
+          "url": "https://www.erse.pt/",
+          "acronym": "ERSE"
+        }
+      ],
+      "primary_languages": [
+        "pt"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
     }
   ],
   "policies": [
@@ -3496,7 +3585,7 @@
     },
     {
       "id": "ar-super-rigi-2026",
-      "title": "Súper RIGI (bill for a RIGI-style regime for new activities, including data centres)",
+      "title": "Súper RIGI (Ley 27.847): incentive regime for new industries",
       "instrument": "legislation",
       "status": "proposed",
       "scope": "national",
@@ -3508,24 +3597,24 @@
         "incentive_terms"
       ],
       "key_terms": [
-        "Mensaje 181/2026",
-        "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión"
+        "Este nuevo régimen fija una inversión mínima de USD 1.000 millones en activos computables",
+        "Al 28 de diciembre de 2026, la ley aún no ha sido publicada en el Boletín Oficial."
       ],
-      "summary": "An executive bill sent to the Chamber of Deputies as Mensaje 181/2026, proposing a special regime for new or experimental economic activities, with data centres among the sectors named by the source. It would set a minimum of US$1,000 million in qualifying assets per project and require at least 20% to be committed within two years of joining. On 24-25 June 2026 the Chamber of Deputies gave it half-sanction, 130 votes for, 106 against and 7 abstentions, according to Diario Uno; it then passes to the Senate committees. It is a bill, not law; no Senate vote was found. On 2 September 2026 a Senate-stage report said the government accepted changes, including a requirement that companies installing data centres build their own electrical substations and a local-supplier plan; Senate passage was not confirmed. Source check, November 28, 2026: a term is supported by a separate resource, rather than the primary citation. Original wording retained pending evidence review.",
-      "source_url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
-      "source_title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores",
-      "captured_at": "2026-12-18",
+      "summary": "Congress gave final approval on 22 December 2026 to a 30-year incentive regime for new or experimental activities, with a minimum of US$1,000 million per project and a 15% income-tax rate. It takes effect the day after publication in the Official Gazette, which had not happened by 28 December, so the record stays proposed. News reports expect data centres to be main users. A province or city, and where relevant the municipality, must opt in for local projects to get the national incentives.",
+      "source_url": "https://www.estudio-ofarrell.com/sancion-del-regimen-de-incentivo-para-grandes-inversiones-en-nuevas-industrias-super-rigi-ley-27-847/",
+      "source_title": "Estudio O'Farrell: Sanción del Súper RIGI, Ley 27.847 (28 Dec 2026)",
+      "captured_at": "2026-12-30",
       "country": "AR",
       "source_lang": "es",
       "community_benefits_framework": false,
-      "identifier": "Mensaje 181/2026",
+      "identifier": "Ley 27.847",
       "key_terms_translation": {
         "items": [
-          "Message 181/2026",
-          "commit at least 20% of that amount within the first two years from joining"
+          "This new regime sets a minimum investment of USD 1,000 million in qualifying assets",
+          "As of 28 December 2026, the law had not yet been published in the Official Gazette."
         ],
         "by": "machine",
-        "reviewed_at": "2026-10-19"
+        "reviewed_at": "2026-12-30"
       },
       "resources": [
         {
@@ -3535,11 +3624,20 @@
         {
           "url": "https://www.diariouno.com.ar/politica/diputados-aprobo-el-super-rigi-el-proyecto-atraer-megainversiones-tecnologicas-n1569247",
           "title": "Diario Uno — Diputados aprobó el Súper RIGI (25 Jun 2026): 130 votos a favor, 106 en contra y siete abstenciones"
+        },
+        {
+          "url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
+          "title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores"
+        },
+        {
+          "url": "https://www.eldiarioar.com/politica/beneficios-30-anos-ley-super-rigi-inversiones-apuntan-centros-datos_1_13754809.html",
+          "title": "elDiarioAR: the Súper RIGI becomes law, with data centres in view (Dec 2026)"
         }
       ],
+      "date": "2026-12-22",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Mensaje 181/2026",
+          "value": "Este nuevo régimen fija una inversión mínima de USD 1.000 millones en activos computables",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -3549,19 +3647,19 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-12-18",
+          "checked_at": "2026-12-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
-              "title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores",
-              "quote": "Mensaje 181/2026",
+              "url": "https://www.estudio-ofarrell.com/sancion-del-regimen-de-incentivo-para-grandes-inversiones-en-nuevas-industrias-super-rigi-ley-27-847/",
+              "title": "Estudio O'Farrell: Sanción del Súper RIGI, Ley 27.847 (28 Dec 2026)",
+              "quote": "Este nuevo régimen fija una inversión mínima de USD 1.000 millones en activos computables",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión",
+          "value": "Al 28 de diciembre de 2026, la ley aún no ha sido publicada en el Boletín Oficial.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -3571,13 +3669,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-12-18",
+          "checked_at": "2026-12-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
-              "title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores",
-              "quote": "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión",
+              "url": "https://www.estudio-ofarrell.com/sancion-del-regimen-de-incentivo-para-grandes-inversiones-en-nuevas-industrias-super-rigi-ley-27-847/",
+              "title": "Estudio O'Farrell: Sanción del Súper RIGI, Ley 27.847 (28 Dec 2026)",
+              "quote": "Al 28 de diciembre de 2026, la ley aún no ha sido publicada en el Boletín Oficial.",
               "published_at": null
             }
           ]
@@ -3679,13 +3777,17 @@
         "legislative proposal planned for the second quarter of 2027",
         "launched a 12-week open public consultation and call for evidence on minimum performance standards for data centres in the EU"
       ],
-      "summary": "A Commission package of 21 September 2026 aims to improve transparency through a common EU rating scheme and label for data centres. On the same day the Commission opened a 12-week public consultation on minimum performance standards, with a legislative proposal planned for the second quarter of 2027. The scheme is a proposal and is not yet in force; its legal form and scrutiny stage were not confirmed on the cited page.",
+      "summary": "The Commission adopted a common EU rating scheme and label for data centres above 500 kW on 21 September 2026. Parliament and the Council then had two months to object before it could enter into force; whether it has was not confirmed, so the record stays proposed. The Commission expects the first labels in 2027. The same day it opened a 12-week consultation on minimum performance standards, with a legislative proposal planned for the second quarter of 2027.",
       "source_url": "https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en",
       "source_title": "European Commission (DG Energy) — Minimum performance standards for data centres in Europe: public consultation launched (21 Sep 2026)",
       "resources": [
         {
           "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en",
           "title": "European Commission — Energy performance of data centres"
+        },
+        {
+          "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+          "title": "European Commission: Making data centres energy efficient thanks to new EU rating system (21 Sep 2026)"
         }
       ],
       "country": "EU",
@@ -6447,7 +6549,7 @@
         "by": "machine",
         "reviewed_at": "2026-12-19"
       },
-      "summary": "Section 11 of the Federal Energy Efficiency Act sets duties for data centres. Those starting operation from 1 July 2026 must reach a PUE of 1.2 or less and a minimum share of reused energy (10 percent, rising to 15 and 20 percent for 2027 and 2028 starts). Operators must cover electricity use with renewables on a balance basis, 50 percent from 1 January 2024 and 100 percent from 1 January 2027. The statute's signature date is not shown on the cited page.",
+      "summary": "Section 11 of the Federal Energy Efficiency Act sets duties for data centres. Those starting operation from 1 July 2026 must reach a PUE of 1.2 or less and a minimum share of reused energy (10 percent, rising to 15 and 20 percent for 2027 and 2028 starts). Operators must cover electricity use with renewables on a balance basis, 50 percent from 1 January 2024 and 100 percent from 1 January 2027. The statute's signature date is not shown on the cited page. An amendment passed by the Bundestag in December 2026 would ease some of these duties.",
       "source_url": "https://www.gesetze-im-internet.de/enefg/__11.html",
       "source_title": "Federal Ministry of Justice — EnEfG § 11 Klimaneutrale Rechenzentren (gesetze-im-internet.de)",
       "captured_at": "2026-12-19",
@@ -6580,6 +6682,1760 @@
           ]
         }
       }
+    },
+    {
+      "id": "se-svk-large-load-pause-2026",
+      "title": "Pause on new grid decisions for loads of 50 MW or more",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Sweden (national grid)",
+      "country": "SE",
+      "source_lang": "sv",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Detta avser nya förhandsbesked, besked om anslutning samt väsentliga förändringar i redan erbjudna anslutningsavtal för effektuttag på 50 MW eller mer.",
+        "Mot denna bakgrund lämnar Svenska kraftnät inga besked fram till den 30 juni 2027."
+      ],
+      "summary": "Svenska kraftnät, the state grid operator, will give no new connection decisions for loads of 50 MW or more until 30 June 2027. The pause covers every large user, not only data centres, though the operator names growing demand from data centres among the reasons. It says a large user that enables matching new generation in its area has very good prospects of a connection.",
+      "source_url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+      "source_title": "Svenska kraftnät: Besked om nya stora elanslutningar pausas för att värna elförsörjningen",
+      "captured_at": "2026-12-30",
+      "date": "2026-12-03",
+      "key_terms_translation": {
+        "items": [
+          "This applies to new advance decisions, connection decisions and material changes to connection agreements already offered, for loads of 50 MW or more.",
+          "Against this background, Svenska kraftnät will give no decisions until 30 June 2027."
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "resources": [
+        {
+          "url": "https://www.svk.se/press-och-nyheter/nyheter/elmarknad-allmant/2026/fortydliganden-om-vad-beslutet-om-restriktiv-hanteringen-av-stora-elanslutningar-innebar/",
+          "title": "Svenska kraftnät: clarification of what the decision means"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Detta avser nya förhandsbesked, besked om anslutning samt väsentliga förändringar i redan erbjudna anslutningsavtal för effektuttag på 50 MW eller mer.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+              "title": "Svenska kraftnät: Besked om nya stora elanslutningar pausas för att värna elförsörjningen",
+              "quote": "Detta avser nya förhandsbesked, besked om anslutning samt väsentliga förändringar i redan erbjudna anslutningsavtal för effektuttag på 50 MW eller mer.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Mot denna bakgrund lämnar Svenska kraftnät inga besked fram till den 30 juni 2027.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+              "title": "Svenska kraftnät: Besked om nya stora elanslutningar pausas för att värna elförsörjningen",
+              "quote": "Mot denna bakgrund lämnar Svenska kraftnät inga besked fram till den 30 juni 2027.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dk-grid-priority-order-2026",
+      "title": "Grid connection priority order: data centres in the last category",
+      "instrument": "regulation",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Denmark (national)",
+      "country": "DK",
+      "source_lang": "da",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Kategorierne prioriteres i rækkefølgen kategori 1, kategori 2, kategori 3 og kategori 4.",
+        "Kategori 4 omfatter anmodninger vedrørende datacentre, hvor netværksbaseret levering af databehandling, datalagring og relaterede informationsteknologiske funktioner udgør det primære formål."
+      ],
+      "summary": "The order ranks requests for grid capacity in four categories and puts data centres in the fourth, after households, small businesses, critical functions, electrification and storage. Data centres that meet the order's definition of critical functions go in the first category. It took effect on 19 October 2026 under an October 2026 change to the Electricity Supply Act.",
+      "source_url": "https://www.retsinformation.dk/eli/lta/2026/892",
+      "source_title": "Retsinformation: BEK nr 892 af 09/10/2026",
+      "captured_at": "2026-12-30",
+      "date": "2026-10-09",
+      "identifier": "BEK nr 892 af 09/10/2026",
+      "key_terms_translation": {
+        "items": [
+          "The categories are prioritised in the order category 1, category 2, category 3 and category 4.",
+          "Category 4 covers requests concerning data centres where network-based delivery of data processing, data storage and related information-technology functions is the primary purpose."
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "resources": [
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2026/866",
+          "title": "Retsinformation: LOV nr 866 af 07/10/2026, the enabling act (in force 12 October 2026)"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Kategorierne prioriteres i rækkefølgen kategori 1, kategori 2, kategori 3 og kategori 4.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.retsinformation.dk/eli/lta/2026/892",
+              "title": "Retsinformation: BEK nr 892 af 09/10/2026",
+              "quote": "Kategorierne prioriteres i rækkefølgen kategori 1, kategori 2, kategori 3 og kategori 4.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Kategori 4 omfatter anmodninger vedrørende datacentre, hvor netværksbaseret levering af databehandling, datalagring og relaterede informationsteknologiske funktioner udgør det primære formål.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.retsinformation.dk/eli/lta/2026/892",
+              "title": "Retsinformation: BEK nr 892 af 09/10/2026",
+              "quote": "Kategori 4 omfatter anmodninger vedrørende datacentre, hvor netværksbaseret levering af databehandling, datalagring og relaterede informationsteknologiske funktioner udgør det primære formål.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fi-grid-connection-priority-bill-2026",
+      "title": "Bill to prioritise electricity grid connections (HE 354/2026)",
+      "instrument": "legislation",
+      "status": "proposed",
+      "scope": "national",
+      "jurisdiction": "Finland (national)",
+      "country": "FI",
+      "source_lang": "fi",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Hallituksen esitys HE 354/2026 sähkömarkkinalain muuttamiseksi annettiin eduskunnalle 10.12.2026.",
+        "Taustalla on erityisesti se, että datakeskuksia ja sähkövarastoja rakennetaan aiempaa enemmän."
+      ],
+      "summary": "The government sent Parliament a bill on 10 December 2026 that would amend the Electricity Market Act to set an order of priority for grid connections. Parliament's information page says it is prompted mainly by the growing number of data centres and electricity storage sites. The proposed start date is 1 March 2027.",
+      "source_url": "https://www.eduskunta.fi/fi/lakihankkeiden-tietopaketit/sahkoverkkoon-liittymisen-priorisointi",
+      "source_title": "Eduskunta: Sähköverkkoon liittymisen priorisointi",
+      "captured_at": "2026-12-30",
+      "date": "2026-12-10",
+      "identifier": "HE 354/2026",
+      "key_terms_translation": {
+        "items": [
+          "Government bill HE 354/2026 to amend the Electricity Market Act was submitted to Parliament on 10 December 2026.",
+          "The background is in particular that more data centres and electricity storage facilities are being built than before."
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "resources": [
+        {
+          "url": "https://www.fingrid.fi/ajankohtaista/tiedotteet/2026/sahkoverkkoon-liittamisen-etusijamenettely-tarvitaan-nopeasti-kayttoon",
+          "title": "Fingrid: statement on the priority procedure"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Hallituksen esitys HE 354/2026 sähkömarkkinalain muuttamiseksi annettiin eduskunnalle 10.12.2026.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.eduskunta.fi/fi/lakihankkeiden-tietopaketit/sahkoverkkoon-liittymisen-priorisointi",
+              "title": "Eduskunta: Sähköverkkoon liittymisen priorisointi",
+              "quote": "Hallituksen esitys HE 354/2026 sähkömarkkinalain muuttamiseksi annettiin eduskunnalle 10.12.2026.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Taustalla on erityisesti se, että datakeskuksia ja sähkövarastoja rakennetaan aiempaa enemmän.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.eduskunta.fi/fi/lakihankkeiden-tietopaketit/sahkoverkkoon-liittymisen-priorisointi",
+              "title": "Eduskunta: Sähköverkkoon liittymisen priorisointi",
+              "quote": "Taustalla on erityisesti se, että datakeskuksia ja sähkövarastoja rakennetaan aiempaa enemmän.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nl-hyperscale-siting-rule-2023",
+      "title": "National siting rule for hyperscale data centres",
+      "instrument": "regulation",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Netherlands (national)",
+      "country": "NL",
+      "source_lang": "nl",
+      "benefit_themes": [
+        "infrastructure",
+        "energy"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "een bebouwd vloeroppervlakte van meer dan 10 ha en een elektrisch aansluitvermogen van 70 MW of meer",
+        "Het uitsluitingsgebied hyperscale datacentra, zijnde het gebied waar geen hyperscale datacentra zijn toegelaten, is het grondgebied van Nederland met uitzondering van enkele locaties gelegen in de gemeenten Het Hogeland en Hollands Kroon"
+      ],
+      "summary": "Since 1 January 2024, municipal plans in the Netherlands may not allow new hyperscale data centres, except at designated locations in Het Hogeland and Hollands Kroon. The rule defines hyperscale as more than 10 hectares of built floor area and a grid connection of 70 MW or more. Smaller data centres are left to provinces and municipalities.",
+      "source_url": "https://zoek.officielebekendmakingen.nl/stb-2023-492.pdf",
+      "source_title": "Staatsblad 2023, 492: Besluit van 20 december 2023",
+      "captured_at": "2026-12-30",
+      "date": "2023-12-20",
+      "identifier": "Stb. 2023, 492",
+      "key_terms_translation": {
+        "items": [
+          "a built floor area of more than 10 hectares and an electrical connection capacity of 70 MW or more",
+          "The hyperscale data centre exclusion area, being the area where no hyperscale data centres are permitted, is the territory of the Netherlands except for a few locations in the municipalities of Het Hogeland and Hollands Kroon"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "een bebouwd vloeroppervlakte van meer dan 10 ha en een elektrisch aansluitvermogen van 70 MW of meer",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://zoek.officielebekendmakingen.nl/stb-2023-492.pdf",
+              "title": "Staatsblad 2023, 492: Besluit van 20 december 2023",
+              "quote": "een bebouwd vloeroppervlakte van meer dan 10 ha en een elektrisch aansluitvermogen van 70 MW of meer",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Het uitsluitingsgebied hyperscale datacentra, zijnde het gebied waar geen hyperscale datacentra zijn toegelaten, is het grondgebied van Nederland met uitzondering van enkele locaties gelegen in de gemeenten Het Hogeland en Hollands Kroon",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://zoek.officielebekendmakingen.nl/stb-2023-492.pdf",
+              "title": "Staatsblad 2023, 492: Besluit van 20 december 2023",
+              "quote": "Het uitsluitingsgebied hyperscale datacentra, zijnde het gebied waar geen hyperscale datacentra zijn toegelaten, is het grondgebied van Nederland met uitzondering van enkele locaties gelegen in de gemeenten Het Hogeland en Hollands Kroon",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "es-rd-1032-2026-data-centres",
+      "title": "Real Decreto 1032/2026: grid access and sustainability rules for data centres",
+      "instrument": "regulation",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Spain (national)",
+      "country": "ES",
+      "source_lang": "es",
+      "benefit_themes": [
+        "energy",
+        "water"
+      ],
+      "principles": [
+        "new_power",
+        "water"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "se aplicarán a los centros de datos cuya potencia de acceso sea igual o superior a 10 MW",
+        "deberán acreditar que cubren el 80 por ciento de su consumo total",
+        "se establecen valores máximos de PUE de 1,25 y de WUE de 0,1"
+      ],
+      "summary": "The decree applies to data centres with 10 MW or more of grid access. They must show that 80 percent of their consumption is covered by an equivalent volume of renewable electricity, and it sets maximum PUE of 1.25 and WUE of 0.1. It took effect on 22 November 2026, and data centres with access permits that are not yet connected have six months to show they comply or the permits lapse.",
+      "source_url": "https://www.boe.es/eli/es/rd/2026/11/20/1032",
+      "source_title": "Boletín Oficial del Estado: Real Decreto 1032/2026, de 20 de noviembre",
+      "captured_at": "2026-12-30",
+      "date": "2026-11-20",
+      "identifier": "Real Decreto 1032/2026",
+      "key_terms_translation": {
+        "items": [
+          "shall apply to data centres whose access capacity is 10 MW or more",
+          "must show that they cover 80 percent of their total consumption",
+          "maximum values of 1.25 for PUE and 0.1 for WUE are set"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "se aplicarán a los centros de datos cuya potencia de acceso sea igual o superior a 10 MW",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words were read through a page reader; the scripted check could not open the page. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/eli/es/rd/2026/11/20/1032",
+              "title": "Boletín Oficial del Estado: Real Decreto 1032/2026, de 20 de noviembre",
+              "quote": "se aplicarán a los centros de datos cuya potencia de acceso sea igual o superior a 10 MW",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "deberán acreditar que cubren el 80 por ciento de su consumo total",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words were read through a page reader; the scripted check could not open the page. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/eli/es/rd/2026/11/20/1032",
+              "title": "Boletín Oficial del Estado: Real Decreto 1032/2026, de 20 de noviembre",
+              "quote": "deberán acreditar que cubren el 80 por ciento de su consumo total",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "se establecen valores máximos de PUE de 1,25 y de WUE de 0,1",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words were read through a page reader; the scripted check could not open the page. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/eli/es/rd/2026/11/20/1032",
+              "title": "Boletín Oficial del Estado: Real Decreto 1032/2026, de 20 de noviembre",
+              "quote": "se establecen valores máximos de PUE de 1,25 y de WUE de 0,1",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "de-enefg-amendment-2026",
+      "title": "Amendment to the Energy Efficiency Act: revised data-centre duties",
+      "instrument": "legislation",
+      "status": "proposed",
+      "scope": "national",
+      "jurisdiction": "Germany (national)",
+      "country": "DE",
+      "source_lang": "de",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power",
+        "heat_reuse"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "ab dem 1. Juli 2027 eine Energieverbrauchseffektivität von kleiner oder gleich 1,6",
+        "ab dem 1. Januar 2028 zu 100 Prozent durch Strom aus erneuerbaren Energien, bei einer installierten Leistung der Informationstechnik ab 10 Megawatt"
+      ],
+      "summary": "The bill the Bundestag sent to the Bundesrat eases parts of section 11. Sites already running would need a PUE of 1.6 or less from July 2027 (1.5 today), new sites under 10 MW of IT load 1.3 (1.2 today), and the 100 percent renewable duty would move from 2027 to 2028 for sites of 10 MW or more and 2030 for smaller ones. An industry-certification body reports the Bundestag vote on 10 December 2026. Publication in the Federal Law Gazette was not found, so the record stays proposed.",
+      "source_url": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+      "source_title": "Bundesrat Drucksache 733/26",
+      "captured_at": "2026-12-30",
+      "date": "2026-12-10",
+      "identifier": "Bundesrat Drucksache 733/26",
+      "key_terms_translation": {
+        "items": [
+          "from 1 July 2027 a power usage effectiveness of 1.6 or less",
+          "from 1 January 2028, 100 percent from renewable electricity, for installed IT capacity of 10 megawatts or more"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "resources": [
+        {
+          "url": "https://www.gut-cert.de/de/news-reader/news-2026-12-enefg-und-edl-g-bundestag-beschliesst-novelle-zur-umsetzung-der-energieeffizienzrichtlinie",
+          "title": "GUTcert: Bundestag adopts the amendment (Dec 2026)"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "ab dem 1. Juli 2027 eine Energieverbrauchseffektivität von kleiner oder gleich 1,6",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+              "title": "Bundesrat Drucksache 733/26",
+              "quote": "ab dem 1. Juli 2027 eine Energieverbrauchseffektivität von kleiner oder gleich 1,6",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "ab dem 1. Januar 2028 zu 100 Prozent durch Strom aus erneuerbaren Energien, bei einer installierten Leistung der Informationstechnik ab 10 Megawatt",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+              "title": "Bundesrat Drucksache 733/26",
+              "quote": "ab dem 1. Januar 2028 zu 100 Prozent durch Strom aus erneuerbaren Energien, bei einer installierten Leistung der Informationstechnik ab 10 Megawatt",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "de-frankfurt-rechenzentrenkonzept-2022",
+      "title": "Frankfurt data-centre concept (Rechenzentrenkonzept)",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Frankfurt am Main (Hesse)",
+      "country": "DE",
+      "source_lang": "de",
+      "benefit_themes": [
+        "infrastructure"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Es wurde zuletzt am 09.06.2022 von der Stadtverordnetenversammlung mit Beschluss § 1838 hinsichtlich des städtebaulichen Umgangs mit Rechenzentren in Gewerbe- und Industriegebieten (Rechenzentrenkonzept) aktualisiert."
+      ],
+      "summary": "Frankfurt's city council updated its commercial land plan on 9 June 2022 to set how data centres are handled in commercial and industrial areas. A 2026 city proposal citing the plan says stand-alone data centres compete with trades and industry for land and should be limited. That proposal would exclude them from the Berner Straße commercial area in Nieder-Eschbach unless they are ancillary to a local business.",
+      "source_url": "https://www.frankfurt-gestalten.de/vorlage/M_130_2026",
+      "source_title": "Frankfurt Magistratsvorlage M 130/2026 (copy on Frankfurt Gestalten)",
+      "captured_at": "2026-12-30",
+      "date": "2022-06-09",
+      "subdivision": "DE-HE",
+      "locality": "Frankfurt am Main",
+      "identifier": "Beschluss § 1838",
+      "key_terms_translation": {
+        "items": [
+          "It was last updated on 9 June 2022 by the city council, in resolution § 1838, regarding the planning treatment of data centres in commercial and industrial areas (data-centre concept)."
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Es wurde zuletzt am 09.06.2022 von der Stadtverordnetenversammlung mit Beschluss § 1838 hinsichtlich des städtebaulichen Umgangs mit Rechenzentren in Gewerbe- und Industriegebieten (Rechenzentrenkonzept) aktualisiert.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.frankfurt-gestalten.de/vorlage/M_130_2026",
+              "title": "Frankfurt Magistratsvorlage M 130/2026 (copy on Frankfurt Gestalten)",
+              "quote": "Es wurde zuletzt am 09.06.2022 von der Stadtverordnetenversammlung mit Beschluss § 1838 hinsichtlich des städtebaulichen Umgangs mit Rechenzentren in Gewerbe- und Industriegebieten (Rechenzentrenkonzept) aktualisiert.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-data-centre-covenant-2026",
+      "title": "Data Centre Covenant",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "United Kingdom (national)",
+      "country": "GB",
+      "source_lang": "en",
+      "benefit_themes": [
+        "energy",
+        "community_grants",
+        "water"
+      ],
+      "principles": [
+        "pay_own_way",
+        "community_benefits",
+        "transparency"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "Pay for their fair share of energy – covering any energy costs they create",
+        "Strategic data centres should agree a Local Benefit Plan that commits to substantial investment, developed with the local community and linked to the development’s size.",
+        "publish annual energy and water consumption reports"
+      ],
+      "summary": "The covenant sets tests that all data centres are encouraged to meet, and that strategic data centres must meet to qualify for extra government support. They cover paying their energy costs, a Local Benefit Plan agreed with the community, and environmental standards. It is not a statute, and meeting it is voluntary for developers that do not seek that support.",
+      "source_url": "https://www.gov.uk/government/publications/data-centre-covenant/the-data-centre-covenant",
+      "source_title": "HM Treasury: The Data Centre Covenant (28 Oct 2026)",
+      "captured_at": "2026-12-30",
+      "date": "2026-10-28",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Pay for their fair share of energy – covering any energy costs they create",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/government/publications/data-centre-covenant/the-data-centre-covenant",
+              "title": "HM Treasury: The Data Centre Covenant (28 Oct 2026)",
+              "quote": "Pay for their fair share of energy – covering any energy costs they create",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Strategic data centres should agree a Local Benefit Plan that commits to substantial investment, developed with the local community and linked to the development’s size.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/government/publications/data-centre-covenant/the-data-centre-covenant",
+              "title": "HM Treasury: The Data Centre Covenant (28 Oct 2026)",
+              "quote": "Strategic data centres should agree a Local Benefit Plan that commits to substantial investment, developed with the local community and linked to the development’s size.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "publish annual energy and water consumption reports",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/government/publications/data-centre-covenant/the-data-centre-covenant",
+              "title": "HM Treasury: The Data Centre Covenant (28 Oct 2026)",
+              "quote": "publish annual energy and water consumption reports",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-draft-nps-data-centres-2026",
+      "title": "Draft National Policy Statement for Data Centres",
+      "instrument": "government_framework",
+      "status": "proposed",
+      "scope": "national",
+      "jurisdiction": "England",
+      "country": "GB",
+      "source_lang": "en",
+      "benefit_themes": [
+        "infrastructure",
+        "community_grants",
+        "energy"
+      ],
+      "principles": [
+        "local_control",
+        "community_benefits"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "By setting an indicative 100 MW minimum threshold for inclusion in the NSIP process, we are ensuring that this route is reserved for only the most nationally significant developments."
+      ],
+      "summary": "The draft statement explains how ministers would decide applications for the largest data centres in England under the national infrastructure regime instead of local planning. It sets an indicative minimum of 100 MW and lines its criteria up with the Data Centre Covenant. Consultation closes on 8 January 2027.",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6ae37e6183b993d8d93eb7d4/draft-national-policy-statement-for-data-centres.pdf",
+      "source_title": "UK Government: Draft National Policy Statement for Data Centres (28 Oct 2026)",
+      "captured_at": "2026-12-30",
+      "date": "2026-10-28",
+      "resources": [
+        {
+          "url": "https://www.gov.uk/government/publications/draft-national-policy-statement-for-data-centres",
+          "title": "GOV.UK: publication and consultation page"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "By setting an indicative 100 MW minimum threshold for inclusion in the NSIP process, we are ensuring that this route is reserved for only the most nationally significant developments.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://assets.publishing.service.gov.uk/media/6ae37e6183b993d8d93eb7d4/draft-national-policy-statement-for-data-centres.pdf",
+              "title": "UK Government: Draft National Policy Statement for Data Centres (28 Oct 2026)",
+              "quote": "By setting an indicative 100 MW minimum threshold for inclusion in the NSIP process, we are ensuring that this route is reserved for only the most nationally significant developments.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-scotland-notification-direction-2026",
+      "title": "Direction to notify ministers of data centres over 50 MW",
+      "instrument": "regulation",
+      "status": "in_effect",
+      "scope": "state",
+      "jurisdiction": "Scotland",
+      "country": "GB",
+      "source_lang": "en",
+      "benefit_themes": [
+        "infrastructure"
+      ],
+      "principles": [
+        "environmental_review",
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "so that the Scottish Ministers are alerted of any such planning applications within seven days of validation",
+        "This requirement applies to both new planning applications and any that are currently being considered."
+      ],
+      "summary": "Scottish planning authorities must tell ministers about any application for a data centre above 50 MW within seven days of validating it. The direction took effect on 17 August 2026 and also covers applications already under consideration. In December 2026 the government said all five live applications for large data centres in the formal planning process had been called in for ministers to decide.",
+      "source_url": "https://www.gov.scot/publications/planning-notification-direction-letter-data-centres-august-2026/",
+      "source_title": "Scottish Government: Chief Planner letter on the notification direction (17 Aug 2026)",
+      "captured_at": "2026-12-30",
+      "date": "2026-08-17",
+      "subdivision": "GB-SCT",
+      "resources": [
+        {
+          "url": "https://www.gov.scot/news/scotlands-national-data-centre-framework/",
+          "title": "Scottish Government: \"All five live planning applications for large-scale data centres in the formal planning process have now been called in for ministerial determination\" (8 Dec 2026)"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "so that the Scottish Ministers are alerted of any such planning applications within seven days of validation",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.scot/publications/planning-notification-direction-letter-data-centres-august-2026/",
+              "title": "Scottish Government: Chief Planner letter on the notification direction (17 Aug 2026)",
+              "quote": "so that the Scottish Ministers are alerted of any such planning applications within seven days of validation",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "This requirement applies to both new planning applications and any that are currently being considered.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.scot/publications/planning-notification-direction-letter-data-centres-august-2026/",
+              "title": "Scottish Government: Chief Planner letter on the notification direction (17 Aug 2026)",
+              "quote": "This requirement applies to both new planning applications and any that are currently being considered.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-scotland-national-data-centre-framework-2026",
+      "title": "Scotland's National Data Centre Framework (draft)",
+      "instrument": "government_framework",
+      "status": "proposed",
+      "scope": "state",
+      "jurisdiction": "Scotland",
+      "country": "GB",
+      "source_lang": "en",
+      "benefit_themes": [
+        "energy",
+        "community_grants",
+        "infrastructure"
+      ],
+      "principles": [
+        "environmental_review",
+        "community_benefits",
+        "transparency"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "our working assumption is that only a very small number of large-scale developments will secure grid connection",
+        "Where proposals do not meet the above criteria, they are not supported by this policy.",
+        "operators should publish accessible information on forecast and actual energy use, water use and greenhouse gases and other emissions"
+      ],
+      "summary": "The draft policy would support large data centres in Scotland only where they meet \"green data centre\" criteria, including benefits for affected communities under a separate Public Benefits Framework. It sets no cap on numbers. Consultation closes on 8 June 2027. On 16 September 2026 the Scottish Parliament amended a motion calling for a moratorium into one calling for national guidance, and agreed it 80 to 26 with 15 abstentions.",
+      "source_url": "https://www.gov.scot/publications/scotlands-national-data-centre-framework/pages/2/",
+      "source_title": "Scottish Government: National Data Centre Framework, draft policy statement (Dec 2026)",
+      "captured_at": "2026-12-30",
+      "date": "2026-12-08",
+      "subdivision": "GB-SCT",
+      "resources": [
+        {
+          "url": "https://www.parliament.scot/-/media/files/chamber-office/minutes-of-proceedings-session-7/september-2026/chamber_minutes_20260916.pdf",
+          "title": "Scottish Parliament: minutes of 16 September 2026, motion S7M-01177"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "our working assumption is that only a very small number of large-scale developments will secure grid connection",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.scot/publications/scotlands-national-data-centre-framework/pages/2/",
+              "title": "Scottish Government: National Data Centre Framework, draft policy statement (Dec 2026)",
+              "quote": "our working assumption is that only a very small number of large-scale developments will secure grid connection",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Where proposals do not meet the above criteria, they are not supported by this policy.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.scot/publications/scotlands-national-data-centre-framework/pages/2/",
+              "title": "Scottish Government: National Data Centre Framework, draft policy statement (Dec 2026)",
+              "quote": "Where proposals do not meet the above criteria, they are not supported by this policy.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "operators should publish accessible information on forecast and actual energy use, water use and greenhouse gases and other emissions",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.scot/publications/scotlands-national-data-centre-framework/pages/2/",
+              "title": "Scottish Government: National Data Centre Framework, draft policy statement (Dec 2026)",
+              "quote": "operators should publish accessible information on forecast and actual energy use, water use and greenhouse gases and other emissions",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fr-loi-simplification-data-centres-2026",
+      "title": "Economic simplification law: data centres as projects of major national interest",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "France (national)",
+      "country": "FR",
+      "source_lang": "fr",
+      "benefit_themes": [
+        "infrastructure"
+      ],
+      "principles": [
+        "environmental_review",
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "un centre de données peut, sous certaines conditions, être qualifié par décret de projet d’intérêt national majeur"
+      ],
+      "summary": "Article 35 of Loi n° 2026-403 of 26 May 2026 lets the government designate a data centre by decree as a project of major national interest, a status that changes the planning process and can count as grounds for exemption from protected-species rules. The Constitutional Council reviewed the article in decision 2026-903 DC, which is the source quoted here.",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2026/2026903DC.htm",
+      "source_title": "Conseil constitutionnel: Décision n° 2026-903 DC",
+      "captured_at": "2026-12-30",
+      "date": "2026-05-26",
+      "identifier": "Loi n° 2026-403, art. 35",
+      "key_terms_translation": {
+        "items": [
+          "a data centre may, under certain conditions, be designated by decree as a project of major national interest"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "resources": [
+        {
+          "url": "https://www.ecologie.gouv.fr/politiques-publiques/loi-simplification-vie-economique-sve-mesures-urbanisme-construction",
+          "title": "Ministère de la Transition écologique: planning and construction measures in the law"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "un centre de données peut, sous certaines conditions, être qualifié par décret de projet d’intérêt national majeur",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026903DC.htm",
+              "title": "Conseil constitutionnel: Décision n° 2026-903 DC",
+              "quote": "un centre de données peut, sous certaines conditions, être qualifié par décret de projet d’intérêt national majeur",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "it-dl-21-2026-data-centre-permit",
+      "title": "Decree-law 21/2026, article 8: single permit for data centres",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Italy (national)",
+      "country": "IT",
+      "source_lang": "it",
+      "benefit_themes": [
+        "infrastructure",
+        "energy"
+      ],
+      "principles": [
+        "environmental_review"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "prevede un procedimento unico per autorizzare centri dati e relative connessioni elettriche",
+        "dallo Stato per potenze oltre i 300 MW, da regioni o province per potenze tra i 50 e i 300 MW"
+      ],
+      "summary": "Article 8 creates one permit procedure for data centres and their grid connections. The state decides on sites above 300 MW, and regions or provinces on those from 50 to 300 MW. The decree-law of 20 February 2026 was converted into law on 10 April 2026 (L. 49/2026).",
+      "source_url": "https://temi.camera.it/leg19/provvedimento/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html",
+      "source_title": "Camera dei deputati: D.L. 21/2026, documentation page",
+      "captured_at": "2026-12-30",
+      "date": "2026-02-20",
+      "identifier": "D.L. 21/2026, art. 8",
+      "key_terms_translation": {
+        "items": [
+          "provides a single procedure to authorise data centres and their electricity connections",
+          "by the State for capacities above 300 MW, by regions or provinces for capacities between 50 and 300 MW"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "prevede un procedimento unico per autorizzare centri dati e relative connessioni elettriche",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://temi.camera.it/leg19/provvedimento/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html",
+              "title": "Camera dei deputati: D.L. 21/2026, documentation page",
+              "quote": "prevede un procedimento unico per autorizzare centri dati e relative connessioni elettriche",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "dallo Stato per potenze oltre i 300 MW, da regioni o province per potenze tra i 50 e i 300 MW",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://temi.camera.it/leg19/provvedimento/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html",
+              "title": "Camera dei deputati: D.L. 21/2026, documentation page",
+              "quote": "dallo Stato per potenze oltre i 300 MW, da regioni o province per potenze tra i 50 e i 300 MW",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "it-lombardy-data-centre-law-2026",
+      "title": "Lombardy regional law on siting data centres",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "scope": "state",
+      "jurisdiction": "Lombardy",
+      "country": "IT",
+      "source_lang": "it",
+      "benefit_themes": [
+        "energy",
+        "infrastructure",
+        "community_grants"
+      ],
+      "principles": [
+        "local_control",
+        "heat_reuse",
+        "community_benefits"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "vengono privilegiate le aree dismesse e i processi di rigenerazione urbana",
+        "viene incentivato il recupero del calore residuo prodotto dai data center attraverso reti di teleriscaldamento",
+        "vengono introdotte compensazioni ambientali e territoriali in favore dei Comuni coinvolti da questi progetti"
+      ],
+      "summary": "The regional council approved the law on 26 May 2026. The region says it steers data centres to disused sites, encourages reuse of their waste heat, and introduces environmental and territorial compensation for host municipalities. The quotes are from the region's own announcement, not the text of the law.",
+      "source_url": "https://www.lombardianotizie.online/data-center-nuova-legge/",
+      "source_title": "Regione Lombardia (Lombardia Notizie): Regione Lombardia approva legge per apertura nuovi data center (26 May 2026)",
+      "captured_at": "2026-12-30",
+      "date": "2026-05-26",
+      "subdivision": "IT-25",
+      "identifier": "L.R. 11/2026",
+      "key_terms_translation": {
+        "items": [
+          "disused areas and urban regeneration are given preference",
+          "recovery of the residual heat produced by data centres through district heating networks is encouraged",
+          "environmental and territorial compensation is introduced for the municipalities affected by these projects"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "vengono privilegiate le aree dismesse e i processi di rigenerazione urbana",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.lombardianotizie.online/data-center-nuova-legge/",
+              "title": "Regione Lombardia (Lombardia Notizie): Regione Lombardia approva legge per apertura nuovi data center (26 May 2026)",
+              "quote": "vengono privilegiate le aree dismesse e i processi di rigenerazione urbana",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "viene incentivato il recupero del calore residuo prodotto dai data center attraverso reti di teleriscaldamento",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.lombardianotizie.online/data-center-nuova-legge/",
+              "title": "Regione Lombardia (Lombardia Notizie): Regione Lombardia approva legge per apertura nuovi data center (26 May 2026)",
+              "quote": "viene incentivato il recupero del calore residuo prodotto dai data center attraverso reti di teleriscaldamento",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "vengono introdotte compensazioni ambientali e territoriali in favore dei Comuni coinvolti da questi progetti",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.lombardianotizie.online/data-center-nuova-legge/",
+              "title": "Regione Lombardia (Lombardia Notizie): Regione Lombardia approva legge per apertura nuovi data center (26 May 2026)",
+              "quote": "vengono introdotte compensazioni ambientali e territoriali in favore dei Comuni coinvolti da questi progetti",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "at-burgenland-nickelsdorf-regulation-2026",
+      "title": "Burgenland regulation for the Nickelsdorf data-centre site",
+      "instrument": "regulation",
+      "status": "in_effect",
+      "scope": "state",
+      "jurisdiction": "Burgenland",
+      "country": "AT",
+      "source_lang": "de",
+      "benefit_themes": [
+        "energy",
+        "water"
+      ],
+      "principles": [
+        "local_control",
+        "water",
+        "heat_reuse"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Der Stromverbrauch darf 500 Megawatt nicht überschreiten.",
+        "An den Kosten für die dafür notwendige Infrastruktur muss sich der künftige Betreiber beteiligen – mit bis zu 6,5 Millionen Euro."
+      ],
+      "summary": "The state government designated the site for a planned data centre at Nickelsdorf by regulation, reported on 29 December 2026. It caps electricity use at 500 MW and cooling water at about 14 million litres a year, and has the operator pay up to €6.5 million towards heat infrastructure for Nickelsdorf and Zurndorf. The terms are quoted from the public broadcaster ORF; the text in the state law gazette was not found.",
+      "source_url": "https://burgenland.orf.at/stories/3385357/",
+      "source_title": "ORF Burgenland: report on the Nickelsdorf regulation (29 Dec 2026)",
+      "captured_at": "2026-12-30",
+      "subdivision": "AT-1",
+      "locality": "Nickelsdorf",
+      "key_terms_translation": {
+        "items": [
+          "Electricity consumption may not exceed 500 megawatts.",
+          "The future operator must contribute to the cost of the necessary infrastructure, up to 6.5 million euros."
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Der Stromverbrauch darf 500 Megawatt nicht überschreiten.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://burgenland.orf.at/stories/3385357/",
+              "title": "ORF Burgenland: report on the Nickelsdorf regulation (29 Dec 2026)",
+              "quote": "Der Stromverbrauch darf 500 Megawatt nicht überschreiten.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "An den Kosten für die dafür notwendige Infrastruktur muss sich der künftige Betreiber beteiligen – mit bis zu 6,5 Millionen Euro.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://burgenland.orf.at/stories/3385357/",
+              "title": "ORF Burgenland: report on the Nickelsdorf regulation (29 Dec 2026)",
+              "quote": "An den Kosten für die dafür notwendige Infrastruktur muss sich der künftige Betreiber beteiligen – mit bis zu 6,5 Millionen Euro.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "at-uvp-g-data-centres-2026",
+      "title": "Environmental impact assessment bill: data centres from 100 MW",
+      "instrument": "legislation",
+      "status": "proposed",
+      "scope": "national",
+      "jurisdiction": "Austria (national)",
+      "country": "AT",
+      "source_lang": "de",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "environmental_review"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Für die Neuerrichtung von Rechenzentren soll ab einer installierten Anschlussleistung von mindestens 100 MW UVP-Pflicht eintreten."
+      ],
+      "summary": "A draft change to the Environmental Impact Assessment Act would require an assessment for new data centres with a connected load of 100 MW or more, and a case-by-case check from 50 MW in protected areas. The terms are quoted from a law firm's reading of the consultation draft; the bill as sent to Parliament was not read.",
+      "source_url": "https://www.haslinger-nagele.com/uvp-g-novelle-2026-koennte-ein-grosser-wurf-werden/",
+      "source_title": "Haslinger / Nagele: UVP-G-Novelle 2026 könnte ein großer Wurf werden",
+      "captured_at": "2026-12-30",
+      "key_terms_translation": {
+        "items": [
+          "For the construction of new data centres, an environmental impact assessment is to be mandatory from an installed connected load of at least 100 MW."
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Für die Neuerrichtung von Rechenzentren soll ab einer installierten Anschlussleistung von mindestens 100 MW UVP-Pflicht eintreten.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.haslinger-nagele.com/uvp-g-novelle-2026-koennte-ein-grosser-wurf-werden/",
+              "title": "Haslinger / Nagele: UVP-G-Novelle 2026 könnte ein großer Wurf werden",
+              "quote": "Für die Neuerrichtung von Rechenzentren soll ab einer installierten Anschlussleistung von mindestens 100 MW UVP-Pflicht eintreten.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "be-wallonia-data-centre-framework-2026",
+      "title": "Wallonia's conditions for hosting data centres",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "state",
+      "jurisdiction": "Wallonia",
+      "country": "BE",
+      "source_lang": "fr",
+      "benefit_themes": [
+        "energy",
+        "infrastructure"
+      ],
+      "principles": [
+        "community_benefits"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "le conditionne à un contrat de partenariat préalable avec la Région",
+        "ne crée pas de nouvelle procédure d'autorisation"
+      ],
+      "summary": "The Walloon government presented a framework on 12 November 2026 that makes data centres of 25 MW or more conditional on a prior partnership contract with the Region. Facilities that only serve an organisation's own needs are excluded, and it relies on existing permits. The terms are quoted from regional broadcaster Télésambre; the framework text was not found.",
+      "source_url": "https://www.telesambre.be/info/societe/la-wallonie-se-dote-dun-cadre-pour-fixer-les-conditions-daccueil-des-data-centers/83914",
+      "source_title": "Télésambre: La Wallonie se dote d'un cadre pour fixer les conditions d'accueil des data centers",
+      "captured_at": "2026-12-30",
+      "date": "2026-11-12",
+      "subdivision": "BE-WAL",
+      "key_terms_translation": {
+        "items": [
+          "makes it conditional on a prior partnership contract with the Region",
+          "does not create a new authorisation procedure"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "le conditionne à un contrat de partenariat préalable avec la Région",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.telesambre.be/info/societe/la-wallonie-se-dote-dun-cadre-pour-fixer-les-conditions-daccueil-des-data-centers/83914",
+              "title": "Télésambre: La Wallonie se dote d'un cadre pour fixer les conditions d'accueil des data centers",
+              "quote": "le conditionne à un contrat de partenariat préalable avec la Région",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "ne crée pas de nouvelle procédure d'autorisation",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.telesambre.be/info/societe/la-wallonie-se-dote-dun-cadre-pour-fixer-les-conditions-daccueil-des-data-centers/83914",
+              "title": "Télésambre: La Wallonie se dote d'un cadre pour fixer les conditions d'accueil des data centers",
+              "quote": "ne crée pas de nouvelle procédure d'autorisation",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "pt-national-data-centre-plan-2026",
+      "title": "National Data Centre Plan and 2026–2027 action plan",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Portugal (national)",
+      "country": "PT",
+      "source_lang": "pt",
+      "benefit_themes": [
+        "energy",
+        "infrastructure",
+        "community_grants"
+      ],
+      "principles": [
+        "community_benefits",
+        "study"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "Aprovar o Plano Nacional de Centros de Dados (PNCD)",
+        "Desenvolver um modelo de partilha de benefícios com as comunidades locais associado aos projetos de centros de dados"
+      ],
+      "summary": "The Council of Ministers approved a national data-centre plan and an action plan for 2026 and 2027. The action plan includes developing a model for sharing benefits with local communities, due in the second half of 2026, and deciding how to build it into licensing law. No published model was found.",
+      "source_url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/70-2026-1084345989",
+      "source_title": "Diário da República: Resolução do Conselho de Ministros n.º 70/2026, de 13 de abril",
+      "captured_at": "2026-12-30",
+      "date": "2026-04-13",
+      "identifier": "RCM n.º 70/2026",
+      "key_terms_translation": {
+        "items": [
+          "Approve the National Data Centre Plan (PNCD)",
+          "Develop a model for sharing benefits with local communities, tied to data-centre projects"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Aprovar o Plano Nacional de Centros de Dados (PNCD)",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/70-2026-1084345989",
+              "title": "Diário da República: Resolução do Conselho de Ministros n.º 70/2026, de 13 de abril",
+              "quote": "Aprovar o Plano Nacional de Centros de Dados (PNCD)",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Desenvolver um modelo de partilha de benefícios com as comunidades locais associado aos projetos de centros de dados",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/70-2026-1084345989",
+              "title": "Diário da República: Resolução do Conselho de Ministros n.º 70/2026, de 13 de abril",
+              "quote": "Desenvolver um modelo de partilha de benefícios com as comunidades locais associado aos projetos de centros de dados",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "jp-koto-ward-large-dc-guideline-2025",
+      "title": "Koto Ward guideline on early notice of large data centres",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Koto Ward (Tokyo)",
+      "country": "JP",
+      "source_lang": "ja",
+      "benefit_themes": [
+        "engagement"
+      ],
+      "principles": [
+        "community_input",
+        "transparency"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "江東区大規模データセンターに係る建築計画の早期周知に関する指導要綱",
+        "データセンターの用に供する部分の床面積が延べ面積の過半を占めるもの"
+      ],
+      "summary": "Koto Ward asks developers of large data centres to publish building plans earlier than usual and to consult the ward before posting site notices, so neighbours have time to discuss them. It applies to buildings over 10 metres and 3,000 square metres where data-centre use is more than half the floor area. The guideline was adopted on 15 December 2025 and took effect on 1 February 2026.",
+      "source_url": "https://www.city.koto.lg.jp/395108/machizukuri/kenchiku/tatemono/hunso/datacenter.html",
+      "source_title": "江東区 (Koto Ward): 大規模データセンターに係る建築計画の早期周知について",
+      "captured_at": "2026-12-30",
+      "date": "2025-12-15",
+      "subdivision": "JP-13",
+      "locality": "Koto",
+      "key_terms_translation": {
+        "items": [
+          "Koto Ward guidance guideline on early notice of building plans for large data centres",
+          "Those where the floor area used as a data centre is more than half of the total floor area"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "江東区大規模データセンターに係る建築計画の早期周知に関する指導要綱",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.city.koto.lg.jp/395108/machizukuri/kenchiku/tatemono/hunso/datacenter.html",
+              "title": "江東区 (Koto Ward): 大規模データセンターに係る建築計画の早期周知について",
+              "quote": "江東区大規模データセンターに係る建築計画の早期周知に関する指導要綱",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "データセンターの用に供する部分の床面積が延べ面積の過半を占めるもの",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.city.koto.lg.jp/395108/machizukuri/kenchiku/tatemono/hunso/datacenter.html",
+              "title": "江東区 (Koto Ward): 大規模データセンターに係る建築計画の早期周知について",
+              "quote": "データセンターの用に供する部分の床面積が延べ面積の過半を占めるもの",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "jp-inzai-station-area-restriction-2026",
+      "title": "Inzai City district-plan limits on data centres near stations",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Inzai City (Chiba)",
+      "country": "JP",
+      "source_lang": "ja",
+      "benefit_themes": [
+        "infrastructure"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "8月4日告示・令和9年1月1日条例施行",
+        "タウンセンター地区全域でのデータセンター立地規制に向け、 地区計画変更原案に関する説明会を開催しました。"
+      ],
+      "summary": "Inzai is changing the district plans around three Hokuso Line station areas to restrict data-centre buildings. The change for the Inzai-Makinohara East district was notified on 4 August 2026, with the matching ordinance in force from 1 January 2027. Plans for other districts are still in process, and the city aims to decide the Town Center district in August 2027.",
+      "source_url": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000022/22970/R8-7_sityohatugen.pdf",
+      "source_title": "印西市 (Inzai City): 市長発言資料 (24 Nov 2026)",
+      "captured_at": "2026-12-30",
+      "date": "2026-08-04",
+      "subdivision": "JP-12",
+      "locality": "Inzai",
+      "key_terms_translation": {
+        "items": [
+          "Notified 4 August; ordinance in force 1 January 2027",
+          "A briefing was held on the draft district-plan change to restrict data-centre siting across the whole Town Center district."
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "resources": [
+        {
+          "url": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000022/22189/sizennkyou.pdf",
+          "title": "印西市: council briefing on changes to the station-area district plans (29 Sep 2026)"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "8月4日告示・令和9年1月1日条例施行",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000022/22970/R8-7_sityohatugen.pdf",
+              "title": "印西市 (Inzai City): 市長発言資料 (24 Nov 2026)",
+              "quote": "8月4日告示・令和9年1月1日条例施行",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "タウンセンター地区全域でのデータセンター立地規制に向け、 地区計画変更原案に関する説明会を開催しました。",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000022/22970/R8-7_sityohatugen.pdf",
+              "title": "印西市 (Inzai City): 市長発言資料 (24 Nov 2026)",
+              "quote": "タウンセンター地区全域でのデータセンター立地規制に向け、 地区計画変更原案に関する説明会を開催しました。",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "au-victoria-data-centre-expectations-2026",
+      "title": "Victoria's Statement of Expectations for data-centre developments",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "state",
+      "jurisdiction": "Victoria",
+      "country": "AU",
+      "source_lang": "en",
+      "benefit_themes": [
+        "infrastructure",
+        "energy",
+        "water"
+      ],
+      "principles": [
+        "local_control",
+        "water",
+        "new_power"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "The Statement applies to a permit application for a data centre lodged on or after 23 September 2026",
+        "These applications are expected to demonstrate compliance with the Statement."
+      ],
+      "summary": "Victoria's planning minister set out what data-centre permit applications lodged from 23 September 2026 are expected to show. It supports the state's Sustainable Data Centre Action Plan, which covers land use, energy supply, drinking water and local jobs, and will inform later changes to planning rules. A law firm's summary reports a ban on residential land and a 150-metre buffer from homes; the statement itself could not be opened to confirm.",
+      "source_url": "https://www.planning.vic.gov.au/guides-and-resources/guides/sustainable-data-centre-action-plan",
+      "source_title": "Victorian Department of Transport and Planning: Sustainable data centre action plan",
+      "captured_at": "2026-12-30",
+      "date": "2026-09-23",
+      "subdivision": "AU-VIC",
+      "resources": [
+        {
+          "url": "https://hallandwilcox.com.au/news/sustainable-data-centre-action-plan-new-every-water-and-planning-requirements/",
+          "title": "Hall & Wilcox: new energy, water and planning requirements"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "The Statement applies to a permit application for a data centre lodged on or after 23 September 2026",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.planning.vic.gov.au/guides-and-resources/guides/sustainable-data-centre-action-plan",
+              "title": "Victorian Department of Transport and Planning: Sustainable data centre action plan",
+              "quote": "The Statement applies to a permit application for a data centre lodged on or after 23 September 2026",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "These applications are expected to demonstrate compliance with the Statement.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.planning.vic.gov.au/guides-and-resources/guides/sustainable-data-centre-action-plan",
+              "title": "Victorian Department of Transport and Planning: Sustainable data centre action plan",
+              "quote": "These applications are expected to demonstrate compliance with the Statement.",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ],
   "moratoriums": [
@@ -6612,6 +8468,146 @@
       "policy_type": "temporary pause",
       "enacted_by": "Government of Singapore (announced to industry)",
       "captured_at": "2026-10-19"
+    },
+    {
+      "id": "no-statnett-grid-reservation-pause-2026",
+      "jurisdiction": "Norway (national grid)",
+      "jurisdiction_type": "national",
+      "country": "NO",
+      "source_lang": "nb",
+      "formality": "administrative",
+      "status": "enacted",
+      "enacted_date": "2026-11-09",
+      "effective_date": "2026-11-09",
+      "duration_description": "Expected to end by 1 August 2027",
+      "key_reasons": [
+        "energy"
+      ],
+      "summary": "Statnett, the state grid operator, stopped reserving new grid capacity for data centres on 9 November 2026. Data centres already connected or holding a reservation are not covered, and Statnett says the decision is not a general halt on connecting data centres.",
+      "source_url": "https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/midlertidige-tiltak-for-fortsatt-forsvarlig-systemdrift/",
+      "source_title": "Statnett: Midlertidige tiltak for fortsatt forsvarlig systemdrift (9 Nov 2026)",
+      "resources": [
+        {
+          "url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/innstillinger/stortinget/2026-2027/inns-202627-099l/?all=true",
+          "title": "Storting energy and environment committee, Innst. 99 L (2026–2027): asks the government for connection rules before the Statnett pause ends"
+        }
+      ],
+      "policy_type": "grid capacity pause",
+      "enacted_by": "Statnett",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "no-storting-capacity-halt-2026",
+      "jurisdiction": "Norway (national)",
+      "jurisdiction_type": "national",
+      "country": "NO",
+      "source_lang": "nb",
+      "formality": "formal",
+      "status": "failed",
+      "duration_description": "Until a national data-centre policy is in place",
+      "key_reasons": [
+        "energy"
+      ],
+      "summary": "A Rødt proposal asked the government to stop allocating power and grid capacity to new data-centre projects until a national policy was in place. The Storting rejected it on 11 December 2026 and instead asked the government to study a licensing scheme, cost sharing and new power-supply duties for data centres.",
+      "source_url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/innstillinger/stortinget/2026-2027/inns-202627-099l/?all=true",
+      "source_title": "Storting: Innst. 99 L (2026–2027), minority proposal 17",
+      "resources": [
+        {
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200424",
+          "title": "Storting open data: votes of 11 December 2026 (proposals 3 to 18 rejected 15 to 86)"
+        },
+        {
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-006s/",
+          "title": "Storting: Dokument 8:6 S (2026–2027), the original proposal"
+        }
+      ],
+      "policy_type": "parliamentary proposal",
+      "bill_number": "Dokument 8:6 S (2026–2027)",
+      "legislative_votes": "15 for, 86 against",
+      "failure_reason": "Rejected by the Storting on 11 December 2026",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "es-barcelona-licence-suspension-2026",
+      "jurisdiction": "Barcelona",
+      "jurisdiction_type": "city",
+      "country": "ES",
+      "subdivision": "ES-CT",
+      "locality": "Barcelona",
+      "source_lang": "ca",
+      "formality": "formal",
+      "status": "enacted",
+      "enacted_date": "2026-12-18",
+      "effective_date": "2026-12-18",
+      "duration_months": 12,
+      "duration_description": "Up to 1 year, while a special plan is drafted",
+      "key_reasons": [
+        "energy"
+      ],
+      "summary": "Barcelona suspended new licences for data-processing centres across the city on 18 December 2026 while it drafts a special plan on where, how large and on what terms they can be built. The Barcelona Supercomputing Center area, la Rambla, university and research centres, ancillary data centres and projects the Generalitat and city agree are strategic are excluded.",
+      "source_url": "https://ajuntament.barcelona.cat/premsa/2026/12/18/barcelona-suspen-temporalment-la-concessio-de-llicencies-per-a-la-installacio-de-centres-de-processament-de-dades/",
+      "source_title": "Ajuntament de Barcelona: Barcelona suspèn temporalment la concessió de llicències per a la instal·lació de centres de processament de dades (18 Dec 2026)",
+      "resources": [
+        {
+          "url": "https://beteve.cat/politica/barcelona-veta-noves-empreses-ia-elabora-pla-usos/",
+          "title": "betevé: Barcelona suspends data-centre licences (18 Dec 2026)"
+        }
+      ],
+      "policy_type": "licence suspension",
+      "enacted_by": "Ajuntament de Barcelona",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "nl-leiden-data-centre-ban-2026",
+      "jurisdiction": "Leiden",
+      "jurisdiction_type": "city",
+      "country": "NL",
+      "subdivision": "NL-ZH",
+      "locality": "Leiden",
+      "source_lang": "nl",
+      "formality": "formal",
+      "status": "enacted",
+      "enacted_date": "2026-03-05",
+      "duration_description": "No end date (rule in the environment plan)",
+      "key_reasons": [
+        "energy"
+      ],
+      "summary": "Leiden's council added a citywide ban on operating a data centre to its environment plan on 5 March 2026. Data centres that support another use on the same site are allowed, and existing ones may continue.",
+      "source_url": "https://zoek.officielebekendmakingen.nl/gmb-2026-124836.html",
+      "source_title": "Gemeenteblad van Leiden 2026, 124836: Verbod datacentra",
+      "resources": [
+        {
+          "url": "https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2026-9531/1/bijlage/exb-2026-9531.pdf",
+          "title": "Gemeente Leiden: Datacentrumbeleid (5 Mar 2026), which describes the ban as lasting until the electricity network has enough room again"
+        }
+      ],
+      "policy_type": "zoning ban",
+      "enacted_by": "Gemeenteraad Leiden",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "nl-heusden-preparatory-decision-2026",
+      "jurisdiction": "Heusden",
+      "jurisdiction_type": "city",
+      "country": "NL",
+      "subdivision": "NL-NB",
+      "locality": "Heusden",
+      "source_lang": "nl",
+      "formality": "formal",
+      "status": "enacted",
+      "enacted_date": "2026-05-26",
+      "effective_date": "2026-05-27",
+      "duration_months": 18,
+      "duration_description": "Up to 18 months, while the environment plan is changed",
+      "key_reasons": [
+        "energy"
+      ],
+      "summary": "Heusden's council adopted a preparatory decision that bars building or using land for a data centre anywhere in the municipality. It cites safety and future electricity-grid capacity, and holds while the council decides where and on what terms data centres could be allowed. Activities already lawful or with a permit applied for earlier are exempt.",
+      "source_url": "https://zoek.officielebekendmakingen.nl/gmb-2026-251649.html",
+      "source_title": "Gemeenteblad van Heusden 2026, 251649: Voorbeschermingsregels datacentra",
+      "policy_type": "preparatory decision",
+      "enacted_by": "Gemeenteraad Heusden",
+      "captured_at": "2026-12-30"
     }
   ],
   "projects": [

@@ -53,3 +53,16 @@ def test_level_chip_and_filter(page, base_url):
     after = page.locator("#world-country-body .world-record").count()
     assert 0 < after < before
     assert bar.locator("button[aria-pressed=true]").count() == 1
+
+
+def test_ban_and_rejected_proposal_are_not_called_pauses(page, base_url):
+    """A standing ban, and a halt that was voted down, each keep their own name."""
+    page.goto(f"{base_url}/#country/NL/nl-leiden-data-centre-ban-2026")
+    card = page.locator('#world-country-body [data-id="nl-leiden-data-centre-ban-2026"]')
+    card.wait_for(state="attached")
+    assert "Leiden: data center ban" in card.inner_text()
+    assert "Formal ban" in card.inner_text()
+    page.goto(f"{base_url}/#country/NO/no-storting-capacity-halt-2026")
+    card = page.locator('#world-country-body [data-id="no-storting-capacity-halt-2026"]')
+    card.wait_for(state="attached")
+    assert "proposed data center pause" in card.inner_text()
