@@ -17,6 +17,13 @@ def test_openai_link_label_does_not_split_a_sentence():
     assert probe.find(text, "also includes up to 1,000 megawatts")
 
 
+def test_tag_whitespace_before_ordinary_text_and_link_labels() -> None:
+    # Empty markup can leave thousands of adjacent spaces on news pages.
+    gap = "<span></span>" * 500
+    raw = f"County{gap}agreement\u2060 (opens in a new window) (opens in a new window) signed"
+    assert probe.html_text(raw) == "County agreement signed"
+
+
 def test_pdf_text_layer_reads_words_whole():
     pypdf = pytest.importorskip("pypdf")
     import io
