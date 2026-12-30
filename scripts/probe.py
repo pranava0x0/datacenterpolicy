@@ -69,7 +69,9 @@ def html_text(raw: str) -> str:
     # openai.com appends a screen-reader label to every outbound link
     # ("includes \u2060 (opens in a new window) up to 1,000 megawatts"),
     # which splits the sentence a reader sees.
-    text = re.sub(r"\s*\u2060?\s*\(opens in a new window\)", "", text)
+    # Start at the joiner or the label itself. Matching optional whitespace
+    # on both sides of an optional joiner stalls on long runs left by tags.
+    text = re.sub(r"(?:\u2060\s*)?\(opens in a new window\)", " ", text)
     return norm(text)
 
 
