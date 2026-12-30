@@ -94,9 +94,9 @@ Those files were moved out of CLAUDE.md and AGENTS.md verbatim on
 mobile, tablet and desktop, counting taps, swipes, side-swipes and typed
 queries, grouped into reader journeys (`JOURNEYS`), and reports which Home
 top lines are visible on the first screen. Results go to
-`uat/interaction_costs.json`; budgets in `uat/interaction_budgets.json` are
+`uat/interaction_costs.json` (local); budgets in `uat/interaction_budgets.json` are
 enforced by `tests/e2e/test_interaction_cost.py`. Lower a budget when a path
-gets cheaper; raise one only with a note in `uat.md`. Run it after any layout
+gets cheaper; raise one only with a note in the PR. Run it after any layout
 or navigation change and report the before/after in the PR.
 
 ## Editorial and sourcing (load-bearing)
@@ -157,6 +157,10 @@ or navigation change and report the before/after in the PR.
 - Before adding a CDN asset, dependency or Action, scan the advisory feed at
   https://pranava0x0.github.io/vibe-coding-security/llms-ctx.txt. Keep SRI on
   every third-party script (html2pdf, Leaflet).
+- **Run logs and working notes stay local** (owner, 2026-12-30): agent logs,
+  audits, evidence dumps, specs and progress notes go under `notes/` (only
+  `notes/agent/` is tracked), `AGENT_RUNS.md`, `ISSUES.md` or `uat/`, all in
+  `.gitignore`. Never `git add -f` them. PR text says what changed, briefly.
 - Bugs and fixes go in commit messages; leads and deferred work in
   `BACKLOG.md`; reusable lessons in the matching companion file.
 - Attribution: commits and PRs name no AI tool or model. No `Co-Authored-By`
@@ -167,8 +171,7 @@ or navigation change and report the before/after in the PR.
   the tool's default says. `.claude/settings.json` turns Claude Code's off,
   and CI fails any of these.
 - **Never merge with GitHub's merge button or merge API** (owner, 2026-12-30:
-  commits carry the username `pranava0x0`, never a real name). Both write the
-  account's display name on the commit. Land with
+  commits carry only the username `pranava0x0`). Land with
   `python3 tools/land_pr.py --squash "message"`, wait for CI on that commit,
   then `python3 tools/land_pr.py`. GitHub marks the PR merged. If the push to
   main is refused, leave the PR open and say so; don't fall back to the button.

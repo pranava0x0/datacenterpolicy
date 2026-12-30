@@ -412,7 +412,7 @@ Open a PR (or, per §0, update the open one) through `gh api repos/$REPO/pulls`.
 quote, the "not machine-verified" list, the leads added, and the queue
 position. If the GitHub tool creates it as a draft, mark it ready
 (`draft: false`). **Never use GitHub's merge button or merge API** (owner,
-2026-12-30): both write the owner's real name on the commit. Land it like this:
+2026-12-30): commits land under the project's username only. Land it like this:
 ```bash
 python3 tools/land_pr.py --squash "daily refresh $(date +%F)
 

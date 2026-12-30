@@ -23,7 +23,7 @@ Moved verbatim from AGENTS.md on 2026-11-23 (AGENTS.md now holds the always-load
    handling.
 3. **[BACKLOG.md](../../BACKLOG.md)** — what's next. Pick from here, don't
    invent.
-4. **[ISSUES.md](../../ISSUES.md)** — what's broken. Check before reporting a
+4. **`ISSUES.md` (local)** — what's broken. Check before reporting a
    bug as new.
 5. **[REFRESH.md](../../REFRESH.md)** — the data-refresh playbook (companies,
    projects, claims, moratoriums, tariffs). Read before any data-curation
@@ -195,7 +195,7 @@ before consuming the result:
 
 **Persist the retrospective, don't just perform it.** This repo's `docs/`
 is the deployed site (GitHub Pages), not a notes folder — keep the running
-scorecard at **[AGENT_RUNS.md](../../AGENT_RUNS.md)** instead. Append one row per
+scorecard at **`AGENT_RUNS.md` (local)** instead. Append one row per
 agent/workflow run: what it did, worked (y/n), ~tokens, and the best-ROI
 alternative in hindsight. A retrospective that only lives in the chat reply
 is invisible to the next session and the same mistake gets re-paid for —
@@ -373,7 +373,7 @@ distinct issue, and verify the specific flow each names.
 
 **This rule has been violated three times now (2026-07-14 ×2, 2026-07-15) despite
 being written down each time.** The miss was never not knowing the rule — it was
-not re-reading this section or [AGENT_RUNS.md](../../AGENT_RUNS.md)'s last entry before
+not re-reading this section or `AGENT_RUNS.md` (local)'s last entry before
 sending the dispatch. **Mechanical trip-wire: if a single tool-call message is
 about to contain more than 3 `Agent` invocations, stop and consolidate batches
 before sending it.** "One batch per company/topic, ~15-20 records each" beats
@@ -393,7 +393,7 @@ synthesis), keep the run cheap and clean:
   per-item. Confirm an agent is truly dead (not just slow) before relaunching, or you
   pay for the same work twice. **Also caught July 2026 (separate incident):** a
   4-agent PR-review fan-out (one per review lens) cost ~610K tokens on a diff most of
-  which was already schema-validated — see [AGENT_RUNS.md](../../AGENT_RUNS.md) for the
+  which was already schema-validated — see `AGENT_RUNS.md` (local) for the
   full retrospective. Default a code review to 1-2 combined-lens agents instead of
   one per lens.
 - **Model-select every spawn.** Simple gathering (grep/list/schema) → cheapest tier.
@@ -412,7 +412,7 @@ synthesis), keep the run cheap and clean:
 - **Seed the JSON contract inline first**, hand each agent an "already tracked, skip"
   partition list, and strip agent-only fields (`_evidence`) + validate against
   `schema.py` at merge.
-- **Log every run in [AGENT_RUNS.md](../../AGENT_RUNS.md)** — one row: what it did,
+- **Log every run in `AGENT_RUNS.md` (local)** — one row: what it did,
   worked?, quality, ~tokens, better-in-hindsight. A retrospective kept only in the
   reply is invisible next session; that's how the same mistake gets re-paid for.
 - **Spend the running total down out loud, not just at the end.** A comprehensive

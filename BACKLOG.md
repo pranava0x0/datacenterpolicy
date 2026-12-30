@@ -9,10 +9,13 @@ else is reference:
 | [.claude/skills/daily-refresh/SKILL.md](.claude/skills/daily-refresh/SKILL.md) | The procedure the 10:00 daily routine follows |
 | [CLAUDE.md](CLAUDE.md), [AGENTS.md](AGENTS.md) | Rules for agents working in this repo |
 | [DESIGN.md](DESIGN.md) | Design system and editorial rubrics (stance, constituency) |
-| [ISSUES.md](ISSUES.md) | **Generated** data-gap audit (`refresh.py --audit`). Never hand-edit |
-| [AGENT_RUNS.md](AGENT_RUNS.md) | Cost and quality log for every subagent run |
-| [notes/specs/](notes/specs/) | Detailed specs: signatory pages (not built), Policy Playbook and Pledge v2 (built) |
-| [notes/archive/](notes/archive/) | Finished or superseded plans, including this file's full text before it was consolidated on 2026-09-25 |
+| `ISSUES.md` | **Generated** data-gap audit (`refresh.py --audit`). Never hand-edit |
+| `AGENT_RUNS.md` | Cost and quality log for every subagent run |
+| `notes/specs/` | Detailed specs: signatory pages (not built), Policy Playbook and Pledge v2 (built) |
+| `notes/archive/` | Finished or superseded plans, including this file's full text before it was consolidated on 2026-09-25 |
+
+Names in code style under `notes/` (except `notes/agent/`), `AGENT_RUNS.md` and
+`ISSUES.md` are local working files, not tracked here.
 
 **Conventions.** Priority is in bold: **high**, **medium**, **low**. Delete an
 item when it ships; git history is the done log. A lead about one place,
@@ -56,7 +59,7 @@ behind it unblocks.
    pop-out. **low**
 9. **Taxes filed as tariffs.** DECIDED 2026-12-18 (owner): flag `virginia-data-center-electricity-consumption-tax` with `excluded_from_stats` so it leaves tariff tiles. Implemented 2026-12-18 (PR 194). **low**
 10. **Per-signatory pages.** Three open questions in
-    [notes/specs/SPEC_SIGNATORY_PAGES.md](notes/specs/SPEC_SIGNATORY_PAGES.md) §8:
+    `notes/specs/SPEC_SIGNATORY_PAGES.md` §8:
     whether cooperatives get a light curation pass, modal vs. URL, and the
     promotion path to `Company`. **medium**
 12. **Repository setting: auto-delete merged branches.** Cloud routine runs
@@ -245,7 +248,7 @@ come first, then locations, companies and sites.
   for AR, HI, ID, MA, SD and VT after bounded searches. Extend county coverage
   beyond Frederick County and Georgia PSC when a policy-relevant race is
   documented. See the November 5 coverage ledger in
-  [ELECTION_2026.md](notes/specs/ELECTION_2026.md#policy-comparison-revision--november-5-2026).
+  `ELECTION_2026.md`.
 
 - (2026-10-26) Singapore: MDDI's October 7 second-reading closing speech
   expects staged Digital Infrastructure Act commencement in 2027. Context
@@ -1030,7 +1033,7 @@ come first, then locations, companies and sites.
 #### company:amazon
 - (2026-12-06) Built Together reactions: AP (Inquirer, Oct 2) quotes no outside critic; Tom's Hardware "critics push back" body unreadable via fetch; GeekWire 403. aboutamazon.com/impact/built-together names no communities yet. Still no citable named reaction or first site-level grant.
 - (2026-11-09) Site leads not added: Stafford County VA (Baxtel only), Spotsylvania (Cosner campus) and Hood County TX (conflicting reports).
-- **medium (2026-11-04 source audit):** Recheck `aws-new-carlisle-in-community-fund`, `aws-new-carlisle-in-state-gdp`. The live source probe did not match the stored excerpt; this needs source review, not automatic rewriting. See [election refresh audit](notes/specs/ELECTION_2026.md#source-audit).
+- **medium (2026-11-04 source audit):** Recheck `aws-new-carlisle-in-community-fund`, `aws-new-carlisle-in-state-gdp`. The live source probe did not match the stored excerpt; this needs source review, not automatic rewriting. See `election refresh audit`.
 - Butler County / Trenton OH ($5B, 18 buildings): the annexation petition
   was withdrawn, and the 25 MW citizen measure is on the Nov 3 ballot
   (ledger follow-up on state:OH). No Amazon confirmation yet.
@@ -1083,7 +1086,7 @@ come first, then locations, companies and sites.
 #### company:google
 - **medium (2026-11-07):** Original announcement dates remain unresolved for
   Prince William County; Van Buren's historical ratepayer-evidence source
-  remains blocked. See [refresh coverage](notes/refresh/2026-11-07/README.md).
+  remains blocked. See `refresh coverage`.
 - Google as a "possible customer" of MidAmerican's Salix IA site: no deal,
   and annexation litigation is ongoing. Too early.
 - (2026-11-23) datacenters.google lists Prince William County VA as an
@@ -1153,7 +1156,7 @@ come first, then locations, companies and sites.
   `trenton-oh-issue17-2026` still says the threshold needs the charter text; WCPO (Nov 16) states
   25 MW. prologis.com returns 403 to fetches.
 - (2026-11-09) Yorkville IL 'Project Steel' (550 acres, 16 buildings): WSPY's page does not name Prologis; Baxtel reports council approval 2026-03-24 and a May 2026 lawsuit. Needs a city or Prologis source. Allen Township PA: Lehigh Valley Public Media returned 403.
-- **medium (2026-11-04 source audit):** Recheck `prologis-coweta-engagement-witt-codes-2025`, `prologis-coweta-engagement-witt-execute-2025`, `prologis-coweta-infrastructure-mason-lines-2025`. The live source probe did not match the stored excerpt; this needs source review, not automatic rewriting. See [election refresh audit](notes/specs/ELECTION_2026.md#source-audit).
+- **medium (2026-11-04 source audit):** Recheck `prologis-coweta-engagement-witt-codes-2025`, `prologis-coweta-engagement-witt-execute-2025`, `prologis-coweta-infrastructure-mason-lines-2025`. The live source probe did not match the stored excerpt; this needs source review, not automatic rewriting. See `election refresh audit`.
 - "Project Steel", Yorkville IL (540 ac, 24 buildings, $40M development
   agreement approved Mar 24 2026, first phase summer 2027): never tracked.
 - "Responsible Data Center Development Commitments" (Aug 10 2026):
@@ -1168,7 +1171,7 @@ come first, then locations, companies and sites.
 - **high (2026-11-16 daily refresh): first-paint budget blocks every new claim.** `test_payload_sizes_under_budget` caps companies.json + claims.json at 256 KB; main sat 183 bytes under it, so the run's three verified claims below were held back. Owner decision: raise the cap (claims.json is already deferred off first paint on most landings) or trim. Once unblocked, apply the held claims filed under site:qts-salem-twp-pa, site:qts-eagle-mountain-ut and company:oracle.
 - (2026-11-09) q.com/data-centers lists 24 campuses not in the seed (Ashburn 1-3 and Moran, Atlanta 1, Chicago, Colorado Springs, Fort Worth, Hillsboro 1-3, Irving, Miami, Piscataway, Sacramento, San Antonio, Santa Clara, Suwanee 1; in development: Augusta GA, Bessemer AL, Howard County TX, New Albany 1-2 OH, Phoenix 2-4 AZ). Not added: the page gives no announcement year, which Project requires, and calls none of them operational. Source each year before adding.
 - **medium (2026-11-07):** The full 49-location roster is inventoried in the
-  [roster ledger](notes/refresh/2026-11-07/roster-dispositions.json). Resolve
+  `roster ledger`. Resolve
   original announcement dates and current phases for held locations before
   turning each listing into a project record.
 - The $250M Texas water pledge (Aug 31) and $1B Global Water Stewardship
@@ -1990,7 +1993,7 @@ navigation.
   field ownership under C. There remain 111 unmatched quotations, 135 without
   readable automated text, and 165 unresolved numeric fields. Original values,
   URLs and per-item evidence needs are retained in
-  [the follow-up ledger](notes/refresh/2026-11-28/FOLLOWUP.md). Public records
+  `the follow-up ledger`. Public records
   carry dated limitations; don't silently turn missing evidence into a grade.
   A reachable page or a number match alone does not establish scope. **high**
 - **Direct company-summary citations (2026-11-28).** Twenty-one profiles have

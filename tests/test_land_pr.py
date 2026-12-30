@@ -32,7 +32,7 @@ def test_ci_counts_only_when_finished_and_passed(checks: list[dict], clean: bool
 
 @pytest.fixture
 def repo(tmp_path, monkeypatch):
-    """A checkout with a pushed two-commit branch, one commit under a real name."""
+    """A checkout with a pushed two-commit branch, one commit under another name."""
 
     def git(*args: str, name: str = "pranava0x0") -> str:
         ident = ["-c", f"user.name={name}", "-c", f"user.email={land_pr.EMAIL}"]
@@ -47,7 +47,7 @@ def repo(tmp_path, monkeypatch):
     git("commit", "-q", "--allow-empty", "-m", "start")
     git("push", "-q", "origin", "main")
     git("switch", "-q", "-c", "topic")
-    for i, name in enumerate(("pranava0x0", "Real Name")):
+    for i, name in enumerate(("pranava0x0", "Someone Else")):
         (work / f"{i}.txt").write_text(str(i))
         git("add", "-A")
         git("commit", "-q", "-m", f"step {i}", name=name)

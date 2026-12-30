@@ -393,7 +393,7 @@ git log --since="2 weeks ago" --oneline -- data/seed/projects.json
 
 # Run full validation + audit + output
 python3 refresh.py --audit
-git status  # shows updated docs/data/*.json + ISSUES.md
+git status  # shows updated docs/data/*.json
 git add -A
 git commit -m "data: refresh $(date +%Y-%m-%d) — audit + new projects"
 ```
@@ -466,7 +466,7 @@ See ISSUES.md for full audit report.
 - [ ] Audit: `python3 refresh.py --audit --check` → review ISSUES.md
 - [ ] Generate output: `python3 refresh.py --pretty`
 - [ ] Review `docs/data/*.json` diffs for correctness
-- [ ] Commit with descriptive message (include ISSUES.md changes)
+- [ ] Commit with descriptive message
 - [ ] Push to remote if ready for frontend deployment
 
 ---
@@ -477,7 +477,7 @@ See ISSUES.md for full audit report.
 - **Refresh driver:** `refresh.py` — validation, audit, output generation
 - **Project intent & design:** `CLAUDE.md` ("Project-specific notes" section) + `DESIGN.md`
 - **Backlog:** `BACKLOG.md` — infrastructure partnership UX, next polling cycle, etc.
-- **Issues:** `ISSUES.md` — auto-generated audit report (commit after refresh)
+- **Issues:** `ISSUES.md` — auto-generated audit report (local, not committed)
 - **Data directory:** `data/seed/` (source of truth) → `docs/data/` (frontend feeds)
 
 ---

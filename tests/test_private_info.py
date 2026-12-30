@@ -100,7 +100,7 @@ OWNER = "2497510+pranava0x0@users.noreply.github.com"
         ("pranava0x0", OWNER, True),
         ("Claude", "noreply@anthropic.com", False),
         ("Codex", OWNER, False),
-        ("Real Name", OWNER, False),
+        ("Someone Else", OWNER, False),
         ("copilot-swe-agent[bot]", "198982749+Copilot@users.noreply.github.com", False),
     ],
 )

@@ -51,7 +51,7 @@ A `WARNING` line from `--audit` means data gaps exist — review ISSUES.md.
 If seed data changed (not a no-op timestamp bump), commit both seed edits and generated outputs:
 
 ```bash
-git add data/seed/ docs/data/ ISSUES.md
+git add data/seed/ docs/data/
 git commit -m "chore(data): refresh payloads — bump generated_at to $(date +%Y-%m-%d)"
 ```
 

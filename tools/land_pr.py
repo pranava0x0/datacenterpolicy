@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Land the current branch on main under the username alone.
 
-GitHub's merge button and merge API write the account's display name on the
-commit they create. This moves main forward to a commit that is already
-clean and tested, and GitHub then marks the pull request merged.
+Use this instead of GitHub's merge button or API. It moves main forward to a
+commit that is already clean and tested, and GitHub then marks the pull
+request merged.
 
     python3 tools/land_pr.py --squash "Commit message"   # one clean commit on current main, pushed to the PR branch
     python3 tools/land_pr.py                             # once CI has passed on it, land it

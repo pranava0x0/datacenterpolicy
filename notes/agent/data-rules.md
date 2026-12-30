@@ -538,7 +538,7 @@ accumulate proceedings over its life, and `next_milestone` needs a home.
 ## Policies & Agreements tab (v3.1, 2026-09-23)
 
 `Policy` + `data/seed/policies.json`, tab `#policies` (between Tariffs and
-Sites). Spec and research plan: [notes/specs/SPEC_POLICIES_TAB.md](../../notes/specs/SPEC_POLICIES_TAB.md).
+Sites). Spec and research plan: `notes/specs/SPEC_POLICIES_TAB.md`.
 Holds the instruments between a moratorium (a pause) and a tariff (who pays
 for power): executive orders, statutes and regulations that set conditions,
 local ordinances, site-level community benefit / host / development / PILOT
@@ -609,7 +609,7 @@ agreements, and companies' own published community plans.
 
 ## Per-signatory deep dives — plan only, not built
 
-[notes/specs/SPEC_SIGNATORY_PAGES.md](../../notes/specs/SPEC_SIGNATORY_PAGES.md) proposes `#signatory/<id>`
+`notes/specs/SPEC_SIGNATORY_PAGES.md` proposes `#signatory/<id>`
 pages for all 302 roster rows, a stored `SignatoryCuration` work ledger, and a
 REFRESH.md "Signatory sweep". **Nothing in it is implemented.** The load-bearing
 constraint it works around: 291 of the 302 rows hold only what the roster
@@ -634,7 +634,7 @@ Frontend formatters in [docs/app.js](../../docs/app.js): `formatAcreage` (rounds
 
 ## International tab (v6, 2026-10-19, owner-directed)
 
-Spec and decisions: [notes/specs/SPEC_INTERNATIONAL.md](../../notes/specs/SPEC_INTERNATIONAL.md)
+Spec and decisions: `notes/specs/SPEC_INTERNATIONAL.md`
 (owner answers are at the top). Research inputs: `notes/specs/international/`.
 Tab `#world`, placed last; country pages at `#country/XX`.
 

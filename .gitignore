@@ -58,3 +58,13 @@ moratorium_completeness_report.json
 
 # refresh.py staging dir (left behind only by an interrupted promotion; the next run finishes it)
 docs/.data-stage-*/
+
+# Run logs and working notes: local only. notes/agent/ is the guides.
+/notes/*
+!/notes/agent/
+/AGENT_RUNS.md
+/ISSUES.md
+/uat.md
+/uat/*
+!/uat/interaction_budgets.json
+/.sessions/

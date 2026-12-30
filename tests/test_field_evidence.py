@@ -147,7 +147,7 @@ def test_backfill_covers_every_eligible_current_quote_field() -> None:
 
 def test_backfill_covers_all_numeric_audit_fields_with_known_statuses() -> None:
     backfill = _backfill_module()
-    signals = list(csv.DictReader((ROOT / "notes" / "refresh" / "2026-11-28" / "project-number-signals.csv").open()))
+    signals = list(csv.DictReader((ROOT / "tests" / "fixtures" / "audited_number_fields.csv").open()))
     payloads = {name: json.loads((ROOT / "data" / "seed" / f"{name}.json").read_text()) for name in (
         "claims", "projects", "policies", "tariffs", "international", "elections"
     )}
@@ -241,9 +241,22 @@ def test_refresh_exports_csv_and_keeps_evidence_in_companion_only(tmp_path, monk
 
 
 @pytest.mark.parametrize('change', ['value', 'evidence'])
-def test_historical_migration_refuses_to_overwrite_later_curation(monkeypatch, change):
+def test_historical_migration_refuses_to_overwrite_later_curation(monkeypatch, tmp_path, change):
     from scripts import backfill_field_evidence as migration
     read = migration.load_json
+    # A stand-in audit folder whose summary matches the seed as it is now.
+    names = ('claims', 'projects', 'policies', 'tariffs', 'international', 'elections')
+    payloads = {name: read(migration.SEED / f'{name}.json') for name in names}
+    metadata = [(dataset, collection, migration.record_key(record), record['field_evidence'])
+                for dataset, collection, record in migration.records(payloads) if record.get('field_evidence')]
+    (tmp_path / 'quote-review.json').write_text('{"dispositions": [], "unreadable_quotes": []}')
+    (tmp_path / 'numeric-review.json').write_text('{"dispositions": []}')
+    (tmp_path / 'project-number-signals.csv').write_text('dataset,record_id,field\n')
+    (tmp_path / 'field-evidence-summary.json').write_text(json.dumps({
+        'input_sha256': migration.snapshot_digest(migration.migration_inputs(payloads, [])),
+        'metadata_sha256': migration.snapshot_digest(metadata),
+    }))
+    monkeypatch.setattr(migration, 'AUDIT', tmp_path)
     def changed(path):
         data = read(path)
         if path == migration.SEED / 'claims.json':
@@ -254,7 +267,8 @@ def test_historical_migration_refuses_to_overwrite_later_curation(monkeypatch, c
                 record['field_evidence']['statement']['limitation'] = 'A later manual source review.'
         return data
     monkeypatch.setattr(migration, 'load_json', changed)
-    with pytest.raises(ValueError, match='Historical audit inputs changed|Field evidence was edited'):
+    with pytest.raises(ValueError, match={
+        'value': 'Historical audit inputs changed', 'evidence': 'Field evidence was edited'}[change]):
         migration.main()
 
 

@@ -111,7 +111,7 @@ def test_typed_capacity_satisfies_presence_audit_without_recreating_legacy_numbe
 def test_migration_preserves_retired_ids_and_does_not_duplicate_storage_as_generation():
     claims = refresh._load_payload('claims', ClaimsPayload).claims
     lookup = {identifier: c for c in claims for identifier in [c.id, *c.aliases]}
-    archive = json.loads((ROOT / 'notes/refresh/2026-11-29/statement-applied-changes.json').read_text())
+    archive = json.loads((ROOT / 'tests/fixtures/statement_applied_changes.json').read_text())
     for group in archive:
         canonical = lookup[group['canonical_id']]
         for original in group['original_records']:

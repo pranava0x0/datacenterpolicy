@@ -4681,7 +4681,7 @@ function renderBaaja(all) {
   }));
 
   // Where it shows up: a record links `implements` only when its own text
-  // cites the law (SPEC_BAAJA.md section 3). Nothing is graded.
+  // cites the law. Nothing is graded.
   const drawShows = () => {
     const edges = ((state.links || {})[`policy:${law.id}`] || []).filter((e) => e.relation === "authorizes");
     setAccCount("baaja-shows-count", edges.length, "record", "records");
@@ -11112,7 +11112,7 @@ function closeDetail() {
 }
 
 // --------------------------------------------------------------------------
-// International (v6, 2026-10-19) — notes/specs/SPEC_INTERNATIONAL.md
+// International (v6, 2026-10-19)
 // --------------------------------------------------------------------------
 // Registries mirror schema.py (parity-tested in tests/test_international.py).
 const COUNTRY_NAMES = {

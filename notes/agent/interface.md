@@ -606,7 +606,7 @@ The owner asked for sub-tabs on every tab, a Companies tab that "makes
 sense" (it was all checkmarks and codes), a Sites tab that tracks contested
 sites with local news and hearings, Policy Playbook renamed **Local Policy
 Frameworks**, and rate cases reachable without scrolling. Spec:
-[notes/specs/SPEC_V5_TABS.md](../../notes/specs/SPEC_V5_TABS.md).
+`notes/specs/SPEC_V5_TABS.md`.
 
 - **Sub-tabs now exist at view level** on Companies (`co`), Sites (`sites`),
   Moratoriums (`mor`), Tariffs & Rate Cases (`tar`) and Local Policy
@@ -835,7 +835,7 @@ dead-CSS scan so stale duplicates cannot certify an orphan selector.
 
 ## v7: linked records, record URLs, one policy directory, LBL 2026 tariffs (2026-11-16, owner-directed)
 
-Spec: [notes/specs/SPEC_V7_POLICY_RECORD.md](../../notes/specs/SPEC_V7_POLICY_RECORD.md). Owner picked "keep the record types, combine in the view."
+Spec: `notes/specs/SPEC_V7_POLICY_RECORD.md`. Owner picked "keep the record types, combine in the view."
 
 - **Links between records are `related: list[RecordRef]`** (kind, id, relation, note) on Policy, Moratorium, Tariff and RateCase. Store a link on ONE record. `refresh.py` `_build_links` validates every target and writes `docs/data/links.json` with each link's inverse (`RELATION_INVERSE`). The older single-purpose fields (`related_moratorium_id`, `related_project_ids`, `related_tariff_id`, election `related_*_ids`) and `Tariff.legislation[].policy_id` feed the same graph. `RECORD_KINDS` / `RELATION_LABELS` are mirrored in app.js and parity-tested. Panels render "Related records" from links.json via `renderRelatedRecords`.
 - **Every record has a URL:** `#moratorium/<id>`, `#tariff/<id>`, `#ratecase/<id>`, `#policy/<id>` (hands off to `?policy=`), `#site/<id>` (hands off to `?project=`), `#company/<slug>`. `RECORD_ROUTES` is the table; `test_every_record_kind_has_a_route` derives the expected kinds from `RECORD_KINDS`. Opening a record calls `setRecordUrl` (replaceState); closing calls `clearRecordUrl`, which does nothing while `state._routing` is set (the #72 rule). Table rows are role=button, so they don't nest links: the address bar and each panel's "Link to this record" carry the URL.

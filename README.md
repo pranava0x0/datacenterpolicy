@@ -204,13 +204,12 @@ Counts are left out on purpose; they go stale. Run
 │   └── data/                   # Built JSON payloads (output of refresh.py — don't edit)
 ├── tests/                      # Unit tests + tests/e2e (Playwright)
 ├── .claude/skills/             # daily-refresh (the 10:00 routine), validate-moratoriums, refresh
-├── notes/specs/ · notes/archive/   # Detailed specs; finished or superseded plans
+├── notes/agent/               # Guides for working in this repo
 ├── BACKLOG.md                  # THE planning doc: decisions, refresh queue, leads, roadmap
 ├── REFRESH.md                  # How to refresh data (playbook + dated lessons)
 ├── CLAUDE.md · AGENTS.md       # Project conventions for agents (read first)
 ├── DESIGN.md                   # Design system + editorial rubric
-├── ISSUES.md                   # Generated data-gap audit (refresh.py --audit)
-└── AGENT_RUNS.md               # Subagent cost/quality log
+└── (run logs and working notes are local, not tracked)
 ```
 
 ---

@@ -7,7 +7,7 @@ desktop one, and a regression on one must not hide behind headroom on another.
 
 A failure means a change made some piece of information harder to reach.
 Fix the path, or, when the cost is a deliberate trade, re-run the tool,
-explain the trade in uat.md, and update the budget in the same commit.
+explain the trade in the PR, and update the budget in the same commit.
 """
 
 from __future__ import annotations

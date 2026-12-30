@@ -1,4 +1,4 @@
-"""Guards from the 2026-11-09 UX audit (notes/ux/2026-11-09/UX_AUDIT.md).
+"""Guards from the 2026-11-09 UX audit.
 
 A reader who clicks a Home card must meet the same number and the same name
 on the tab it opens; the masthead keeps its full name on a phone; the
