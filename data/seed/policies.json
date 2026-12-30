@@ -18639,6 +18639,349 @@
           ]
         }
       }
+    },
+    {
+      "id": "cache-county-ut-data-center-ordinance-2026-12",
+      "title": "Cache County limits data centers to overlay zones under 100,000 square feet",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Cache County",
+      "state_code": "UT",
+      "identifier": "County ordinance (adopted Dec. 1, 2026)",
+      "date": "2026-12-01",
+      "benefit_themes": [
+        "water",
+        "energy"
+      ],
+      "principles": [
+        "local_control",
+        "water"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "any data centers built on unincorporated land in Cache County be smaller than 100,000 square feet",
+        "Can only be built in a data center overlay zone and require conditional use permits in addition to meeting code.",
+        "Cannot use more than 10 megawatts of power.",
+        "Have to be at least 1,200 feet away from parks, schools and homes.",
+        "Must use closed-loop cooling systems where water continuously recirculates to cool servers, or other water-conserving methods.",
+        "Must have plans for closures and decommissioning as well as the rehabilitation of the land."
+      ],
+      "summary": "The Cache County Council voted 6-1 on December 1, 2026 to adopt data center rules for unincorporated land, with Keegan Garrity opposed. Facilities must be smaller than 100,000 square feet, use no more than 10 megawatts and sit in a data center overlay zone with a conditional use permit. The rules followed the county's June moratorium.",
+      "source_url": "https://www.sltrib.com/news/2026/12/11/cache-county-passes-data-center/",
+      "source_title": "Salt Lake Tribune — Cache County passes data center ordinance to address expiring moratorium",
+      "captured_at": "2026-12-30",
+      "related": [
+        {
+          "kind": "moratorium",
+          "id": "cache-county-ut-2026-06",
+          "relation": "replaces",
+          "note": "Adopted before the county's 180-day pause ended."
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "any data centers built on unincorporated land in Cache County be smaller than 100,000 square feet",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/11/cache-county-passes-data-center/",
+              "title": "Salt Lake Tribune — Cache County passes data center ordinance to address expiring moratorium",
+              "quote": "any data centers built on unincorporated land in Cache County be smaller than 100,000 square feet",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Can only be built in a data center overlay zone and require conditional use permits in addition to meeting code.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/11/cache-county-passes-data-center/",
+              "title": "Salt Lake Tribune — Cache County passes data center ordinance to address expiring moratorium",
+              "quote": "Can only be built in a data center overlay zone and require conditional use permits in addition to meeting code.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "Cannot use more than 10 megawatts of power.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/11/cache-county-passes-data-center/",
+              "title": "Salt Lake Tribune — Cache County passes data center ordinance to address expiring moratorium",
+              "quote": "Cannot use more than 10 megawatts of power.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "Have to be at least 1,200 feet away from parks, schools and homes.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/11/cache-county-passes-data-center/",
+              "title": "Salt Lake Tribune — Cache County passes data center ordinance to address expiring moratorium",
+              "quote": "Have to be at least 1,200 feet away from parks, schools and homes.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[4]": {
+          "value": "Must use closed-loop cooling systems where water continuously recirculates to cool servers, or other water-conserving methods.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/11/cache-county-passes-data-center/",
+              "title": "Salt Lake Tribune — Cache County passes data center ordinance to address expiring moratorium",
+              "quote": "Must use closed-loop cooling systems where water continuously recirculates to cool servers, or other water-conserving methods.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[5]": {
+          "value": "Must have plans for closures and decommissioning as well as the rehabilitation of the land.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/11/cache-county-passes-data-center/",
+              "title": "Salt Lake Tribune — Cache County passes data center ordinance to address expiring moratorium",
+              "quote": "Must have plans for closures and decommissioning as well as the rehabilitation of the land.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tooele-county-ut-data-center-ordinance-2026-12",
+      "title": "Tooele County caps data center complexes at 300 megawatts",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Tooele County",
+      "state_code": "UT",
+      "identifier": "County ordinance (adopted Dec. 1, 2026)",
+      "date": "2026-12-01",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "The new ordinance prohibits so-called \"mega\" data centers, and caps the size of a center's energy use to 300 megawatts for the entire complex.",
+        "The regulations the council approved would confine data centers to certain parts of the county, under strict zoning rules."
+      ],
+      "summary": "The Tooele County Council approved data center rules on December 1, 2026, as its 180-day moratorium neared its end. Data centers are confined to certain zones, and a complex may use up to 300 megawatts, or 900 megawatts if it runs mostly on non-combustion generation. Developers must explain how they would mitigate heat and sound.",
+      "source_url": "https://www.sltrib.com/news/2026/12/02/data-center-rules-tooele-county/",
+      "source_title": "Salt Lake Tribune — Here's how big a data center in Tooele County can be, per new county council ordinance",
+      "captured_at": "2026-12-30",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "The new ordinance prohibits so-called \"mega\" data centers, and caps the size of a center's energy use to 300 megawatts for the entire complex.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/02/data-center-rules-tooele-county/",
+              "title": "Salt Lake Tribune — Here's how big a data center in Tooele County can be, per new county council ordinance",
+              "quote": "The new ordinance prohibits so-called \"mega\" data centers, and caps the size of a center's energy use to 300 megawatts for the entire complex.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "The regulations the council approved would confine data centers to certain parts of the county, under strict zoning rules.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/02/data-center-rules-tooele-county/",
+              "title": "Salt Lake Tribune — Here's how big a data center in Tooele County can be, per new county council ordinance",
+              "quote": "The regulations the council approved would confine data centers to certain parts of the county, under strict zoning rules.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "utah-county-ut-data-center-ordinance-2026-12",
+      "title": "Utah County sets acreage, water and noise limits for data centers",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Utah County",
+      "state_code": "UT",
+      "identifier": "County ordinance (adopted Dec. 9, 2026)",
+      "date": "2026-12-09",
+      "benefit_themes": [
+        "water",
+        "energy"
+      ],
+      "principles": [
+        "local_control",
+        "water"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "The new regulations require a minimum space of 50 acres for any data center built in Utah County that is powered by 50 megawatts or less.",
+        "Data centers that use more energy would have to add one acre for every megawatt it plans to use.",
+        "a data center could not use more than 50,000 gallons a water a year for every megawatt used-with an upper limit of 25 million gallons"
+      ],
+      "summary": "The Utah County Commission passed data center rules on Wednesday, December 9, 2026. They set a 50-acre minimum for facilities up to 50 megawatts, one more acre for each added megawatt, an annual water limit tied to megawatts, and noise limits.",
+      "source_url": "https://www.sltrib.com/news/2026/12/10/utah-county-just-set-new-rules/",
+      "source_title": "Salt Lake Tribune — Utah County just set new rules about data centers",
+      "captured_at": "2026-12-30",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "The new regulations require a minimum space of 50 acres for any data center built in Utah County that is powered by 50 megawatts or less.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/10/utah-county-just-set-new-rules/",
+              "title": "Salt Lake Tribune — Utah County just set new rules about data centers",
+              "quote": "The new regulations require a minimum space of 50 acres for any data center built in Utah County that is powered by 50 megawatts or less.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Data centers that use more energy would have to add one acre for every megawatt it plans to use.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/10/utah-county-just-set-new-rules/",
+              "title": "Salt Lake Tribune — Utah County just set new rules about data centers",
+              "quote": "Data centers that use more energy would have to add one acre for every megawatt it plans to use.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "a data center could not use more than 50,000 gallons a water a year for every megawatt used-with an upper limit of 25 million gallons",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.sltrib.com/news/2026/12/10/utah-county-just-set-new-rules/",
+              "title": "Salt Lake Tribune — Utah County just set new rules about data centers",
+              "quote": "a data center could not use more than 50,000 gallons a water a year for every megawatt used-with an upper limit of 25 million gallons",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }

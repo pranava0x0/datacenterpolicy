@@ -101,8 +101,8 @@
         "reason": "Québec R-4333-2026: Régie docket (French) still 'En cours'; hearing part 2 ran Dec 7-18 (A-0056 calendar), HQD argumentation B-0131 filed Dec 15, transcripts through Dec 17; no merits decision or decision date. No English source found this run (CBC 403). Unblock with an English report of the decision or of a deliberation date; French-only finding is a lead per the English-sources rule."
       },
       "last_check": {
-        "date": "2026-12-28",
-        "summary": "R-4333-2026: Dec 28 search finds no decision in English coverage; hearings closed mid-December. Record unchanged; Jan 12 follow-up stands."
+        "date": "2026-12-30",
+        "summary": "R-4333-2026: Dec 30 search finds no decision in English coverage. Record unchanged; Jan 12 follow-up stands."
       },
       "follow_ups": [
         {
@@ -340,6 +340,10 @@
           "what": "Chesterfield: did supervisors act on the data center revenue ordinance at their second March 2027 meeting? Any DEQ order on Project Peanut?"
         }
       ]
+    },
+    "site:google-clay-county-mo": {
+      "last_reviewed": "2026-12-30",
+      "summary": "Added Port KC project page, incentive terms and two official reactions; moved the Ameren claim to the New Florence site. Axios and DCD block scripts; construction status not re-verified."
     },
     "site:google-council-bluffs-ia": {
       "last_reviewed": "2026-12-17",
@@ -767,8 +771,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-29",
-        "summary": "Archuleta: Dec 29 search finds no extension or lapse notice. Record unchanged; Jan 6 follow-up stands."
+        "date": "2026-12-30",
+        "summary": "Archuleta: Dec 30 search finds no extension or lapse notice. Record unchanged; Jan 6 follow-up stands."
       },
       "blocked": {
         "date": "2026-12-22",
@@ -1160,6 +1164,16 @@
         {
           "due": "2027-01-18",
           "what": "ferc-pjm-colocated-el25-49: has FERC acted on PJM's Nov 16 ER27-522-000 filing (proposed effective Jan 16, 2027)?"
+        }
+      ]
+    },
+    "state:UT": {
+      "last_reviewed": "2026-12-30",
+      "summary": "Logan: moved to city minutes, ends Dec 30, permanent rules still at planning commission. Added moratoriums (Cache, Grand, Salt Lake City, St. George) and ordinances (Cache, Tooele, Utah counties). PSC dockets searched, not read; 2027 bills not reviewed.",
+      "follow_ups": [
+        {
+          "due": "2027-01-15",
+          "what": "Logan: did the Jan 14 Planning Commission advance the data center code amendment, and was the moratorium (ended Dec 30) followed by adopted rules?"
         }
       ]
     },
