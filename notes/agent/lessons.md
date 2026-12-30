@@ -309,7 +309,8 @@ Concrete, reusable lessons:
   claim" alone. Don't stop at "the source doesn't support this specific
   claim"; a quick search on the docket number itself can surface a direct
   contradiction.
-- **Stacked-PR merge sequence that works cleanly on GitHub:** merge the base
+- **Stacked-PR merge sequence that works cleanly on GitHub** (history only:
+  PRs now land through `tools/land_pr.py`, never GitHub's merge)**:** merge the base
   PR first *without* deleting its branch (`gh pr merge N --merge
   --delete-branch=false`), then `gh pr edit (N+1) --base main` to retarget
   the dependent PR — GitHub recomputes mergeability against `main`'s new HEAD

@@ -3,14 +3,12 @@
 
 `datacenterpolicy` owns all Data Center Community Benefits work, including
 research, agreements, plans, source checks, refreshes and dashboard changes.
-Use the existing `datacenterpolicy` folder on each computer. The former
-`data center community benefits` folder name is an alias. Resolve it with
-`pwd -P` and verify the Git root and project label before editing or releasing.
+Use the existing checkout. Verify the Git root and project label before editing
+or releasing.
 Preserve concurrent work. Do not create helper clones, worktrees, review
 checkouts or forked folders.
 
-The private sibling `datacentermodeling` coordinates the public Vercel homepage
-and routes. Policy, zoning, noise, digital twins, and water work belongs in its
+A private sibling project coordinates the public homepage and routes. Policy, zoning, noise, digital twins, and water work belongs in its
 respective sibling repository. Do not copy digital-twin artifacts into this project.
 
 # AGENTS.md — Data Center Policy Tracker
@@ -165,10 +163,15 @@ or navigation change and report the before/after in the PR.
   AI trailer, no tool-branded footer and no "Models and agents" line
   (owner, 2026-12-28). **No agent is ever a co-author**: Claude, Codex, Copilot
   or any other tool is never a commit's author, committer or
-  `Co-Authored-By`, in a commit, a squash-merge message or PR text, whatever
+  `Co-Authored-By`, in a commit, PR text, whatever
   the tool's default says. `.claude/settings.json` turns Claude Code's off,
-  and CI fails any of these. Pass your own `commit_message` when
-  squash-merging, since GitHub's default copies every commit's text.
+  and CI fails any of these.
+- **Never merge with GitHub's merge button or merge API** (owner, 2026-12-30:
+  commits carry the username `pranava0x0`, never a real name). Both write the
+  account's display name on the commit. Land with
+  `python3 tools/land_pr.py --squash "message"`, wait for CI on that commit,
+  then `python3 tools/land_pr.py`. GitHub marks the PR merged. If the push to
+  main is refused, leave the PR open and say so; don't fall back to the button.
 - Everything pushed is public (owner, 2026-12-27): files, commit messages,
   branch names, PR titles, PR text and comments carry no session or project
   links or ids, local paths, computer names, email addresses or private

@@ -43,7 +43,7 @@ if [ "$(git branch --show-current)" = "main" ]; then
 fi
 ```
 The cloud session may start on `main` itself (the 2026-09-26 run did). Never
-commit or push there: the PR, with its sources and quotes, is the run's audit
+commit there, and push there only through `tools/land_pr.py` (§4): the PR, with its sources and quotes, is the run's audit
 trail. The last line moves you onto a working branch. If the environment
 assigned a branch instead, stay on it.
 
@@ -383,7 +383,7 @@ check on the PR's latest commit is `completed`, browser tests included:
 gh api "repos/$REPO/commits/$(git rev-parse HEAD)/check-runs" \
   --jq '.check_runs[] | [.name, .status, .conclusion] | @tsv'
 ```
-- **All passed:** merge.
+- **All passed:** land it, as below.
 - **Failed:** read the failing test. If this run's data caused it, fix or
   revert that data; if you can't, leave the PR a draft "(NEEDS REVIEW)". If
   it is unrelated (a timing failure), re-run the failed job. Merge only once
@@ -411,12 +411,24 @@ git push -u origin HEAD
 Open a PR (or, per §0, update the open one) through `gh api repos/$REPO/pulls`. The body lists each change with its source URL and the verbatim
 quote, the "not machine-verified" list, the leads added, and the queue
 position. If the GitHub tool creates it as a draft, mark it ready
-(`draft: false`), because a draft can't be merged. Then squash-merge it into
-`main`. **Commit
+(`draft: false`). **Never use GitHub's merge button or merge API** (owner,
+2026-12-30): both write the owner's real name on the commit. Land it like this:
+```bash
+python3 tools/land_pr.py --squash "daily refresh $(date +%F)
+
+<what changed, in a sentence or two>"   # one commit on current main, pushed to the PR branch
+# wait for CI on that commit, as above, then:
+python3 tools/land_pr.py                # refuses unless CI passed and the commit is clean
+```
+Run `--squash` before waiting for CI, so CI runs once on the commit that
+lands. GitHub then marks the PR merged. If the script says main has moved,
+merge it in, rerun the gate and squash again. If the push to main itself is
+refused, leave the PR open, say so first in the report, and don't merge
+another way. **Commit
 messages and PR bodies must carry no AI attribution:** they name no AI tool or
 model, with no "Models and agents" line, no Co-Authored-By
-trailer for any agent (Claude, Codex or other), in the squash-merge message
-too, no "Generated with" footer, no "Requested by" line, no session or
+trailer for any agent (Claude, Codex or other),
+no "Generated with" footer, no "Requested by" line, no session or
 project link. Run `python3 tools/check_private_info.py --commits
 origin/main..HEAD` before the push and `--text FILE` on the PR body before
 posting it; fix every hit. Saving PR text from the cloud re-adds a plain

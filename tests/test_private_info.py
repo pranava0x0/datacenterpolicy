@@ -100,10 +100,11 @@ OWNER = "2497510+pranava0x0@users.noreply.github.com"
         ("pranava0x0", OWNER, True),
         ("Claude", "noreply@anthropic.com", False),
         ("Codex", OWNER, False),
+        ("Real Name", OWNER, False),
         ("copilot-swe-agent[bot]", "198982749+Copilot@users.noreply.github.com", False),
     ],
 )
-def test_no_agent_is_a_commit_author(monkeypatch, name, email, clean) -> None:
+def test_only_the_username_is_a_commit_author(monkeypatch, name, email, clean) -> None:
     log = "\x1f".join(["abc1234", name, email, "GitHub", "noreply@github.com", "Fix a thing\n"]) + "\x1e\n"
     monkeypatch.setattr(cpi, "_git", lambda *a: log)
     assert (cpi.check_commits("x..y") == []) is clean

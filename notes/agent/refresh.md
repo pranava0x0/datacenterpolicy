@@ -57,7 +57,7 @@ claude.ai/code/routines.
   version of the v1.19 "live link ≠ verified claim" rule. A BLOCKED site
   (bot wall) needs a WebFetch read in the run, and the run lists it as not
   machine-verified.
-- **Merge policy:** the routine squash-merges to `main` when `refresh.py`,
+- **Merge policy:** the routine lands on `main` as one commit, through `tools/land_pr.py`, when `refresh.py`,
   the unit tests and the finished CI run, browser tests included, all pass
   (owner, 2026-12-28: never merge while CI is running), matching the owner's other refresh routines, because
   a merge is a deploy. This is an open decision (BACKLOG §1). It also keeps
@@ -71,7 +71,7 @@ claude.ai/code/routines.
 - **Agents:** `model: "sonnet"`, one at a time, each checkpointing to disk
   per record. The 2026-09-22 pass lost two agents' unsaved context to a
   session limit. Only what was on disk survived.
-- **Local environment:** this Mac has only the system Python 3.9. schema.py's
+- **Local environment:** the system Python may be 3.9. schema.py's
   `X | None` annotations need `eval_type_backport` there, now in
   requirements.txt behind a `python_version < "3.10"` marker. Use a project
   `.venv` (gitignored).
