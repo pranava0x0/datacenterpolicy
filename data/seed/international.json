@@ -723,7 +723,7 @@
     },
     {
       "code": "AU",
-      "summary": "The New South Wales government released a Data Centre Policy Framework on 17 August 2026, saying future data-centre investment will be matched with investment in renewable energy and water infrastructure. Goodman Group withdrew its development application for a proposed 90 MW data centre, Project Mars, in Lane Cove. At national level, the Australian Energy Market Commission has recommended to ministers that data centres bring their own clean, firmed energy, operate flexibly and connect efficiently. Amazon announced plans to invest AU$20 billion from 2025 to 2029, and Microsoft A$25 billion by the end of 2029. Victoria set planning expectations for data-centre applications lodged from 23 September 2026.",
+      "summary": "The New South Wales government released a Data Centre Policy Framework on 17 August 2026, saying future data-centre investment will be matched with investment in renewable energy and water infrastructure. Goodman Group withdrew its development application for a proposed 90 MW data centre, Project Mars, in Lane Cove. At national level, the Australian Energy Market Commission has recommended to ministers that data centres bring their own clean, firmed energy, operate flexibly and connect efficiently. Amazon announced plans to invest AU$20 billion from 2025 to 2029, and Microsoft A$25 billion by the end of 2029. Victoria set planning expectations for data-centre applications lodged from 23 September 2026. Queensland paused the council decision on its largest proposal in November 2026.",
       "regulators": [
         {
           "name": "Australian Energy Market Commission",
@@ -1379,7 +1379,7 @@
     },
     {
       "code": "KR",
-      "summary": "The Korean records in this dataset are mostly corporate plans. SK Group is to lead construction of a data center in Ulsan where AWS will establish an AI Zone, scheduled to begin operations by 2027. Korea JoongAng Daily reports little progress on construction and funding for the OpenAI-linked Stargate Korea plan almost a year after its announcement. Gangwon State and KEPCO signed a memorandum of understanding in September 2026 on power infrastructure for a planned Gangwon AI Data Center.",
+      "summary": "The Korean records in this dataset are mostly corporate plans. SK Group is to lead construction of a data center in Ulsan where AWS will establish an AI Zone, scheduled to begin operations by 2027. Korea JoongAng Daily reports little progress on construction and funding for the OpenAI-linked Stargate Korea plan almost a year after its announcement. Gangwon State and KEPCO signed a memorandum of understanding in September 2026 on power infrastructure for a planned Gangwon AI Data Center. A trade paper reported that a grid impact assessment for large loads took effect in November 2026.",
       "regulators": [
         {
           "name": "Korea Electric Power Corporation (KEPCO)",
@@ -1412,7 +1412,7 @@
           "captured_at": "2026-10-19"
         }
       ],
-      "last_reviewed": "2026-10-19",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "aimed at building two data centers, one led by Samsung SDS and one by SK Telecom",
@@ -2039,7 +2039,7 @@
     },
     {
       "code": "MY",
-      "summary": "Malaysia ties data center tax incentives under the Digital Ecosystem Acceleration Scheme (DESAC) to energy, carbon and water criteria. Its guidance asks applicants to report how much water they actually use for each unit of electricity consumed by their IT equipment.",
+      "summary": "Malaysia ties data center tax incentives under the Digital Ecosystem Acceleration Scheme (DESAC) to energy, carbon and water criteria. Its guidance asks applicants to report how much water they actually use for each unit of electricity consumed by their IT equipment. The government says it has stopped new applications for data centres unrelated to AI.",
       "regulators": [
         {
           "name": "Malaysian Investment Development Authority",
@@ -2062,7 +2062,7 @@
           "captured_at": "2026-11-16"
         }
       ],
-      "last_reviewed": "2026-11-16",
+      "last_reviewed": "2026-12-30",
       "field_evidence": {
         "context[0].verbatim": {
           "value": "avoid water stress areas in locating the new data centre",
@@ -2378,7 +2378,7 @@
     },
     {
       "code": "NL",
-      "summary": "A national rule has barred new hyperscale data centres since 1 January 2024, except at locations in Het Hogeland and Hollands Kroon. Smaller data centres are decided locally: Leiden adopted a citywide ban in March 2026, and Heusden a temporary one in May 2026.",
+      "summary": "A national rule has barred new hyperscale data centres since 1 January 2024, except at locations in Het Hogeland and Hollands Kroon. Smaller data centres are decided locally: Leiden adopted a citywide ban in March 2026, and Heusden a temporary one in May 2026. Amsterdam bans hyperscale data centres and limits others to designated places.",
       "regulators": [
         {
           "name": "TenneT",
@@ -2422,7 +2422,7 @@
     },
     {
       "code": "AT",
-      "summary": "Burgenland set electricity and water limits for a planned data centre at Nickelsdorf by regulation in December 2026. A federal bill would require environmental impact assessments for new data centres of 100 MW or more.",
+      "summary": "In December 2026 Burgenland limited data centres to sites the state designates, with a test for household grid costs, and designated the first at Nickelsdorf. A federal bill would require environmental impact assessments for new data centres of 100 MW or more.",
       "regulators": [
         {
           "name": "Austrian Power Grid",
@@ -2461,6 +2461,149 @@
       ],
       "primary_languages": [
         "pt"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "CH",
+      "summary": "Rules are mainly cantonal. Zurich makes large sources offer surplus waste heat at cost, and Schaffhausen is weighing waste-heat, water and jobs conditions for data centres above 2 GWh a year.",
+      "regulators": [
+        {
+          "name": "Swissgrid",
+          "role": "grid_operator",
+          "url": "https://www.swissgrid.ch/"
+        },
+        {
+          "name": "Swiss Federal Electricity Commission",
+          "role": "energy_regulator",
+          "url": "https://www.elcom.admin.ch/",
+          "acronym": "ElCom"
+        }
+      ],
+      "primary_languages": [
+        "de",
+        "fr",
+        "it"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "TH",
+      "summary": "A national committee paused 166 data-centre projects in September 2026, and the Cabinet approved a seven-tier framework in November.",
+      "regulators": [
+        {
+          "name": "Electricity Generating Authority of Thailand",
+          "role": "grid_operator",
+          "url": "https://www.egat.co.th/",
+          "acronym": "EGAT"
+        },
+        {
+          "name": "Energy Regulatory Commission",
+          "role": "energy_regulator",
+          "url": "https://www.erc.or.th/",
+          "acronym": "ERC"
+        }
+      ],
+      "primary_languages": [
+        "th"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "PL",
+      "summary": "Microsoft is planning a data centre west of Warsaw. No data-centre rule has been recorded here yet.",
+      "regulators": [
+        {
+          "name": "Polskie Sieci Elektroenergetyczne",
+          "role": "grid_operator",
+          "url": "https://www.pse.pl/",
+          "acronym": "PSE"
+        },
+        {
+          "name": "Urząd Regulacji Energetyki",
+          "role": "energy_regulator",
+          "url": "https://www.ure.gov.pl/",
+          "acronym": "URE"
+        }
+      ],
+      "primary_languages": [
+        "pl"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "NZ",
+      "summary": "Microsoft is building in west Auckland. The government is working on principles for the sector; no final text has been recorded here yet.",
+      "regulators": [
+        {
+          "name": "Transpower",
+          "role": "grid_operator",
+          "url": "https://www.transpower.co.nz/"
+        },
+        {
+          "name": "Electricity Authority",
+          "role": "energy_regulator",
+          "url": "https://www.ea.govt.nz/",
+          "acronym": "EA"
+        }
+      ],
+      "primary_languages": [
+        "en"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "ID",
+      "summary": "Microsoft is building in Greater Jakarta. A presidential regulation on data centres has been reported as a draft only.",
+      "regulators": [
+        {
+          "name": "Perusahaan Listrik Negara",
+          "role": "grid_operator",
+          "url": "https://www.pln.co.id/",
+          "acronym": "PLN"
+        }
+      ],
+      "primary_languages": [
+        "id"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "AE",
+      "summary": "Stargate UAE in Abu Dhabi was announced as the first Stargate site outside the United States. No data-centre rule has been recorded here yet.",
+      "regulators": [
+        {
+          "name": "Abu Dhabi Department of Energy",
+          "role": "energy_regulator",
+          "url": "https://www.doe.gov.ae/",
+          "acronym": "DoE"
+        }
+      ],
+      "primary_languages": [
+        "ar"
+      ],
+      "context": [],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "code": "SA",
+      "summary": "xAI and AWS have both announced data centers with the state-backed company HUMAIN. No data-centre rule in force has been recorded here yet.",
+      "regulators": [
+        {
+          "name": "Saudi Electricity Regulatory Authority",
+          "role": "energy_regulator",
+          "url": "https://sera.gov.sa/",
+          "acronym": "SERA"
+        }
+      ],
+      "primary_languages": [
+        "ar"
       ],
       "context": [],
       "last_reviewed": "2026-12-30"
@@ -4880,7 +5023,7 @@
         "by": "machine",
         "reviewed_at": "2026-10-19"
       },
-      "summary": "Per an industry-side report, the Ministry of Trade, Industry and Energy re-notified draft rules scoring data-centre grid impact on technical, non-technical and policy items. A June 2024 report put the threshold at 10 MW and the pass mark at 70 of 100. The final notice text has not been checked, so the record stays proposed.",
+      "summary": "Per an industry-side report, the Ministry of Trade, Industry and Energy re-notified draft rules scoring data-centre grid impact on technical, non-technical and policy items. A June 2024 report put the threshold at 10 MW and the pass mark at 70 of 100. A trade paper reported that the final notice took effect on 16 November 2026. That text has not been read, so the record stays proposed.",
       "source_url": "https://www.kharn.kr/news/article.html?no=26588",
       "source_title": "Kharn — grid impact assessment re-notice (9 Dec 2024)",
       "captured_at": "2026-10-19",
@@ -7898,26 +8041,34 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Der Stromverbrauch darf 500 Megawatt nicht überschreiten.",
-        "An den Kosten für die dafür notwendige Infrastruktur muss sich der künftige Betreiber beteiligen – mit bis zu 6,5 Millionen Euro."
+        "Die Standortfestlegung wird für eine maßgebliche elektrische Bezugsleistung von insgesamt höchstens 500 MW getroffen.",
+        "Durchlaufkühlung mit kontinuierlicher Frischwasserzufuhr sowie offene Verdunstungskühlsysteme sind nicht zulässig."
       ],
-      "summary": "The state government designated the site for a planned data centre at Nickelsdorf by regulation, reported on 29 December 2026. It caps electricity use at 500 MW and cooling water at about 14 million litres a year, and has the operator pay up to €6.5 million towards heat infrastructure for Nickelsdorf and Zurndorf. The terms are quoted from the public broadcaster ORF; the text in the state law gazette was not found.",
-      "source_url": "https://burgenland.orf.at/stories/3385357/",
-      "source_title": "ORF Burgenland: report on the Nickelsdorf regulation (29 Dec 2026)",
+      "summary": "The state government designated about 38.75 hectares at Nickelsdorf for data centres under the new § 22j. The regulation caps the site at 500 MW and requires closed cooling loops, ruling out once-through and open evaporative cooling. The public broadcaster ORF also reports a cooling-water cap of about 14 million litres a year and an operator contribution of up to €6.5 million towards heat infrastructure; those two terms were not found in the regulation text.",
+      "source_url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261223_99/LGBLA_BU_20261223_99.html",
+      "source_title": "RIS: Burgenland LGBl. Nr. 99/2026",
       "captured_at": "2026-12-30",
+      "date": "2026-12-23",
       "subdivision": "AT-1",
       "locality": "Nickelsdorf",
+      "identifier": "LGBl. Nr. 99/2026",
       "key_terms_translation": {
         "items": [
-          "Electricity consumption may not exceed 500 megawatts.",
-          "The future operator must contribute to the cost of the necessary infrastructure, up to 6.5 million euros."
+          "The site is designated for a total electrical draw of no more than 500 MW.",
+          "Once-through cooling with a continuous supply of fresh water and open evaporative cooling systems are not permitted."
         ],
         "by": "machine",
         "reviewed_at": "2026-12-30"
       },
+      "resources": [
+        {
+          "url": "https://burgenland.orf.at/stories/3385357/",
+          "title": "ORF Burgenland: report on the Nickelsdorf regulation (29 Dec 2026), including a contribution of up to €6.5 million for heat infrastructure"
+        }
+      ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Der Stromverbrauch darf 500 Megawatt nicht überschreiten.",
+          "value": "Die Standortfestlegung wird für eine maßgebliche elektrische Bezugsleistung von insgesamt höchstens 500 MW getroffen.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -7931,15 +8082,15 @@
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://burgenland.orf.at/stories/3385357/",
-              "title": "ORF Burgenland: report on the Nickelsdorf regulation (29 Dec 2026)",
-              "quote": "Der Stromverbrauch darf 500 Megawatt nicht überschreiten.",
+              "url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261223_99/LGBLA_BU_20261223_99.html",
+              "title": "RIS: Burgenland LGBl. Nr. 99/2026",
+              "quote": "Die Standortfestlegung wird für eine maßgebliche elektrische Bezugsleistung von insgesamt höchstens 500 MW getroffen.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "An den Kosten für die dafür notwendige Infrastruktur muss sich der künftige Betreiber beteiligen – mit bis zu 6,5 Millionen Euro.",
+          "value": "Durchlaufkühlung mit kontinuierlicher Frischwasserzufuhr sowie offene Verdunstungskühlsysteme sind nicht zulässig.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -7953,9 +8104,9 @@
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://burgenland.orf.at/stories/3385357/",
-              "title": "ORF Burgenland: report on the Nickelsdorf regulation (29 Dec 2026)",
-              "quote": "An den Kosten für die dafür notwendige Infrastruktur muss sich der künftige Betreiber beteiligen – mit bis zu 6,5 Millionen Euro.",
+              "url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261223_99/LGBLA_BU_20261223_99.html",
+              "title": "RIS: Burgenland LGBl. Nr. 99/2026",
+              "quote": "Durchlaufkühlung mit kontinuierlicher Frischwasserzufuhr sowie offene Verdunstungskühlsysteme sind nicht zulässig.",
               "published_at": null
             }
           ]
@@ -8436,6 +8587,344 @@
           ]
         }
       }
+    },
+    {
+      "id": "at-burgenland-data-centre-siting-law-2026",
+      "title": "Burgenland planning law: data centres only on designated sites",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "scope": "state",
+      "jurisdiction": "Burgenland",
+      "country": "AT",
+      "source_lang": "de",
+      "benefit_themes": [
+        "energy",
+        "water",
+        "infrastructure"
+      ],
+      "principles": [
+        "local_control",
+        "new_power",
+        "pay_own_way"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Die Errichtung von Rechenzentren sowie deren wesentliche Erweiterung oder wesentliche Änderung der Nutzung sind nur auf Flächen zulässig, die von der Landesregierung durch Verordnung als geeignete Standorte für Rechenzentren",
+        "keine erheblichen, dem Vorhaben zurechenbaren nachteiligen Auswirkungen auf die Stromversorgung und die von Haushalten und Unternehmen im Burgenland zu tragenden Netzkosten",
+        "ohne Einsatz von Aggregaten zur Ersatzstromerzeugung durch Verbrennung von Brennstoffen"
+      ],
+      "summary": "New § 22j allows data centres only where the state government has designated a site by regulation. To designate one, it must find that the project would cause no significant harm to power supply or to the grid costs households and businesses pay, and that most of the electricity can come from renewables. Sites of 10 MW or more need backup power that does not burn fuel, and a waste-heat study.",
+      "source_url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261221_87/LGBLA_BU_20261221_87.html",
+      "source_title": "RIS: Burgenland LGBl. Nr. 87/2026",
+      "captured_at": "2026-12-30",
+      "date": "2026-12-17",
+      "subdivision": "AT-1",
+      "identifier": "LGBl. Nr. 87/2026",
+      "key_terms_translation": {
+        "items": [
+          "Building data centres, or substantially expanding or changing their use, is permitted only on land that the state government has [designated] by regulation as suitable sites for data centres",
+          "no significant adverse effects attributable to the project on the electricity supply or on the grid costs borne by households and businesses in Burgenland",
+          "without the use of generators that produce backup power by burning fuel"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Die Errichtung von Rechenzentren sowie deren wesentliche Erweiterung oder wesentliche Änderung der Nutzung sind nur auf Flächen zulässig, die von der Landesregierung durch Verordnung als geeignete Standorte für Rechenzentren",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261221_87/LGBLA_BU_20261221_87.html",
+              "title": "RIS: Burgenland LGBl. Nr. 87/2026",
+              "quote": "Die Errichtung von Rechenzentren sowie deren wesentliche Erweiterung oder wesentliche Änderung der Nutzung sind nur auf Flächen zulässig, die von der Landesregierung durch Verordnung als geeignete Standorte für Rechenzentren",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "keine erheblichen, dem Vorhaben zurechenbaren nachteiligen Auswirkungen auf die Stromversorgung und die von Haushalten und Unternehmen im Burgenland zu tragenden Netzkosten",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261221_87/LGBLA_BU_20261221_87.html",
+              "title": "RIS: Burgenland LGBl. Nr. 87/2026",
+              "quote": "keine erheblichen, dem Vorhaben zurechenbaren nachteiligen Auswirkungen auf die Stromversorgung und die von Haushalten und Unternehmen im Burgenland zu tragenden Netzkosten",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "ohne Einsatz von Aggregaten zur Ersatzstromerzeugung durch Verbrennung von Brennstoffen",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261221_87/LGBLA_BU_20261221_87.html",
+              "title": "RIS: Burgenland LGBl. Nr. 87/2026",
+              "quote": "ohne Einsatz von Aggregaten zur Ersatzstromerzeugung durch Verbrennung von Brennstoffen",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nl-amsterdam-data-centre-plan-rules-2026",
+      "title": "Amsterdam environment plan: data centres only at designated places",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Amsterdam",
+      "country": "NL",
+      "source_lang": "nl",
+      "benefit_themes": [
+        "infrastructure",
+        "energy"
+      ],
+      "principles": [
+        "local_control",
+        "new_power"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Een hyperscale datacentrum is niet toegestaan.",
+        "mogen datacenters niet overal waar bedrijven zijn toegestaan zich vestigen, maar alleen op nader aangewezen locaties die voldoen aan de criteria van het beleid"
+      ],
+      "summary": "Article 2.89 allows data centres only at locations marked in the plan, can cap each site's grid connection in MVA, and bans hyperscale data centres. The city can set further conditions on energy, water and waste heat. The mayor and aldermen signed it on 3 March 2026 and it took effect on 8 April 2026.",
+      "source_url": "https://zoek.officielebekendmakingen.nl/gmb-2026-106431.html",
+      "source_title": "Gemeenteblad van Amsterdam 2026, 106431",
+      "captured_at": "2026-12-30",
+      "date": "2026-03-03",
+      "subdivision": "NL-NH",
+      "locality": "Amsterdam",
+      "identifier": "Gemeenteblad 2026, 106431",
+      "key_terms_translation": {
+        "items": [
+          "A hyperscale data centre is not permitted.",
+          "data centres may not set up everywhere businesses are allowed, but only at designated locations that meet the criteria of the policy"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Een hyperscale datacentrum is niet toegestaan.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-106431.html",
+              "title": "Gemeenteblad van Amsterdam 2026, 106431",
+              "quote": "Een hyperscale datacentrum is niet toegestaan.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "mogen datacenters niet overal waar bedrijven zijn toegestaan zich vestigen, maar alleen op nader aangewezen locaties die voldoen aan de criteria van het beleid",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-106431.html",
+              "title": "Gemeenteblad van Amsterdam 2026, 106431",
+              "quote": "mogen datacenters niet overal waar bedrijven zijn toegestaan zich vestigen, maar alleen op nader aangewezen locaties die voldoen aan de criteria van het beleid",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch-zurich-waste-heat-duty",
+      "title": "Zurich: large sources must offer waste heat to third parties at cost",
+      "instrument": "regulation",
+      "status": "in_effect",
+      "scope": "state",
+      "jurisdiction": "Canton of Zurich",
+      "country": "CH",
+      "source_lang": "de",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "heat_reuse"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "ist diese in geeigneter Form Dritten zu den Gestehungskosten zur Nutzung zur Verfügung zu stellen"
+      ],
+      "summary": "When a new building, or one whose cooling plant is renewed, has more than two gigawatt-hours of waste heat it cannot use itself, the owner must offer it to others at cost. The rule (§ 30a) covers all buildings, not only data centres.",
+      "source_url": "https://www.notes.zh.ch/appl/zhlex_r.nsf/WebView/3B5992B8A18ACBFEC1258A8C002EEF41/$File/700.21_6.5.81_123.pdf",
+      "source_title": "Kanton Zürich: Besondere Bauverordnung I (LS 700.21), § 30a",
+      "captured_at": "2026-12-30",
+      "subdivision": "CH-ZH",
+      "identifier": "LS 700.21, § 30a",
+      "key_terms_translation": {
+        "items": [
+          "it must be made available to third parties for use, in a suitable form, at cost price"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "ist diese in geeigneter Form Dritten zu den Gestehungskosten zur Nutzung zur Verfügung zu stellen",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.notes.zh.ch/appl/zhlex_r.nsf/WebView/3B5992B8A18ACBFEC1258A8C002EEF41/$File/700.21_6.5.81_123.pdf",
+              "title": "Kanton Zürich: Besondere Bauverordnung I (LS 700.21), § 30a",
+              "quote": "ist diese in geeigneter Form Dritten zu den Gestehungskosten zur Nutzung zur Verfügung zu stellen",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ch-schaffhausen-data-centre-motion-2026",
+      "title": "Schaffhausen: stricter permit conditions for data centres (motion 2026/5)",
+      "instrument": "legislation",
+      "status": "proposed",
+      "scope": "state",
+      "jurisdiction": "Canton of Schaffhausen",
+      "country": "CH",
+      "source_lang": "de",
+      "benefit_themes": [
+        "energy",
+        "water",
+        "jobs"
+      ],
+      "principles": [
+        "heat_reuse",
+        "water",
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "50 Prozent der maximal verfügbaren Abwärme wirtschaftlich weiterverwendet werden kann",
+        "mindestens 50 Prozent des Kühlwasserverbrauchs durch kreislauforientierte oder regenerative Methoden"
+      ],
+      "summary": "The cantonal parliament passed on a motion under which data centres using more than 2 GWh a year could be approved only if at least half their waste heat can be reused, half their cooling water comes from circular or regenerative methods, and they bring the jobs usual for the zone. The government answered on 11 August 2026. The planning law has not been changed.",
+      "source_url": "https://sh.ch/CMS/get/file/11e821e0-3224-4695-b61d-fd3766224ee7",
+      "source_title": "Regierungsrat Schaffhausen: decision of 11 August 2026 on motion 2026/5",
+      "captured_at": "2026-12-30",
+      "date": "2026-08-11",
+      "subdivision": "CH-SH",
+      "identifier": "Motion 2026/5",
+      "key_terms_translation": {
+        "items": [
+          "50 percent of the maximum available waste heat can be reused economically",
+          "at least 50 percent of cooling-water use through circular or regenerative methods"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-30"
+      },
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "50 Prozent der maximal verfügbaren Abwärme wirtschaftlich weiterverwendet werden kann",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sh.ch/CMS/get/file/11e821e0-3224-4695-b61d-fd3766224ee7",
+              "title": "Regierungsrat Schaffhausen: decision of 11 August 2026 on motion 2026/5",
+              "quote": "50 Prozent der maximal verfügbaren Abwärme wirtschaftlich weiterverwendet werden kann",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "mindestens 50 Prozent des Kühlwasserverbrauchs durch kreislauforientierte oder regenerative Methoden",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sh.ch/CMS/get/file/11e821e0-3224-4695-b61d-fd3766224ee7",
+              "title": "Regierungsrat Schaffhausen: decision of 11 August 2026 on motion 2026/5",
+              "quote": "mindestens 50 Prozent des Kühlwasserverbrauchs durch kreislauforientierte oder regenerative Methoden",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ],
   "moratoriums": [
@@ -8607,6 +9096,54 @@
       "source_title": "Gemeenteblad van Heusden 2026, 251649: Voorbeschermingsregels datacentra",
       "policy_type": "preparatory decision",
       "enacted_by": "Gemeenteraad Heusden",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "th-data-centre-project-pause-2026",
+      "jurisdiction": "Thailand (national)",
+      "jurisdiction_type": "national",
+      "country": "TH",
+      "source_lang": "en",
+      "formality": "administrative",
+      "status": "enacted",
+      "enacted_date": "2026-09-04",
+      "effective_date": "2026-09-04",
+      "duration_description": "Until new national criteria are settled; no lifting order found",
+      "key_reasons": [
+        "energy",
+        "water"
+      ],
+      "summary": "A national committee paused 166 data-centre projects on 4 September 2026: 49 under construction and 117 awaiting permission. Projects are expected to resume as they are approved under the framework the Cabinet adopted on 10 November.",
+      "source_url": "https://www.mayerbrown.com/en/insights/publications/2026/12/thailand-overhauls-its-data-center-regulatory-framework",
+      "source_title": "Mayer Brown: Thailand overhauls its data center regulatory framework (1 Dec 2026)",
+      "resources": [
+        {
+          "url": "https://digitalpolicyalert.org/event/43600-data-centre-business-policy-committee-paused-data-centre-projects-pending-new-national-siting-and-environmental-standards",
+          "title": "Digital Policy Alert: committee pauses 166 data centre projects (citing the committee's record of meeting 1/2026)"
+        }
+      ],
+      "policy_type": "project pause",
+      "enacted_by": "Data Center Business Policy Committee",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "my-non-ai-data-centre-stop-2026",
+      "jurisdiction": "Malaysia (national)",
+      "jurisdiction_type": "national",
+      "country": "MY",
+      "source_lang": "en",
+      "formality": "administrative",
+      "status": "enacted",
+      "duration_description": "No end date stated",
+      "key_reasons": [
+        "energy",
+        "water"
+      ],
+      "summary": "The prime minister told parliament on 24 February 2026 that new applications for data centres unrelated to AI \"have already been stopped\", to ease pressure on power and water. Bernama reports the restriction had been in place for nearly two years. No published order was found.",
+      "source_url": "https://www.bernama.com/en/general/news.php?id=2526940",
+      "source_title": "Bernama: Non-AI data centres restricted, power and water supply sufficient (24 Feb 2026)",
+      "policy_type": "application stop",
+      "enacted_by": "Government of Malaysia",
       "captured_at": "2026-12-30"
     }
   ],
@@ -11738,6 +12275,1299 @@
           ]
         }
       }
+    },
+    {
+      "id": "nl-google-winschoten",
+      "company_slug": "google",
+      "name": "Google Winschoten data centre",
+      "city": "Winschoten",
+      "country": "NL",
+      "subdivision": "NL-GR",
+      "locality": "Oldambt",
+      "status": "operational",
+      "announced_year": 2023,
+      "source_url": "https://datacenters.google/locations/winschoten/",
+      "source_title": "Google Data Centers: Winschoten, Netherlands",
+      "source_lang": "en",
+      "notes": "Google announced the site in December 2023 and opened it in 2025. It says the building is equipped for off-site heat recovery and uses air cooling, with local water use limited to domestic use.",
+      "captured_at": "2026-12-30",
+      "claimed_investment": {
+        "amount": 600000000,
+        "currency": "EUR",
+        "as_stated": "€600 million"
+      },
+      "field_evidence": {
+        "claimed_investment": {
+          "value": {
+            "amount": 600000000,
+            "currency": "EUR",
+            "as_stated": "€600 million"
+          },
+          "value_as_stated": "€600 million",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Investment announced for the Winschoten site",
+          "unit": "EUR",
+          "source_unit": null,
+          "currency": "EUR",
+          "job_category": null,
+          "as_of": "2023",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/winschoten/",
+              "title": "Google Data Centers: Winschoten, Netherlands",
+              "quote": "2023 Google announces a €600 million data centre investment in Winschoten, The Netherlands.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nl-google-eemshaven",
+      "company_slug": "google",
+      "name": "Google Eemshaven data centre",
+      "city": "Eemshaven",
+      "country": "NL",
+      "subdivision": "NL-GR",
+      "locality": "Het Hogeland",
+      "status": "operational",
+      "announced_year": 2014,
+      "source_url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+      "source_title": "Google Data Centers: Eemshaven, Netherlands",
+      "source_lang": "en",
+      "notes": "Google announced the site in 2014 and opened it in December 2016. It says it paid €45 million for 28 km of pipelines and purification so the servers can be cooled with industrial water.",
+      "captured_at": "2026-12-30",
+      "claimed_investment": {
+        "amount": 600000000,
+        "currency": "EUR",
+        "as_stated": "€600 million"
+      },
+      "field_evidence": {
+        "claimed_investment": {
+          "value": {
+            "amount": 600000000,
+            "currency": "EUR",
+            "as_stated": "€600 million"
+          },
+          "value_as_stated": "€600 million",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Investment announced for the first Eemshaven build",
+          "unit": "EUR",
+          "source_unit": null,
+          "currency": "EUR",
+          "job_category": null,
+          "as_of": "2014",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+              "title": "Google Data Centers: Eemshaven, Netherlands",
+              "quote": "2014 Google announces €600 million investment to build a Google data centre in Eemshaven, Netherlands.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nl-google-groningen-westpoort",
+      "company_slug": "google",
+      "name": "Google Groningen data centre (Westpoort business park)",
+      "city": "Groningen",
+      "country": "NL",
+      "subdivision": "NL-GR",
+      "locality": "Westpoort",
+      "status": "operational",
+      "announced_year": 2024,
+      "source_url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+      "source_title": "Google Data Centers: Eemshaven, Netherlands (milestones for all Dutch sites)",
+      "source_lang": "en",
+      "notes": "Google broke ground in 2024. Its locations page lists Groningen among active sites, without the \"in development\" label it gives unfinished ones.",
+      "captured_at": "2026-12-30",
+      "claimed_investment": {
+        "amount": 600000000,
+        "currency": "EUR",
+        "as_stated": "more than €600 million"
+      },
+      "field_evidence": {
+        "claimed_investment": {
+          "value": {
+            "amount": 600000000,
+            "currency": "EUR",
+            "as_stated": "more than €600 million"
+          },
+          "value_as_stated": "more than €600 million",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Investment stated for the Westpoort site",
+          "unit": "EUR",
+          "source_unit": null,
+          "currency": "EUR",
+          "job_category": null,
+          "as_of": "2024",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The source gives a lower bound.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+              "title": "Google Data Centers: Eemshaven, Netherlands (milestones for all Dutch sites)",
+              "quote": "2024 Google invests more than €600 million and breaks ground on a fourth data centre in the Westpoort business park in Groningen, Groningen Province.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nl-google-middenmeer",
+      "company_slug": "google",
+      "name": "Google Middenmeer data centre",
+      "city": "Middenmeer",
+      "country": "NL",
+      "subdivision": "NL-NH",
+      "locality": "Hollands Kroon",
+      "status": "operational",
+      "announced_year": 2020,
+      "source_url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+      "source_title": "Google Data Centers: Eemshaven, Netherlands (milestones for all Dutch sites)",
+      "source_lang": "en",
+      "notes": "Google says it opened its second Dutch data centre in Middenmeer in 2020. The listed year is the opening year; the announcement year is not stated.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "nl-microsoft-middenmeer-expansion",
+      "company_slug": "microsoft",
+      "name": "Microsoft Middenmeer campus expansion (Agriport)",
+      "city": "Middenmeer",
+      "country": "NL",
+      "subdivision": "NL-NH",
+      "locality": "Hollands Kroon",
+      "status": "announced",
+      "announced_year": 2025,
+      "announced_date": "2025-09-10",
+      "source_url": "https://local.microsoft.com/blog/microsoft-bouwt-aan-toekomstbestendige-datacentercampus-in-middenmeer/",
+      "source_title": "Microsoft: Datacenter Campus Middenmeer Development",
+      "source_lang": "en",
+      "notes": "Microsoft announced the next phase of its existing campus on 10 September 2025. Landscaping began with tree planting on 17 February 2026, before construction. Hollands Kroon is one of the two municipalities exempt from the national hyperscale ban.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "de-google-hanau",
+      "company_slug": "google",
+      "name": "Google Hanau data centre",
+      "city": "Hanau",
+      "country": "DE",
+      "subdivision": "DE-HE",
+      "locality": "Hanau",
+      "status": "operational",
+      "announced_year": 2023,
+      "source_url": "https://datacenters.google/locations/hanau-germany/",
+      "source_title": "Google Data Centers: Hanau, Germany",
+      "source_lang": "en",
+      "notes": "Google opened the site in 2023. The listed year is the opening year; the announcement year is not stated. The €1 billion figure on the page covers all of Germany from 2017 to 2022, so no site investment is stored.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "de-google-dietzenbach",
+      "company_slug": "google",
+      "name": "Google Dietzenbach data centre",
+      "city": "Dietzenbach",
+      "country": "DE",
+      "subdivision": "DE-HE",
+      "locality": "Dietzenbach",
+      "status": "announced",
+      "announced_year": 2025,
+      "source_url": "https://datacenters.google/locations/",
+      "source_title": "Google Data Centers: Locations (list of active and in-development sites)",
+      "source_lang": "en",
+      "notes": "Google lists Dietzenbach as in development. News reports date the announcement to 11 November 2025, inside a €5.5 billion plan for Germany through 2029; Google does not publish a figure for this site alone.",
+      "captured_at": "2026-12-30",
+      "updates": [
+        {
+          "date": "2025-11-11",
+          "kind": "news",
+          "title": "Google announces €5.5 billion for Germany, including Dietzenbach",
+          "summary": "The plan covers a new data centre at Dietzenbach, continued investment at Hanau, and offices.",
+          "source_url": "https://www.datacenterdynamics.com/en/news/google-to-invest-55bn-in-data-centers-and-offices-in-germany/",
+          "source_title": "DCD: Google to invest €5.5bn in data centers and offices in Germany"
+        }
+      ]
+    },
+    {
+      "id": "de-aws-european-sovereign-cloud-brandenburg",
+      "company_slug": "amazon",
+      "name": "AWS European Sovereign Cloud, Brandenburg",
+      "city": "Not disclosed",
+      "country": "DE",
+      "subdivision": "DE-BB",
+      "locality": "Brandenburg",
+      "status": "operational",
+      "announced_year": 2023,
+      "source_url": "https://press.aboutamazon.com/aws/2026/1/aws-launches-aws-european-sovereign-cloud-and-announces-expansion-across-europe",
+      "source_title": "Amazon: AWS launches AWS European Sovereign Cloud (January 2026)",
+      "source_lang": "en",
+      "notes": "The first region launched in January 2026. The investment figure covers the sovereign cloud in Germany, planned through 2040, and Amazon does not name the municipalities. Its jobs estimate (an average of 2,800 a year) counts jobs supported across the economy, not site jobs, so it is not stored. The listed year is when Amazon first announced the programme.",
+      "captured_at": "2026-12-30",
+      "claimed_investment": {
+        "amount": 7800000000,
+        "currency": "EUR",
+        "as_stated": "more than €7.8 billion"
+      },
+      "field_evidence": {
+        "claimed_investment": {
+          "value": {
+            "amount": 7800000000,
+            "currency": "EUR",
+            "as_stated": "more than €7.8 billion"
+          },
+          "value_as_stated": "more than €7.8 billion",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "AWS European Sovereign Cloud in Germany, several sites",
+          "unit": "EUR",
+          "source_unit": null,
+          "currency": "EUR",
+          "job_category": null,
+          "as_of": "2026-01",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The source gives a lower bound.",
+          "sources": [
+            {
+              "url": "https://press.aboutamazon.com/aws/2026/1/aws-launches-aws-european-sovereign-cloud-and-announces-expansion-across-europe",
+              "title": "Amazon: AWS launches AWS European Sovereign Cloud (January 2026)",
+              "quote": "Amazon plans to invest more than €7.8 billion in the AWS European Sovereign Cloud in Germany",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "de-aws-frankfurt-region-2027",
+      "company_slug": "amazon",
+      "name": "AWS Frankfurt region expansion",
+      "city": "Frankfurt",
+      "country": "DE",
+      "subdivision": "DE-HE",
+      "locality": "Frankfurt region",
+      "status": "announced",
+      "announced_year": 2026,
+      "announced_date": "2026-10-20",
+      "source_url": "https://www.aboutamazon.eu/news/aws/aws-in-germany",
+      "source_title": "Amazon: AWS in Germany (Oct 2026)",
+      "source_lang": "en",
+      "notes": "The figure is for the whole AWS Frankfurt region in 2027, on top of more than €18 billion since 2014. No site list is given.",
+      "captured_at": "2026-12-30",
+      "claimed_investment": {
+        "amount": 4800000000,
+        "currency": "EUR",
+        "as_stated": "€4.8 billion"
+      },
+      "field_evidence": {
+        "claimed_investment": {
+          "value": {
+            "amount": 4800000000,
+            "currency": "EUR",
+            "as_stated": "€4.8 billion"
+          },
+          "value_as_stated": "€4.8 billion",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "AWS Europe (Frankfurt) Region, 2027",
+          "unit": "EUR",
+          "source_unit": null,
+          "currency": "EUR",
+          "job_category": null,
+          "as_of": "2026-10-20",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.eu/news/aws/aws-in-germany",
+              "title": "Amazon: AWS in Germany (Oct 2026)",
+              "quote": "Amazon announced plans to invest an additional €4.8 billion in 2027",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "de-microsoft-nordrhein-westfalen",
+      "company_slug": "microsoft",
+      "name": "Microsoft North Rhine-Westphalia data centres",
+      "city": "Not disclosed",
+      "country": "DE",
+      "subdivision": "DE-NW",
+      "locality": "Nordrhein-Westfalen",
+      "status": "announced",
+      "announced_year": 2024,
+      "source_url": "https://local.microsoft.com/communities/emea/germany/",
+      "source_title": "Microsoft in your community: Germany",
+      "source_lang": "en",
+      "notes": "Microsoft says it \"is planning to build a datacenter in Nordrhein-Westfalen\". The page names no municipality, capacity or site investment. The listed year is that of the company's February 2024 investment announcement.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "de-digital-realty-neuss",
+      "company_slug": "digital-realty",
+      "name": "Digital Realty Neuss campus (former Rheinwerk smelter)",
+      "city": "Neuss",
+      "country": "DE",
+      "subdivision": "DE-NW",
+      "locality": "Neuss",
+      "status": "announced",
+      "announced_year": 2026,
+      "announced_date": "2026-12-08",
+      "source_url": "https://www.digitalrealty.com/about/newsroom/press-releases/3416961/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus",
+      "source_title": "Digital Realty: Rhine-Ruhr land acquisition for new campus (8 Dec 2026)",
+      "source_lang": "en",
+      "notes": "Digital Realty agreed to buy the grounds of a former aluminium smelter from Speira for three data-centre buildings.",
+      "captured_at": "2026-12-30",
+      "power_mw": 264,
+      "acreage": 65,
+      "field_evidence": {
+        "power_mw": {
+          "value": 264,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Planned maximum for the full campus",
+          "unit": "MW",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": "2026-12-08",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The source gives an upper bound and does not say whether it is IT or total load.",
+          "sources": [
+            {
+              "url": "https://www.digitalrealty.com/about/newsroom/press-releases/3416961/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus",
+              "title": "Digital Realty: Rhine-Ruhr land acquisition for new campus (8 Dec 2026)",
+              "quote": "three separate data center buildings with a combined capacity of up to 264 megawatts (MW)",
+              "published_at": null
+            }
+          ]
+        },
+        "acreage": {
+          "value": 65,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Land under agreement",
+          "unit": "acres",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": "2026-12-08",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://www.digitalrealty.com/about/newsroom/press-releases/3416961/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus",
+              "title": "Digital Realty: Rhine-Ruhr land acquisition for new campus (8 Dec 2026)",
+              "quote": "acquire a 65-acre parcel of land in Neuss",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "at-google-kronstorf",
+      "company_slug": "google",
+      "name": "Google Kronstorf data centre",
+      "city": "Kronstorf",
+      "country": "AT",
+      "subdivision": "AT-4",
+      "locality": "Kronstorf",
+      "status": "construction",
+      "announced_year": 2026,
+      "source_url": "https://www.biz-up.at/artikel/spatenstich-fuer-google-rechenzentrum-in-kronstorf",
+      "source_title": "Business Upper Austria: Spatenstich für Google-Rechenzentrum in Kronstorf (28 Apr 2026)",
+      "source_lang": "de",
+      "notes": "Google broke ground in April 2026. The state location agency says waste heat can be taken free of charge once a suitable partner is found. The listed year is the groundbreaking year.",
+      "captured_at": "2026-12-30",
+      "operational_jobs": 100,
+      "field_evidence": {
+        "operational_jobs": {
+          "value": 100,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Direct jobs after completion",
+          "unit": "jobs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": "operating",
+          "as_of": "2026-04-28",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://www.biz-up.at/artikel/spatenstich-fuer-google-rechenzentrum-in-kronstorf",
+              "title": "Business Upper Austria: Spatenstich für Google-Rechenzentrum in Kronstorf (28 Apr 2026)",
+              "quote": "Nach Fertigstellung wird die Anlage 100 direkte Arbeitsplätze schaffen.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "at-microsoft-voesendorf",
+      "company_slug": "microsoft",
+      "name": "Microsoft Vösendorf data centre",
+      "city": "Vösendorf",
+      "country": "AT",
+      "subdivision": "AT-3",
+      "locality": "Vösendorf",
+      "status": "construction",
+      "announced_year": 2026,
+      "source_url": "https://local.microsoft.com/blog/vosendorf-datacenter-construction-updates/",
+      "source_title": "Microsoft: Vösendorf datacenter construction updates",
+      "source_lang": "en",
+      "notes": "Main construction began in mid 2026 and completion is expected in 2028. The listed year is the construction start; the announcement year is not stated.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "it-microsoft-bornasco",
+      "company_slug": "microsoft",
+      "name": "Microsoft Bornasco data centre (Pavia)",
+      "city": "Bornasco",
+      "country": "IT",
+      "subdivision": "IT-25",
+      "locality": "Bornasco",
+      "status": "construction",
+      "announced_year": 2025,
+      "source_url": "https://local.microsoft.com/blog/bornasco-datacenter-construction-update/",
+      "source_title": "Microsoft: Bornasco datacenter construction update",
+      "source_lang": "en",
+      "notes": "Site development, including excavation, utilities and access roads, began on 15 September 2025. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "it-microsoft-san-bovio",
+      "company_slug": "microsoft",
+      "name": "Microsoft San Bovio data centre (Peschiera Borromeo)",
+      "city": "Peschiera Borromeo",
+      "country": "IT",
+      "subdivision": "IT-25",
+      "locality": "San Bovio",
+      "status": "construction",
+      "announced_year": 2026,
+      "source_url": "https://local.microsoft.com/blog/san-bovio-datacenter-construction-update/",
+      "source_title": "Microsoft: San Bovio datacenter construction update (Nov–Dec 2026)",
+      "source_lang": "en",
+      "notes": "The first foundation piles went in on 24 November 2026. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "it-microsoft-settimo-milanese",
+      "company_slug": "microsoft",
+      "name": "Microsoft Settimo Milanese data centre",
+      "city": "Settimo Milanese",
+      "country": "IT",
+      "subdivision": "IT-25",
+      "locality": "Castelletto",
+      "status": "announced",
+      "announced_year": 2023,
+      "source_url": "https://local.microsoft.com/blog/settimo-milanese-datacenter-project-overview/",
+      "source_title": "Microsoft: Settimo Milanese datacenter project overview (Dec 2026)",
+      "source_lang": "en",
+      "notes": "Still in the permit phase. The planning agreement was signed in April 2023, and the environment ministry issued a positive environmental impact decision on 17 January 2025.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "no-nscale-narvik",
+      "company_slug": "nscale",
+      "name": "Nscale Narvik campus (for Microsoft)",
+      "city": "Narvik",
+      "country": "NO",
+      "subdivision": "NO-18",
+      "locality": "Narvik",
+      "status": "construction",
+      "announced_year": 2025,
+      "source_url": "https://www.nscale.com/press-releases/nscale-microsoft-norway",
+      "source_title": "Nscale: expanded deal with Microsoft in Norway (14 Apr 2026)",
+      "source_lang": "en",
+      "notes": "Nscale expanded its agreement with Microsoft in April 2026, adding more than 30,000 GPUs for 2027. The site was first announced in 2025 as Stargate Norway with OpenAI.",
+      "captured_at": "2026-12-30",
+      "offtaker": "Microsoft",
+      "power_mw": 230,
+      "field_evidence": {
+        "power_mw": {
+          "value": 230,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Narvik campus",
+          "unit": "MW",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": "2026-04-14",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The source does not say whether it is IT or total load.",
+          "sources": [
+            {
+              "url": "https://www.nscale.com/press-releases/nscale-microsoft-norway",
+              "title": "Nscale: expanded deal with Microsoft in Norway (14 Apr 2026)",
+              "quote": "the 230 MW Nscale Narvik campus",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "no-google-skien",
+      "company_slug": "google",
+      "name": "Google Skien data centre (Gromstul)",
+      "city": "Skien",
+      "country": "NO",
+      "subdivision": "NO-40",
+      "locality": "Gromstul",
+      "status": "operational",
+      "announced_year": 2025,
+      "source_url": "https://datacenters.google/locations/",
+      "source_title": "Google Data Centers: Locations (list of active and in-development sites)",
+      "source_lang": "en",
+      "notes": "Google lists Skien among active sites. In May 2025 the county described one building under construction on a site of nearly 2,000 decares. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30",
+      "updates": [
+        {
+          "date": "2025-05-26",
+          "kind": "news",
+          "title": "County describes the site under construction",
+          "summary": "Telemark county says Google bought nearly 2,000 decares at Gromstul and has one building under construction, and that waste heat could be used nearby.",
+          "source_url": "http://telemarkfylke.no/no/meny/tjenester/klima/sirkulare-telemark-2030/telemarksportefoljen/gromstul/",
+          "source_title": "Telemark fylkeskommune: Gromstul",
+          "authority": "Telemark fylkeskommune"
+        }
+      ]
+    },
+    {
+      "id": "pt-nscale-start-campus-sines",
+      "company_slug": "nscale",
+      "name": "Start Campus Sines (Nscale for Microsoft)",
+      "city": "Sines",
+      "country": "PT",
+      "subdivision": "PT-15",
+      "locality": "Sines",
+      "status": "construction",
+      "announced_year": 2025,
+      "source_url": "https://portugalglobal.pt/en/news/2026/maio/microsoft-startcampus-expansion-plans-unveiled-by-nscale/",
+      "source_title": "AICEP: Microsoft Start Campus expansion plans unveiled by Nscale (6 May 2026)",
+      "source_lang": "en",
+      "notes": "Start Campus owns the site; Nscale runs the computing for Microsoft. AICEP reports €230m for shared infrastructure and €465m for a second building of 200 MW, which are Nscale's parts of the cost, so they are not stored as the site total.",
+      "captured_at": "2026-12-30",
+      "offtaker": "Microsoft",
+      "gpu_count": 66000,
+      "field_evidence": {
+        "gpu_count": {
+          "value": 66000,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "GPUs in the expanded Microsoft agreement",
+          "unit": "GPUs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": "2026-05-06",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The source gives a lower bound.",
+          "sources": [
+            {
+              "url": "https://portugalglobal.pt/en/news/2026/maio/microsoft-startcampus-expansion-plans-unveiled-by-nscale/",
+              "title": "AICEP: Microsoft Start Campus expansion plans unveiled by Nscale (6 May 2026)",
+              "quote": "Nscale will deploy over 66,000 Nvidia Rubin GPUs at Portugal’s Start Campus for Microsoft.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-microsoft-newport-imperial-park",
+      "company_slug": "microsoft",
+      "name": "Microsoft Newport data centre (Imperial Park)",
+      "city": "Newport",
+      "country": "GB",
+      "subdivision": "GB-WLS",
+      "locality": "Imperial Park, Newport",
+      "status": "construction",
+      "announced_year": 2023,
+      "source_url": "https://local.microsoft.com/blog/newport-imperial-park-datacentre-construction-overview/",
+      "source_title": "Microsoft: Newport Imperial Park datacentre project update (Oct 2026)",
+      "source_lang": "en",
+      "notes": "Permission was granted in July 2024 and building began in February 2025. Two data centres are consented; the first data hall is due in 2027. The listed year is the pre-application consultation.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "gb-microsoft-park-royal",
+      "company_slug": "microsoft",
+      "name": "Microsoft Park Royal campus (West London)",
+      "city": "London",
+      "country": "GB",
+      "subdivision": "GB-ENG",
+      "locality": "Park Royal",
+      "status": "construction",
+      "announced_year": 2020,
+      "source_url": "https://local.microsoft.com/blog/park-royal-datacentre-construction-overview/",
+      "source_title": "Microsoft: Park Royal datacentre project overview (Oct 2026)",
+      "source_lang": "en",
+      "notes": "Part of the campus is operating and a second data centre is under construction. Microsoft says it will need no diesel generators for backup once fully operational. The listed year is the first planning permission.",
+      "captured_at": "2026-12-30",
+      "construction_jobs": 1086,
+      "operational_jobs": 146,
+      "field_evidence": {
+        "construction_jobs": {
+          "value": 1086,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Peak construction workers",
+          "unit": "jobs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": "construction",
+          "as_of": "2026-10",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The source says \"around\".",
+          "sources": [
+            {
+              "url": "https://local.microsoft.com/blog/park-royal-datacentre-construction-overview/",
+              "title": "Microsoft: Park Royal datacentre project overview (Oct 2026)",
+              "quote": "The project is expected to support around 1,086 workers at peak construction.",
+              "published_at": null
+            }
+          ]
+        },
+        "operational_jobs": {
+          "value": 146,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Full-time roles anticipated",
+          "unit": "jobs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": "operating",
+          "as_of": "2026-10",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The source says \"approximately\".",
+          "sources": [
+            {
+              "url": "https://local.microsoft.com/blog/park-royal-datacentre-construction-overview/",
+              "title": "Microsoft: Park Royal datacentre project overview (Oct 2026)",
+              "quote": "Approximately 146 full-time operational roles are anticipated",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-microsoft-skelton-grange-leeds",
+      "company_slug": "microsoft",
+      "name": "Microsoft Skelton Grange campus (Leeds)",
+      "city": "Leeds",
+      "country": "GB",
+      "subdivision": "GB-ENG",
+      "locality": "Skelton Grange, Leeds",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://local.microsoft.com/blog/skelton-grange-leeds-datacentre-planning-application/",
+      "source_title": "Microsoft: Skelton Grange (Leeds) datacentre planning update (Oct 2026)",
+      "source_lang": "en",
+      "notes": "Leeds City Council's planning committee resolved to grant permission for three buildings in April 2026; the legal agreement was still being finalised in October. Microsoft expects 120 to 140 operating roles. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30",
+      "construction_jobs": 700,
+      "field_evidence": {
+        "construction_jobs": {
+          "value": 700,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Construction jobs over the build",
+          "unit": "jobs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": "construction",
+          "as_of": "2026-10",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "The source says \"around\".",
+          "sources": [
+            {
+              "url": "https://local.microsoft.com/blog/skelton-grange-leeds-datacentre-planning-application/",
+              "title": "Microsoft: Skelton Grange (Leeds) datacentre planning update (Oct 2026)",
+              "quote": "expected to support around 700 construction jobs over the build programme",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-microsoft-langley-slough",
+      "company_slug": "microsoft",
+      "name": "Microsoft Langley data centre (Slough)",
+      "city": "Slough",
+      "country": "GB",
+      "subdivision": "GB-ENG",
+      "locality": "Langley, Slough",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://local.microsoft.com/blog/langley-datacentre-planning-update/",
+      "source_title": "Microsoft: Langley datacentre planning update (Oct 2026)",
+      "source_lang": "en",
+      "notes": "Microsoft was still preparing its application to Slough Borough Council in October 2026, after public sessions in July and September.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "dk-google-fredericia",
+      "company_slug": "google",
+      "name": "Google Fredericia data centre",
+      "city": "Fredericia",
+      "country": "DK",
+      "subdivision": "DK-83",
+      "locality": "Fredericia",
+      "status": "operational",
+      "announced_year": 2020,
+      "source_url": "https://datacenters.google/locations/fredericia-denmark/",
+      "source_title": "Google Data Centers: Fredericia, Denmark",
+      "source_lang": "en",
+      "notes": "The site went online in 2020 and Google bought more land beside it in 2021. The listed year is the opening year; the announcement year is not stated.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "dk-microsoft-roskilde",
+      "company_slug": "microsoft",
+      "name": "Microsoft Roskilde data centre (Gadstrup)",
+      "city": "Roskilde",
+      "country": "DK",
+      "subdivision": "DK-85",
+      "locality": "Gadstrup, Roskilde",
+      "status": "construction",
+      "announced_year": 2020,
+      "source_url": "https://local.microsoft.com/blog/byggeriet-er-startet-i-roskilde/",
+      "source_title": "Microsoft: Construction starts in Roskilde",
+      "source_lang": "en",
+      "notes": "One of three sites Microsoft announced for eastern Zealand in December 2020. Work was due to start in spring 2022; the page does not say whether it has finished.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "dk-microsoft-hoeje-taastrup",
+      "company_slug": "microsoft",
+      "name": "Microsoft Høje-Taastrup data centre",
+      "city": "Høje-Taastrup",
+      "country": "DK",
+      "subdivision": "DK-84",
+      "locality": "Høje-Taastrup",
+      "status": "construction",
+      "announced_year": 2020,
+      "source_url": "https://local.microsoft.com/blog/microsoft-will-start-building-its-datacenter-in-hoje-taastrup/",
+      "source_title": "Microsoft: Høje Taastrup datacenter construction updates",
+      "source_lang": "en",
+      "notes": "Piling began in March 2023. The latest update is from August 2023 and does not say whether the building has finished. The listed year is that of Microsoft's Danish region announcement.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "se-microsoft-staffanstorp",
+      "company_slug": "microsoft",
+      "name": "Microsoft Staffanstorp data centre",
+      "city": "Staffanstorp",
+      "country": "SE",
+      "subdivision": "SE-M",
+      "locality": "Staffanstorp",
+      "status": "construction",
+      "announced_year": 2022,
+      "source_url": "https://local.microsoft.com/blog/continued-construction-on-the-data-center-in-staffanstorp/",
+      "source_title": "Microsoft: Continued construction on the data center in Staffanstorp",
+      "source_lang": "en",
+      "notes": "Interior fit-out was planned from October 2022 to spring 2023. The page has no later update, so the status is as last stated. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "es-microsoft-aragon",
+      "company_slug": "microsoft",
+      "name": "Microsoft Aragón data centres (Zaragoza, La Muela, Villamayor de Gállego)",
+      "city": "Zaragoza",
+      "country": "ES",
+      "subdivision": "ES-AR",
+      "locality": "Zaragoza, La Muela and Villamayor de Gállego",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://local.microsoft.com/communities/emea/spain/",
+      "source_title": "Microsoft in your community: Spain",
+      "source_lang": "en",
+      "notes": "Microsoft says it is developing data centres at three locations in Aragón. The page gives no construction status, capacity or investment. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "fr-vantage-altarea-bordeaux",
+      "company_slug": "vantage",
+      "name": "Vantage and Altarea campus near Bordeaux",
+      "city": "Not disclosed",
+      "country": "FR",
+      "subdivision": "FR-33",
+      "locality": "Near Bordeaux",
+      "status": "announced",
+      "announced_year": 2026,
+      "announced_date": "2026-02-24",
+      "source_url": "https://vantage-dc.com/news/altarea-and-vantage-data-centers-announce-strategic-partnership-to-develop-ai-and-cloud-data-center-campus-in-france/",
+      "source_title": "Vantage: Altarea and Vantage announce partnership for a campus in France (24 Feb 2026)",
+      "source_lang": "en",
+      "notes": "The campus would be built on Altarea land close to Bordeaux; the commune is not named.",
+      "captured_at": "2026-12-30",
+      "electrical_capacity_mw": 400,
+      "field_evidence": {
+        "electrical_capacity_mw": {
+          "value": 400,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Secured grid connection",
+          "unit": "MW",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": "2026-02-24",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://vantage-dc.com/news/altarea-and-vantage-data-centers-announce-strategic-partnership-to-develop-ai-and-cloud-data-center-campus-in-france/",
+              "title": "Vantage: Altarea and Vantage announce partnership for a campus in France (24 Feb 2026)",
+              "quote": "Altarea has already secured a 400MW power connection with the French utility",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fi-google-kajaani",
+      "company_slug": "google",
+      "name": "Google Kajaani data centre",
+      "city": "Kajaani",
+      "country": "FI",
+      "subdivision": "FI-05",
+      "locality": "Kajaani",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://datacenters.google/locations/",
+      "source_title": "Google Data Centers: Locations (list of active and in-development sites)",
+      "source_lang": "en",
+      "notes": "Google lists Kajaani as in development. Finland's environmental agency ordered preparatory work there and at Muhos suspended in October 2026. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30",
+      "updates": [
+        {
+          "date": "2026-10-07",
+          "kind": "news",
+          "title": "Environmental supervisory agency orders preparatory work at Muhos and Kajaani suspended",
+          "summary": "The order to Tuike Finland, acting for Google, requires suspension no later than 23 October 2026 while environmental impact assessments are completed.",
+          "authority": "Finland's environmental supervisory agency (LVV)",
+          "source_url": "https://www.aljazeera.com/news/2026/10/7/finland-orders-halt-to-work-on-google-data-sites-over-environment-concerns",
+          "source_title": "Al Jazeera (AFP/Reuters) — Finland orders halt to work on Google data centre sites"
+        }
+      ]
+    },
+    {
+      "id": "kr-microsoft-busan-miumsandan",
+      "company_slug": "microsoft",
+      "name": "Microsoft Miumsandan data centre (Busan)",
+      "city": "Busan",
+      "country": "KR",
+      "subdivision": "KR-26",
+      "locality": "Gangseo-gu, Busan",
+      "status": "operational",
+      "announced_year": 2024,
+      "source_url": "https://local.microsoft.com/blog/celebrating-completion-of-a-new-ai-focused-datacenter-in-busan/",
+      "source_title": "Microsoft: Celebrating completion of a new datacenter in Busan (Sep 2024)",
+      "source_lang": "en",
+      "notes": "Microsoft and the city unveiled the finished building on 23 September 2024. It is larger than the one completed nearby in 2020. The listed year is the completion year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "br-microsoft-northwest-hortolandia",
+      "company_slug": "microsoft",
+      "name": "Microsoft Northwest Hortolândia data centre",
+      "city": "Hortolândia",
+      "country": "BR",
+      "subdivision": "BR-SP",
+      "locality": "Hortolândia",
+      "status": "construction",
+      "announced_year": 2024,
+      "source_url": "https://local.microsoft.com/blog/northwest-hortolandia-datacenter-construction-update/",
+      "source_title": "Microsoft: Northwest Hortolândia datacenter construction update (Mar 2026)",
+      "source_lang": "en",
+      "notes": "Building began in January 2024. In March 2026 Microsoft called it the final stage, with completion expected in the second half of 2026; no later update was found. The listed year is the construction start.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "br-microsoft-southwest-hortolandia",
+      "company_slug": "microsoft",
+      "name": "Microsoft Southwest Hortolândia data centre",
+      "city": "Hortolândia",
+      "country": "BR",
+      "subdivision": "BR-SP",
+      "locality": "Hortolândia",
+      "status": "construction",
+      "announced_year": 2024,
+      "source_url": "https://local.microsoft.com/blog/southwest-hortolandia-datacenter-construction-update/",
+      "source_title": "Microsoft: Southwest Hortolândia datacenter construction update (Mar 2026)",
+      "source_lang": "en",
+      "notes": "Building began in January 2024. In March 2026 Microsoft called it the final stage, with completion expected in the second half of 2026; no later update was found. The listed year is the construction start.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "br-microsoft-sumare-east",
+      "company_slug": "microsoft",
+      "name": "Microsoft Sumaré East data centre",
+      "city": "Sumaré",
+      "country": "BR",
+      "subdivision": "BR-SP",
+      "locality": "Sumaré",
+      "status": "construction",
+      "announced_year": 2023,
+      "source_url": "https://local.microsoft.com/blog/sumare-east-datacenter-construction-update/",
+      "source_title": "Microsoft: Sumaré East datacenter construction update (Mar 2026)",
+      "source_lang": "en",
+      "notes": "Building began in July 2023. In March 2026 Microsoft called it the final stage, with completion expected in the second half of 2026; no later update was found. The listed year is the construction start.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "tw-google-changhua",
+      "company_slug": "google",
+      "name": "Google Changhua County data center",
+      "city": "Changhua County",
+      "country": "TW",
+      "subdivision": "TW-CHA",
+      "locality": "Changhua County",
+      "status": "operational",
+      "announced_year": 2013,
+      "source_url": "https://datacenters.google/locations/taiwan/",
+      "source_title": "Google Data Centers: Changhua County, Taiwan",
+      "source_lang": "en",
+      "notes": "Google opened the site in 2013. The $1.6 billion on the page covers its investment in the region since arriving, so it is not stored as the site figure. The listed year is the opening year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "tw-microsoft-taoyuan",
+      "company_slug": "microsoft",
+      "name": "Microsoft Taoyuan data centers",
+      "city": "Taoyuan",
+      "country": "TW",
+      "subdivision": "TW-TAO",
+      "locality": "Taoyuan",
+      "status": "construction",
+      "announced_year": 2024,
+      "source_url": "https://local.microsoft.com/blog/taoyuan-datacenter-construction-update/",
+      "source_title": "Microsoft: Taoyuan datacenter construction update",
+      "source_lang": "en",
+      "notes": "Microsoft chose the area to launch its Taiwan region. The page, last updated before the first building's expected 2024 completion, does not say whether the site is operating. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "tw-microsoft-northern-taiwan",
+      "company_slug": "microsoft",
+      "name": "Microsoft northern Taiwan data center (built by CTCI)",
+      "city": "Not disclosed",
+      "country": "TW",
+      "locality": "Northern Taiwan",
+      "status": "construction",
+      "announced_year": 2022,
+      "source_url": "https://local.microsoft.com/blog/luhzu-datacenter-construction-update/",
+      "source_title": "Microsoft: Northern Taiwan datacenter construction update",
+      "source_lang": "en",
+      "notes": "Building started in early 2022, with completion estimated for 2024. The page has no later update. The listed year is the construction start.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "my-google-elmina",
+      "company_slug": "google",
+      "name": "Google Elmina Business Park campus (Sungai Buloh)",
+      "city": "Sungai Buloh",
+      "country": "MY",
+      "subdivision": "MY-10",
+      "locality": "Elmina Business Park",
+      "status": "operational",
+      "announced_year": 2024,
+      "source_url": "https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment",
+      "source_title": "Google: US$15 billion Malaysia investment (4 Nov 2026)",
+      "source_lang": "en",
+      "notes": "Google's first campus in Malaysia, now operating. The US$15 billion plan for 2027 and 2028 covers the whole country, so no site figure is stored.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "my-google-puncak-alam",
+      "company_slug": "google",
+      "name": "Google Puncak Alam data centre",
+      "city": "Puncak Alam",
+      "country": "MY",
+      "subdivision": "MY-10",
+      "locality": "Puncak Alam, Selangor",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://datacenters.google/locations/",
+      "source_title": "Google Data Centers: Locations (list of active and in-development sites)",
+      "source_lang": "en",
+      "notes": "Google lists Puncak Alam as in development. On 4 November 2026 it announced US$15 billion for Malaysia over 2027 and 2028, including new campuses in Selangor and Negeri Sembilan, without a figure per site. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "my-google-serendah",
+      "company_slug": "google",
+      "name": "Google Serendah data centre",
+      "city": "Serendah",
+      "country": "MY",
+      "subdivision": "MY-10",
+      "locality": "Serendah, Selangor",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://datacenters.google/locations/",
+      "source_title": "Google Data Centers: Locations (list of active and in-development sites)",
+      "source_lang": "en",
+      "notes": "Google lists Serendah as in development. On 4 November 2026 it announced US$15 billion for Malaysia over 2027 and 2028, including new campuses in Selangor and Negeri Sembilan, without a figure per site. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "my-google-port-dickson",
+      "company_slug": "google",
+      "name": "Google Port Dickson data centre",
+      "city": "Port Dickson",
+      "country": "MY",
+      "subdivision": "MY-05",
+      "locality": "Port Dickson, Negeri Sembilan",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://datacenters.google/locations/",
+      "source_title": "Google Data Centers: Locations (list of active and in-development sites)",
+      "source_lang": "en",
+      "notes": "Google lists Port Dickson as in development. On 4 November 2026 it announced US$15 billion for Malaysia over 2027 and 2028, including new campuses in Selangor and Negeri Sembilan, without a figure per site. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "my-microsoft-kuala-lumpur",
+      "company_slug": "microsoft",
+      "name": "Microsoft data centres near Kuala Lumpur",
+      "city": "Not disclosed",
+      "country": "MY",
+      "locality": "Near Kuala Lumpur",
+      "status": "construction",
+      "announced_year": 2026,
+      "source_url": "https://local.microsoft.com/communities/asia-pacific/malaysia/",
+      "source_title": "Microsoft in your community: Malaysia",
+      "source_lang": "en",
+      "notes": "Microsoft says it \"is building datacenters near Kuala Lumpur\" and names no municipality, capacity or investment. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "au-anthropic-western-downs",
+      "company_slug": "anthropic",
+      "name": "Western Downs Digital Park (Zerra DC and Anthropic)",
+      "city": "Kogan",
+      "country": "AU",
+      "subdivision": "AU-QLD",
+      "locality": "Western Downs",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://reneweconomy.com.au/state-orders-60-day-freeze-on-huge-data-centre-plans-amid-community-backlash/",
+      "source_title": "RenewEconomy: State orders 60-day freeze on huge data centre plans (1 Dec 2026)",
+      "source_lang": "en",
+      "notes": "RenewEconomy describes a joint venture between Zerra DC and Anthropic. The council application was lodged on 17 August 2026. No company page was read, and press figures for cost and capacity differ, so neither is stored.",
+      "captured_at": "2026-12-30",
+      "updates": [
+        {
+          "date": "2026-11-27",
+          "kind": "news",
+          "title": "State pauses the council's decision for 60 business days",
+          "summary": "The planning minister's Gazette notice cites power, water and strain on local services. It neither approves nor refuses the project, and lets the state call it in while the pause runs.",
+          "source_url": "https://planningalerts.com.au/news/kogan-data-centre-ministerial-hold-dec-2026",
+          "source_title": "PlanningAlerts: Kogan data centre application paused (11 Dec 2026)",
+          "authority": "Queensland planning minister"
+        }
+      ]
+    },
+    {
+      "id": "pl-microsoft-plochocin",
+      "company_slug": "microsoft",
+      "name": "Microsoft Płochocin data centre (Ożarów Mazowiecki)",
+      "city": "Ożarów Mazowiecki",
+      "country": "PL",
+      "subdivision": "PL-14",
+      "locality": "Płochocin",
+      "status": "announced",
+      "announced_year": 2026,
+      "source_url": "https://local.microsoft.com/blog/ozarow-mazowiecki-datacenter-project-updates/",
+      "source_title": "Microsoft: Ożarów Mazowiecki datacenter project updates (Nov 2026)",
+      "source_lang": "en",
+      "notes": "The data centre is in planning and design and construction has not started. Soil clean-up for old pesticide contamination began in November 2026. The listed year is the earliest dated source captured, not a confirmed announcement year.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "nz-microsoft-westgate",
+      "company_slug": "microsoft",
+      "name": "Microsoft Westgate data centre (Auckland)",
+      "city": "Auckland",
+      "country": "NZ",
+      "subdivision": "NZ-AUK",
+      "locality": "Westgate",
+      "status": "construction",
+      "announced_year": 2026,
+      "source_url": "https://local.microsoft.com/blog/westgate-datacentre-project-overview/",
+      "source_title": "Microsoft: Westgate datacentre project overview (Sep 2026)",
+      "source_lang": "en",
+      "notes": "Building began in September 2026. The listed year is the construction start.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "id-microsoft-greater-jakarta",
+      "company_slug": "microsoft",
+      "name": "Microsoft Greater Jakarta data centre (GIIC)",
+      "city": "Greater Jakarta",
+      "country": "ID",
+      "subdivision": "ID-JB",
+      "locality": "Greenland International Industrial Centre",
+      "status": "construction",
+      "announced_year": 2022,
+      "source_url": "https://local.microsoft.com/blog/jawa-barat-datacenter-project-overview/",
+      "source_title": "Microsoft: Jakarta datacenter project overview",
+      "source_lang": "en",
+      "notes": "Building began in January 2022 and runs in several phases. The listed year is the construction start.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "ae-stargate-uae",
+      "company_slug": "openai",
+      "name": "Stargate UAE (Abu Dhabi)",
+      "city": "Abu Dhabi",
+      "country": "AE",
+      "subdivision": "AE-AZ",
+      "locality": "Abu Dhabi",
+      "status": "construction",
+      "announced_year": 2025,
+      "announced_date": "2025-05-22",
+      "source_url": "https://openai.com/index/introducing-stargate-uae/",
+      "source_title": "OpenAI: Introducing Stargate UAE (22 May 2025)",
+      "source_lang": "en",
+      "notes": "Partners are G42, Oracle, NVIDIA, Cisco and SoftBank. OpenAI expected the first 200 MW in 2026; no official page confirming it is running was found by 30 December 2026.",
+      "captured_at": "2026-12-30",
+      "power_mw": 1000,
+      "field_evidence": {
+        "power_mw": {
+          "value": 1000,
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Full planned cluster",
+          "unit": "MW",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": "2025-05-22",
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "Planned total, not built capacity.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/introducing-stargate-uae/",
+              "title": "OpenAI: Introducing Stargate UAE (22 May 2025)",
+              "quote": "A 1GW Stargate UAE cluster in Abu Dhabi with 200MW expected to go live in 2026",
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "updates": [
+        {
+          "date": "2025-12-05",
+          "kind": "news",
+          "title": "First phase reported on track for the third quarter of 2026",
+          "summary": "The National reports the first 200 MW was expected to be ready in the third quarter of 2026.",
+          "source_url": "https://www.thenationalnews.com/business/2025/12/05/stargate-uaes-first-phase-to-be-completed-in-third-quarter-of-2026",
+          "source_title": "The National: Stargate UAE first phase"
+        }
+      ]
+    },
+    {
+      "id": "sa-xai-humain",
+      "company_slug": "xai",
+      "name": "xAI and HUMAIN data centers",
+      "city": "Not disclosed",
+      "country": "SA",
+      "locality": "Not disclosed",
+      "status": "announced",
+      "announced_year": 2025,
+      "announced_date": "2025-11-19",
+      "source_url": "https://x.ai/news/grok-goes-global",
+      "source_title": "xAI: Grok goes Global with KSA (19 Nov 2025)",
+      "source_lang": "en",
+      "notes": "A framework agreement to design, build and operate GPU data centers in Saudi Arabia. xAI's page gives no site or capacity; press reports from the announcement say 500 MW.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "sa-aws-region",
+      "company_slug": "amazon",
+      "name": "AWS Saudi Arabia region",
+      "city": "Not disclosed",
+      "country": "SA",
+      "locality": "Not disclosed",
+      "status": "construction",
+      "announced_year": 2024,
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
+      "source_title": "Amazon: AWS to launch first region in Saudi Arabia by December 2026 (31 Aug 2026)",
+      "source_lang": "en",
+      "notes": "Amazon said in August 2026 that the region was on track to launch in December 2026; a launch notice was not found. It also plans up to 50 MW with HUMAIN in a separate AI Zone by 2028.",
+      "captured_at": "2026-12-30"
+    },
+    {
+      "id": "th-google-chonburi",
+      "company_slug": "google",
+      "name": "Google Chonburi data centre",
+      "city": "Chonburi",
+      "country": "TH",
+      "subdivision": "TH-20",
+      "locality": "Chonburi",
+      "status": "announced",
+      "announced_year": 2024,
+      "source_url": "https://datacenters.google/locations/",
+      "source_title": "Google Data Centers: Locations (list of active and in-development sites)",
+      "source_lang": "en",
+      "notes": "Google lists Chonburi as in development. It announced $1 billion for a Thai data centre and cloud region on 30 September 2024; that figure covers both, so it is not stored for the site.",
+      "captured_at": "2026-12-30",
+      "updates": [
+        {
+          "date": "2024-09-30",
+          "kind": "news",
+          "title": "Google announces $1 billion for Thailand",
+          "summary": "Reuters reports a data centre in Chonburi and a cloud region in Bangkok.",
+          "source_url": "https://uk.finance.yahoo.com/news/google-invest-1-billion-thai-121038703.html",
+          "source_title": "Reuters via Yahoo Finance: Google to invest $1 billion in Thai data centre"
+        }
+      ]
     }
   ],
   "responses": [

@@ -6405,6 +6405,25 @@ button.depth-chip:focus-visible {
 }
 
 /* ===================== International view (v6) ===================== */
+.world-compare { margin: 0 0 1rem; border-bottom: 1px solid var(--border); }
+.world-compare h3 { margin: 0; font-size: var(--fs-lg); }
+.world-compare p { margin: .25rem 0; }
+.world-compare summary { cursor: pointer; padding: .5rem 0; color: var(--accent); }
+.world-compare-table { width: 100%; border-collapse: collapse; }
+.world-compare-table th, .world-compare-table td { padding: .5rem 1rem .5rem 0; text-align: left; vertical-align: baseline; border-top: 1px solid var(--border); }
+.world-compare-table thead th { border-top: 0; font-size: var(--fs-sm); color: var(--text-muted); }
+.world-compare-table tbody th { width: 22%; }
+.world-compare-figure { width: 14%; font-size: var(--fs-lg); font-weight: 600; font-variant-numeric: tabular-nums; }
+.world-compare .world-compare-note { margin: .25rem 0 .75rem; font-size: var(--fs-sm); }
+@media (max-width: 699px) {
+  .world-compare { margin-bottom: .5rem; }
+  .world-compare summary { min-height: 44px; padding: 0; align-content: center; }
+  .world-compare-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .world-compare-table tr { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; padding: .6rem 0; border-top: 1px solid var(--border); }
+  .world-compare-table tbody th, .world-compare-table td { width: auto; padding: .1rem 0; border: 0; }
+  .world-compare-table tbody th, .world-compare-words { grid-column: 1 / -1; }
+  .world-compare-figure::after { content: " " attr(data-label); font-size: var(--fs-sm); font-weight: 400; color: var(--text-muted); }
+}
 .world-cards {
   list-style: none;
   padding: 0;

@@ -95,6 +95,8 @@ COMPANY_SLUGS: tuple[str, ...] = (
     "lg-uplus",
     "ecodatacenter",
     "cloudhq",
+    "digital-realty",
+    "vantage",
     "pampa-energia",
 )
 
@@ -155,6 +157,8 @@ CompanySlug = Literal[
     "lg-uplus",
     "ecodatacenter",
     "cloudhq",
+    "digital-realty",
+    "vantage",
     "pampa-energia",
 ]
 # withdrawn (#78): the operator abandoned the site. The record stays, as
@@ -480,6 +484,13 @@ COUNTRIES: dict[str, str] = {
     "IT": "Italy",
     "AT": "Austria",
     "PT": "Portugal",
+    "CH": "Switzerland",
+    "PL": "Poland",
+    "NZ": "New Zealand",
+    "ID": "Indonesia",
+    "TH": "Thailand",
+    "AE": "United Arab Emirates",
+    "SA": "Saudi Arabia",
 }
 # ISO 3166-1 "exceptionally reserved" code; supranational policies only.
 SUPRANATIONAL: dict[str, str] = {"EU": "European Union"}
@@ -558,6 +569,32 @@ SUBDIVISIONS: dict[str, str] = {
     "AT-1": "Burgenland",
     "ES-CT": "Catalonia",
     "DE-HE": "Hesse",
+    "NL-GR": "Groningen",
+    "NL-NH": "North Holland",
+    "DE-BB": "Brandenburg",
+    "DE-NW": "North Rhine-Westphalia",
+    "AT-3": "Lower Austria",
+    "AT-4": "Upper Austria",
+    "NO-18": "Nordland",
+    "NO-40": "Telemark",
+    "PT-15": "Setúbal",
+    "DK-83": "Southern Denmark",
+    "DK-84": "Capital Region of Denmark",
+    "DK-85": "Zealand",
+    "FR-33": "Gironde",
+    "BR-SP": "São Paulo",
+    "TW-CHA": "Changhua",
+    "TW-TAO": "Taoyuan",
+    "MY-10": "Selangor",
+    "MY-05": "Negeri Sembilan",
+    "AU-QLD": "Queensland",
+    "PL-14": "Masovia",
+    "NZ-AUK": "Auckland",
+    "ID-JB": "West Java",
+    "AE-AZ": "Abu Dhabi",
+    "TH-20": "Chonburi",
+    "CH-ZH": "Zurich",
+    "CH-SH": "Schaffhausen",
 }
 # What a first-level subdivision is called, for labels.
 SUBDIVISION_TERMS: dict[str, str] = {
@@ -567,6 +604,9 @@ SUBDIVISION_TERMS: dict[str, str] = {
     "JP": "prefecture", "KR": "province", "IN": "state",
     "MX": "state", "ES": "autonomous community", "BE": "region",
     "NL": "province", "IT": "region", "AT": "state", "DE": "state",
+    "NO": "county", "PT": "district", "DK": "region", "BR": "state",
+    "TW": "county", "MY": "state", "PL": "voivodeship", "NZ": "region",
+    "ID": "province", "AE": "emirate", "TH": "province", "CH": "canton",
 }
 NO_SUBDIVISION_COUNTRIES: tuple[str, ...] = ("SG",)
 CURRENCIES: tuple[str, ...] = (
@@ -578,6 +618,7 @@ LANGUAGES: dict[str, str] = {
     "ga": "Irish", "es": "Spanish", "ja": "Japanese", "ko": "Korean", "hi": "Hindi", "nl": "Dutch",
     "nb": "Norwegian Bokmål", "nn": "Norwegian Nynorsk", "ms": "Malay", "da": "Danish",
     "pt": "Portuguese", "zh": "Chinese", "de": "German", "it": "Italian", "ca": "Catalan",
+    "pl": "Polish", "id": "Indonesian", "th": "Thai", "ar": "Arabic",
 }
 TRANSLATION_SOURCES: tuple[str, ...] = ("official", "human", "machine")
 TranslationSource = Literal["official", "human", "machine"]
@@ -2910,10 +2951,27 @@ class Country(_EvidenceRecord):
         return self
 
 
+class RuleCohort(_StrictBase):
+    """One side of the US/abroad comparison: government rules in effect."""
+
+    rules: int = Field(ge=0)
+    national: int = Field(ge=0, description="Rules made by the national or federal government.")
+    principles: dict[PolicyPrinciple, int] = Field(description="Rules carrying each principle (a rule carries up to three).")
+    pauses: int = Field(ge=0, description="Moratoriums and bans enacted, with no recorded end.")
+
+
+class InternationalComparison(_StrictBase):
+    us: RuleCohort
+    abroad: RuleCohort
+
+
 class InternationalPayload(_StrictBase):
     """Every non-US record, in one lazy file (owner decision, 2026-10-19)."""
 
     generated_at: Date
+    comparison: Optional[InternationalComparison] = Field(
+        default=None, description="Built by refresh.py from both payloads. Never curated in the seed.",
+    )
     countries: list[Country]
     policies: list[Policy] = Field(default_factory=list)
     moratoriums: list[Moratorium] = Field(default_factory=list)

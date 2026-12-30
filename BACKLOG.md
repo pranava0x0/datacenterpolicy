@@ -2298,7 +2298,6 @@ Chrome: `get_page_text`, or `javascript_tool` with a normalised
 ## International ordinances, 2026-12-30: leads not yet recorded
 
 Shipped: 21 rules and 5 pauses, with NL, IT, AT and PT added as countries.
-Evidence rows are in `notes/refresh/2026-12-30/international-evidence.jsonl`.
 Quotes on five sites were read in a browser or a page reader because the
 scripted check cannot open them: retsinformation.dk, eduskunta.fi,
 diariodarepublica.pt, planning.vic.gov.au and boe.es.
@@ -2310,28 +2309,43 @@ diariodarepublica.pt, planning.vic.gov.au and boe.es.
   scheme (two-month scrutiny ended about 21 November 2026; entry into force
   not confirmed); SE and NO grid pauses (30 June and 1 August 2027);
   NL national data-centre plan (expected January 2027). **high**
-- **NL local bans without an official final text:** Amsterdam data-centre plan
-  (June 2025), Zaanstad chapter 22h (May 2026), Oldambt preparatory decision
-  (June 2026), Westland (18-month ban from April 2025, Gemeenteblad 2025
+- **NL local bans without an official final text:** Zaanstad chapter 22h (May
+  2026), Oldambt ban (the municipality's 1 September 2026 decision list exempts
+  a Winschoten plot from it; the ban text itself was not found), Westland (18-month ban from April 2025, Gemeenteblad 2025
   174785; what replaced it was not found). **medium**
 - **KR:** AIDC Act enforcement decree draft (notice 20 November to 30 December
   2026; would exempt sites up to 50 MW outside the capital region from the grid
-  impact assessment), grid impact assessment in force 16 November 2026, Incheon
-  2024 planning ordinance. Ministry pages did not load. **medium**
-- **AU:** national Expectations (23 March 2026), Queensland's move to take
-  approvals from councils (October 2026), and the text of Victoria's Statement
+  impact assessment), the ministry's own text of Notice 2026-284, Incheon 2024
+  planning ordinance. Ministry pages did not load. **medium**
+- **AU:** national Expectations (23 March 2026), the Queensland framework text
+  and the 27 November 2026 Gazette notice on Kogan (the 60-business-day pause
+  ends about 2 March 2027), and the text of Victoria's Statement
   of Expectations; the official pages did not load. **medium**
-- **Primary text wanted:** AT Burgenland regulation (state law gazette) and the
-  federal EIA bill; BE Walloon framework; IT Lombardy L.R. 11/2026 and its
+- **Primary text wanted:** AT federal EIA bill (805 d.B., in committee); BE Walloon framework; IT Lombardy L.R. 11/2026 and its
   November 2026 changes; FR article 35 on water-stressed areas. **medium**
 - **Other leads:** MY Johor approval terms (only press reports found); JP Tokyo
-  Metropolitan guideline (March 2026); CH Zürich waste-heat rule and Beringen;
+  Metropolitan guideline (March 2026); CH Beringen;
   DE Eisenach plan withdrawn (July 2026) and Groß-Gerau (February 2026);
   PL Dobre zoning change (August 2026); PT decree on renewable supply;
   BE Google Farciennes stop order and Écaussinnes permit refusal. **low**
 - **Archive:** the Internet Archive refused new saves from the cloud session,
   so pages without an earlier snapshot are still `pending` or `failed` in
   `source_archive.json`; rerun `scripts/archive_sources.py --lookup 60 --save`. **medium**
+- **Held until official wording is read:** TH seven-tier framework (Cabinet,
+  10 November 2026), Queensland's framework announcement (October 2026) and the
+  final KR grid impact notice (in effect 16 November 2026, pass mark 75 for
+  capital-region data centres). Only law-firm and press accounts opened. The KR
+  Act is on law.go.kr, which loads intermittently. **high**
+- **Next leads by country.**
+  Still to source: SA draft efficiency regulation (November 2026) and Global AI
+  Hub Law draft; ID draft presidential regulation; PH Executive Order 119; VN
+  Decree 243/2026; NZ government principles for the sector (July 2026) and the
+  Electricity Authority's large-load connection rules; TH government pages for
+  the September pause and the November framework; sites by CoreWeave (Denmark),
+  Vantage (Milan), CyrusOne, EdgeConneX, Equinix, STACK and NTT, and TikTok at
+  Pecém (BR); a company page for Western Downs (AU). Site pages with old last
+  updates need a status check: Roskilde, Høje-Taastrup, Staffanstorp, Taoyuan,
+  northern Taiwan, Hortolândia and Sumaré. **medium**
 - US Technology Prosperity Deals (GB, JP, KR, SE, FI, AR) are cooperation
   memoranda. The Swedish and Finnish texts were read and set no data-center
   siting or energy terms, so none is recorded as a rule. **note**

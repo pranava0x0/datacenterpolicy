@@ -217,3 +217,46 @@ def test_every_used_currency_has_a_rate_or_is_documented_rateless() -> None:
     used = {m["currency"] for k in ("projects", "policies") for r in SEED[k]
             for m in [r.get("claimed_investment") or r.get("value")] if m}
     assert used <= rates | rateless, used - rates - rateless
+
+
+def _compare_rows() -> list[tuple[str, str, str]]:
+    block = re.search(r"const WORLD_COMPARE_ROWS = \[(.*?)\n\];", (ROOT / "docs" / "app.js").read_text(), re.S)
+    assert block
+    return re.findall(r'\["([^"]+)", "([^"]+)", "([^"]+)"\]', block.group(1))
+
+
+def test_us_comparison_is_built_never_curated() -> None:
+    """Both sides are counted from the records, by one rule."""
+    assert "comparison" not in SEED
+    built = json.loads((ROOT / "docs" / "data" / "international.json").read_text())["comparison"]
+    us = json.loads((ROOT / "data" / "seed" / "policies.json").read_text())["policies"]
+    home = json.loads((ROOT / "docs" / "data" / "home.json").read_text())["totals"]
+    for side, policies in (("us", us), ("abroad", SEED["policies"])):
+        # A company's own plan is never a government rule, whatever place it covers.
+        rules = [
+            p for p in policies
+            if p["status"] == "in_effect" and p["scope"] != "company" and p["instrument"] != "company_plan"
+        ]
+        assert built[side]["rules"] == len(rules)
+        for key, n in built[side]["principles"].items():
+            assert n == sum(key in p["principles"] for p in rules), (side, key)
+    assert built["us"]["pauses"] == home["moratoriums_enacted"]
+
+
+def test_us_comparison_wording_holds_and_links_real_records() -> None:
+    """The curated words beside each figure must stay true as records change."""
+    rows = _compare_rows()
+    assert len(rows) >= 5
+    cmp = json.loads((ROOT / "docs" / "data" / "international.json").read_text())["comparison"]
+    ids = {r["id"]: r for k in ("policies", "moratoriums") for r in SEED[k]}
+    for _, key, text in rows:
+        assert key in {"national", "pauses"} or key in schema.POLICY_PRINCIPLES, key
+        for rid, _label in re.findall(r"\{([^|}]+)\|([^}]+)\}", text):
+            assert rid in ids, rid
+            assert ids[rid]["status"] != "failed" and not ids[rid].get("lifted_date"), rid
+    abroad = cmp["abroad"]["principles"]
+    assert abroad["new_power"] == max(abroad.values()), "row says it is the most common topic abroad"
+    share = {side: {k: n / cmp[side]["rules"] for k, n in cmp[side]["principles"].items()} for side in ("us", "abroad")}
+    # The lead sentence names which side covers each topic more often.
+    assert share["abroad"]["new_power"] > share["us"]["new_power"]
+    assert share["us"]["pay_own_way"] > share["abroad"]["pay_own_way"]

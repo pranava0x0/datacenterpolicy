@@ -25,6 +25,14 @@
       "note": "No snapshot found. Not yet saved."
     },
     {
+      "url": "http://telemarkfylke.no/no/meny/tjenester/klima/sirkulare-telemark-2030/telemarksportefoljen/gromstul/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260317120444/https://telemarkfylke.no/no/meny/tjenester/klima/sirkulare-telemark-2030/telemarksportefoljen/gromstul/",
+      "snapshot_at": "2026-03-17T12:04:44Z"
+    },
+    {
       "url": "http://www.hartcountyga.gov/documents/bocminutes/REG%20MTG%20MIN%205.26.26.pdf",
       "first_cited_at": "2026-11-07",
       "status": "archived",
@@ -212,9 +220,9 @@
     {
       "url": "https://ajuntament.barcelona.cat/premsa/2026/12/18/barcelona-suspen-temporalment-la-concessio-de-llicencies-per-a-la-installacio-de-centres-de-processament-de-dades/",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://alabamanewscenter.com/2025/09/23/meta-to-expand-montgomery-alabama-data-hub-pushing-total-investment-to-1-5-billion/",
@@ -665,9 +673,9 @@
     {
       "url": "https://beteve.cat/politica/barcelona-veta-noves-empreses-ia-elabora-pla-usos/",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://bigrapidstownshipmi.gov/wp-content/uploads/2026/02/Data-Center-Moratorium.pdf",
@@ -1691,9 +1699,9 @@
     {
       "url": "https://data.stortinget.no/eksport/voteringer?sakid=200424",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://datacenterbans.com/",
@@ -2379,12 +2387,28 @@
       "snapshot_at": "2026-05-14T07:58:07Z"
     },
     {
+      "url": "https://datacenters.google/locations/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261224041200/https://datacenters.google/locations/",
+      "snapshot_at": "2026-12-24T04:12:00Z"
+    },
+    {
       "url": "https://datacenters.google/locations/berkeley-county-south-carolina/",
       "first_cited_at": "2026-06-18",
       "status": "archived",
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20251015222449/https://datacenters.google/locations/berkeley-county-south-carolina/",
       "snapshot_at": "2025-10-15T22:24:49Z"
+    },
+    {
+      "url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261130012643/https://datacenters.google/locations/eemshaven-netherlands-var/",
+      "snapshot_at": "2026-11-30T01:26:43Z"
     },
     {
       "url": "https://datacenters.google/locations/ellis-county-texas/",
@@ -2395,12 +2419,28 @@
       "snapshot_at": "2025-10-15T22:25:34Z"
     },
     {
+      "url": "https://datacenters.google/locations/fredericia-denmark/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261217202708/https://datacenters.google/locations/fredericia-denmark/",
+      "snapshot_at": "2026-12-17T20:27:08Z"
+    },
+    {
       "url": "https://datacenters.google/locations/georgia/",
       "first_cited_at": "2026-11-07",
       "status": "archived",
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261112041759/https://datacenters.google/locations/georgia/",
       "snapshot_at": "2026-11-12T04:17:59Z"
+    },
+    {
+      "url": "https://datacenters.google/locations/hanau-germany/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261130012740/https://datacenters.google/locations/hanau-germany/",
+      "snapshot_at": "2026-11-30T01:27:40Z"
     },
     {
       "url": "https://datacenters.google/locations/henderson-nevada/",
@@ -2515,6 +2555,14 @@
       "snapshot_at": "2026-11-12T16:07:56Z"
     },
     {
+      "url": "https://datacenters.google/locations/taiwan/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261203114706/https://datacenters.google/locations/taiwan/",
+      "snapshot_at": "2026-12-03T11:47:06Z"
+    },
+    {
       "url": "https://datacenters.google/locations/tennessee/",
       "first_cited_at": "2026-11-07",
       "status": "archived",
@@ -2545,6 +2593,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261109234106/https://datacenters.google/locations/virginia/",
       "snapshot_at": "2026-11-09T23:41:06Z"
+    },
+    {
+      "url": "https://datacenters.google/locations/winschoten/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261130012713/https://datacenters.google/locations/winschoten/",
+      "snapshot_at": "2026-11-30T01:27:13Z"
     },
     {
       "url": "https://datacenters.google/morgan-county-indiana/",
@@ -2675,6 +2731,13 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261016210754/https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada",
       "snapshot_at": "2026-10-16T21:07:54Z"
+    },
+    {
+      "url": "https://digitalpolicyalert.org/event/43600-data-centre-business-policy-committee-paused-data-centre-projects-pending-new-national-siting-and-environmental-standards",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://diovanefranco.com.br/jurisprudencia-ambiental/data-center-no-pecem-justica-federal-nega-liminar-por-eiarima-e-consulta-previa/",
@@ -3585,9 +3648,9 @@
     {
       "url": "https://hallandwilcox.com.au/news/sustainable-data-centre-action-plan-new-every-water-and-planning-requirements/",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://hayward-ca.gov/business/for-developers/data-center-development-applications",
@@ -4484,12 +4547,43 @@
       "note": "No snapshot found. Not yet saved."
     },
     {
+      "url": "https://local.microsoft.com/blog/bornasco-datacenter-construction-update/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260904205616/https://local.microsoft.com/blog/bornasco-datacenter-construction-update/",
+      "snapshot_at": "2026-09-04T20:56:16Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/byggeriet-er-startet-i-roskilde/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260817231835/https://local.microsoft.com/blog/byggeriet-er-startet-i-roskilde/",
+      "snapshot_at": "2026-08-17T23:18:35Z"
+    },
+    {
       "url": "https://local.microsoft.com/blog/celebrating-10-years-in-boydton/",
       "first_cited_at": "2026-06-18",
       "status": "archived",
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260508084753/https://local.microsoft.com/blog/celebrating-10-years-in-boydton/",
       "snapshot_at": "2026-05-08T08:47:53Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/celebrating-completion-of-a-new-ai-focused-datacenter-in-busan/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260512030903/https://local.microsoft.com/blog/celebrating-completion-of-a-new-ai-focused-datacenter-in-busan/",
+      "snapshot_at": "2026-05-12T03:09:03Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/continued-construction-on-the-data-center-in-staffanstorp/",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://local.microsoft.com/blog/environmental-planning-update-for-proposed-wellington-datacenter-site/",
@@ -4528,12 +4622,44 @@
       "snapshot_at": "2026-08-07T10:57:50Z"
     },
     {
+      "url": "https://local.microsoft.com/blog/jawa-barat-datacenter-project-overview/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260713092309/https://local.microsoft.com/blog/jawa-barat-datacenter-project-overview/",
+      "snapshot_at": "2026-07-13T09:23:09Z"
+    },
+    {
       "url": "https://local.microsoft.com/blog/jigginstown-datacentre-project-update/",
       "first_cited_at": "2026-10-19",
       "status": "archived",
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260612201704/https://local.microsoft.com/blog/jigginstown-datacentre-project-update/",
       "snapshot_at": "2026-06-12T20:17:04Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/langley-datacentre-planning-update/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261215185901/https://local.microsoft.com/blog/langley-datacentre-planning-update/",
+      "snapshot_at": "2026-12-15T18:59:01Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/luhzu-datacenter-construction-update/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260818152057/https://local.microsoft.com/blog/luhzu-datacenter-construction-update/",
+      "snapshot_at": "2026-08-18T15:20:57Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/microsoft-bouwt-aan-toekomstbestendige-datacentercampus-in-middenmeer/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261207142930/https://local.microsoft.com/blog/microsoft-bouwt-aan-toekomstbestendige-datacentercampus-in-middenmeer/",
+      "snapshot_at": "2026-12-07T14:29:30Z"
     },
     {
       "url": "https://local.microsoft.com/blog/microsoft-breaks-ground-on-la-porte-datacenter-project/",
@@ -4544,6 +4670,14 @@
       "snapshot_at": "2026-07-20T00:59:56Z"
     },
     {
+      "url": "https://local.microsoft.com/blog/microsoft-will-start-building-its-datacenter-in-hoje-taastrup/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260518031408/https://local.microsoft.com/blog/microsoft-will-start-building-its-datacenter-in-hoje-taastrup/",
+      "snapshot_at": "2026-05-18T03:14:08Z"
+    },
+    {
       "url": "https://local.microsoft.com/blog/newalbany-datacenter-construction-update/",
       "first_cited_at": "2026-11-14",
       "status": "archived",
@@ -4552,11 +4686,43 @@
       "snapshot_at": "2026-10-25T06:33:48Z"
     },
     {
+      "url": "https://local.microsoft.com/blog/newport-imperial-park-datacentre-construction-overview/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261213104442/https://local.microsoft.com/blog/newport-imperial-park-datacentre-construction-overview/",
+      "snapshot_at": "2026-12-13T10:44:42Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/northwest-hortolandia-datacenter-construction-update/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260924165042/https://local.microsoft.com/blog/northwest-hortolandia-datacenter-construction-update/",
+      "snapshot_at": "2026-09-24T16:50:42Z"
+    },
+    {
       "url": "https://local.microsoft.com/blog/opening-doors-to-opportunity-in-olievenhoutbosch/",
       "first_cited_at": "2026-10-19",
       "status": "pending",
       "checked_at": "2026-12-22",
       "note": "No snapshot found. Not yet saved."
+    },
+    {
+      "url": "https://local.microsoft.com/blog/ozarow-mazowiecki-datacenter-project-updates/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260905111503/https://local.microsoft.com/blog/ozarow-mazowiecki-datacenter-project-updates/",
+      "snapshot_at": "2026-09-05T11:15:03Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/park-royal-datacentre-construction-overview/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260711151802/https://local.microsoft.com/blog/park-royal-datacentre-construction-overview/",
+      "snapshot_at": "2026-07-11T15:18:02Z"
     },
     {
       "url": "https://local.microsoft.com/blog/person-county-datacenter-project/",
@@ -4567,12 +4733,74 @@
       "snapshot_at": "2026-10-26T21:16:51Z"
     },
     {
+      "url": "https://local.microsoft.com/blog/san-bovio-datacenter-construction-update/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261111084202/https://local.microsoft.com/blog/san-bovio-datacenter-construction-update/",
+      "snapshot_at": "2026-11-11T08:42:02Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/settimo-milanese-datacenter-project-overview/",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
+      "url": "https://local.microsoft.com/blog/skelton-grange-leeds-datacentre-planning-application/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260916155404/https://local.microsoft.com/blog/skelton-grange-leeds-datacentre-planning-application/",
+      "snapshot_at": "2026-09-16T15:54:04Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/southwest-hortolandia-datacenter-construction-update/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260817172129/https://local.microsoft.com/blog/southwest-hortolandia-datacenter-construction-update/",
+      "snapshot_at": "2026-08-17T17:21:29Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/sumare-east-datacenter-construction-update/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260715160511/https://local.microsoft.com/blog/sumare-east-datacenter-construction-update/",
+      "snapshot_at": "2026-07-15T16:05:11Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/taoyuan-datacenter-construction-update/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260713092632/https://local.microsoft.com/blog/taoyuan-datacenter-construction-update/",
+      "snapshot_at": "2026-07-13T09:26:32Z"
+    },
+    {
       "url": "https://local.microsoft.com/blog/understanding-microsoft-datacenters-in-central-washington/",
       "first_cited_at": "2026-05-14",
       "status": "archived",
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260416140748/https://local.microsoft.com/blog/understanding-microsoft-datacenters-in-central-washington/",
       "snapshot_at": "2026-04-16T14:07:48Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/vosendorf-datacenter-construction-updates/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261209055339/https://local.microsoft.com/blog/vosendorf-datacenter-construction-updates/",
+      "snapshot_at": "2026-12-09T05:53:39Z"
+    },
+    {
+      "url": "https://local.microsoft.com/blog/westgate-datacentre-project-overview/",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://local.microsoft.com/communities/americas/greater-phoenix/",
@@ -4599,12 +4827,36 @@
       "snapshot_at": "2026-09-28T13:25:46Z"
     },
     {
+      "url": "https://local.microsoft.com/communities/asia-pacific/malaysia/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261208142816/https://local.microsoft.com/communities/asia-pacific/malaysia/",
+      "snapshot_at": "2026-12-08T14:28:16Z"
+    },
+    {
+      "url": "https://local.microsoft.com/communities/emea/germany/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261009135058/https://local.microsoft.com/communities/emea/germany/",
+      "snapshot_at": "2026-10-09T13:50:58Z"
+    },
+    {
       "url": "https://local.microsoft.com/communities/emea/south-africa/",
       "first_cited_at": "2026-11-16",
       "status": "archived",
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261019140841/https://local.microsoft.com/communities/emea/south-africa/",
       "snapshot_at": "2026-10-19T14:08:41Z"
+    },
+    {
+      "url": "https://local.microsoft.com/communities/emea/spain/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260720131941/https://local.microsoft.com/communities/emea/spain/",
+      "snapshot_at": "2026-07-20T13:19:41Z"
     },
     {
       "url": "https://local.microsoft.com/communities/emea/united-kingdom/",
@@ -5392,6 +5644,20 @@
       "snapshot_at": "2026-10-27T15:44:22Z"
     },
     {
+      "url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261221_87/LGBLA_BU_20261221_87.html",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
+      "url": "https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_BU_20261223_99/LGBLA_BU_20261223_99.html",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
       "url": "https://ohiohouse.gov/committees/energy/bills/hb15",
       "first_cited_at": "2026-11-16",
       "status": "archived",
@@ -5502,6 +5768,14 @@
       "checked_at": "2026-12-22",
       "wayback_url": "https://web.archive.org/web/20261105101920/https://openai.com/index/grid-protectors-program/",
       "snapshot_at": "2026-11-05T10:19:20Z"
+    },
+    {
+      "url": "https://openai.com/index/introducing-stargate-uae/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261217100938/https://openai.com/index/introducing-stargate-uae/",
+      "snapshot_at": "2026-12-17T10:09:38Z"
     },
     {
       "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/",
@@ -5662,6 +5936,13 @@
       "snapshot_at": "2026-10-19T23:56:25Z"
     },
     {
+      "url": "https://planningalerts.com.au/news/kogan-data-centre-ministerial-hold-dec-2026",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
       "url": "https://porthurontownship.org/getattachment/1a6c88eb-e3b7-4ffd-8324-b5ee954de468/20260921.aspx",
       "first_cited_at": "2026-11-07",
       "status": "pending",
@@ -5691,6 +5972,13 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261114091037/https://portscampus.com/updates/",
       "snapshot_at": "2026-11-14T09:10:37Z"
+    },
+    {
+      "url": "https://portugalglobal.pt/en/news/2026/maio/microsoft-startcampus-expansion-plans-unveiled-by-nscale/",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://ppc.land/meta-data-center-impacts-local-water-supply-in-newton-county/",
@@ -5730,6 +6018,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260723025003/https://press.aboutamazon.com/aws/2024/1/aws-plans-to-invest-2-26-trillion-yen-into-its-japanese-cloud-infrastructure-by-2027",
       "snapshot_at": "2026-07-23T02:50:03Z"
+    },
+    {
+      "url": "https://press.aboutamazon.com/aws/2026/1/aws-launches-aws-european-sovereign-cloud-and-announces-expansion-across-europe",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261215193141/https://press.aboutamazon.com/aws/2026/1/aws-launches-aws-european-sovereign-cloud-and-announces-expansion-across-europe",
+      "snapshot_at": "2026-12-15T19:31:41Z"
     },
     {
       "url": "https://press.aboutamazon.com/aws/2026/9/how-amazon-is-helping-protect-water-resources-in-eastern-oregon",
@@ -6180,11 +6476,19 @@
       "note": "No snapshot found. Not yet saved."
     },
     {
+      "url": "https://reneweconomy.com.au/state-orders-60-day-freeze-on-huge-data-centre-plans-amid-community-backlash/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261206052315/https://reneweconomy.com.au/state-orders-60-day-freeze-on-huge-data-centre-plans-amid-community-backlash/",
+      "snapshot_at": "2026-12-06T05:23:15Z"
+    },
+    {
       "url": "https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2026-9531/1/bijlage/exb-2026-9531.pdf",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://restofworld.org/2024/microsoft-data-center-india-mekaguda-industrial-waste/",
@@ -6426,6 +6730,11 @@
       "snapshot_at": "2026-10-03T16:57:20Z"
     },
     {
+      "url": "https://sera.gov.sa/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
+    },
+    {
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221165/102362#page=1",
       "first_cited_at": "2026-11-16",
       "status": "pending"
@@ -6449,6 +6758,13 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261001103245/https://sfyimby.com/2026/07/large-data-center-proposed-to-fill-vacant-site-at-5977-silver-creek-valley-road-in-san-jose.html",
       "snapshot_at": "2026-10-01T10:32:45Z"
+    },
+    {
+      "url": "https://sh.ch/CMS/get/file/11e821e0-3224-4695-b61d-fd3766224ee7",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://signalcleveland.org/cleveland-data-center-moratorium-city-council/",
@@ -7042,6 +7358,13 @@
       "snapshot_at": "2026-12-03T08:57:15Z"
     },
     {
+      "url": "https://uk.finance.yahoo.com/news/google-invest-1-billion-thai-121038703.html",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
       "url": "https://unioncountyiowa.gov/wp-content/uploads/2026/04/2026-03-25.pdf",
       "first_cited_at": "2026-11-07",
       "status": "archived",
@@ -7136,6 +7459,14 @@
       "status": "pending",
       "checked_at": "2026-12-22",
       "note": "No snapshot found. Not yet saved."
+    },
+    {
+      "url": "https://vantage-dc.com/news/altarea-and-vantage-data-centers-announce-strategic-partnership-to-develop-ai-and-cloud-data-center-campus-in-france/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261010235611/https://vantage-dc.com/news/altarea-and-vantage-data-centers-announce-strategic-partnership-to-develop-ai-and-cloud-data-center-campus-in-france/",
+      "snapshot_at": "2026-10-10T23:56:11Z"
     },
     {
       "url": "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
@@ -7936,6 +8267,14 @@
       "snapshot_at": "2026-05-21T07:35:03Z"
     },
     {
+      "url": "https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261206135324/https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
+      "snapshot_at": "2026-12-06T13:53:24Z"
+    },
+    {
       "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
       "first_cited_at": "2026-05-14",
       "status": "archived",
@@ -8038,6 +8377,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261206153503/https://www.aboutamazon.eu/news/amazon-web-services/local-community-buildings-in-ireland-to-be-heated-by-amazon-data-centre",
       "snapshot_at": "2026-12-06T15:35:03Z"
+    },
+    {
+      "url": "https://www.aboutamazon.eu/news/aws/aws-in-germany",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261023091741/https://www.aboutamazon.eu/news/aws/aws-in-germany",
+      "snapshot_at": "2026-10-23T09:17:41Z"
     },
     {
       "url": "https://www.aboutamazon.eu/news/aws/five-ways-aws-data-centres-benefit-local-communities-in-ireland",
@@ -8836,6 +9183,14 @@
       "snapshot_at": "2026-07-02T06:36:53Z"
     },
     {
+      "url": "https://www.bernama.com/en/general/news.php?id=2526940",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261119100911/https://www.bernama.com/en/general/news.php?id=2526940",
+      "snapshot_at": "2026-11-19T10:09:11Z"
+    },
+    {
       "url": "https://www.bigcountryhomepage.com/news/ai-boom-hits-abilene-as-new-website-raises-housing-growth-concerns/",
       "first_cited_at": "2026-08-03",
       "status": "failed",
@@ -8904,6 +9259,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261106105415/https://www.bisnow.com/news/washington-dc/data-center/prince-william-county-drastically-shrinks-by-right-data-center-map",
       "snapshot_at": "2026-11-06T10:54:15Z"
+    },
+    {
+      "url": "https://www.biz-up.at/artikel/spatenstich-fuer-google-rechenzentrum-in-kronstorf",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260714215312/https://www.biz-up.at/artikel/spatenstich-fuer-google-rechenzentrum-in-kronstorf",
+      "snapshot_at": "2026-07-14T21:53:12Z"
     },
     {
       "url": "https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/",
@@ -9111,16 +9474,17 @@
     {
       "url": "https://www.cachegop.com/post/cache-county-data-center-rules-moratorium-ends-dec-19",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.cachevalleydaily.com/news/logan-planning-commissioners-address-concerns-about-data-centers-bubble-bursting/article_b07a690f-5e63-4f76-b479-9ed412add922.html",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "archived",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "wayback_url": "https://web.archive.org/web/20261223203455/https://www.cachevalleydaily.com/news/logan-planning-commissioners-address-concerns-about-data-centers-bubble-bursting/article_b07a690f-5e63-4f76-b479-9ed412add922.html",
+      "snapshot_at": "2026-12-23T20:34:55Z"
     },
     {
       "url": "https://www.calvertcountymd.gov/3880/Data-Centers",
@@ -9374,9 +9738,9 @@
     {
       "url": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000022/22970/R8-7_sityohatugen.pdf",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.city.ishikari.hokkaido.jp/_res/projects/default_project/_page_/001/007/372/dc1.pdf",
@@ -10106,6 +10470,14 @@
       "snapshot_at": "2026-04-20T13:49:55Z"
     },
     {
+      "url": "https://www.datacenterdynamics.com/en/news/google-to-invest-55bn-in-data-centers-and-offices-in-germany/",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20260311120529/https://www.datacenterdynamics.com/en/news/google-to-invest-55bn-in-data-centers-and-offices-in-germany/",
+      "snapshot_at": "2026-03-11T12:05:29Z"
+    },
+    {
       "url": "https://www.datacenterdynamics.com/en/news/microsoft-backs-away-from-1bn-data-center-plans-in-licking-county-ohio/",
       "first_cited_at": "2026-08-03",
       "status": "archived",
@@ -10456,12 +10828,24 @@
       "snapshot_at": "2026-07-16T17:41:18Z"
     },
     {
+      "url": "https://www.digitalrealty.com/about/newsroom/press-releases/3416961/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
       "url": "https://www.djc.com/news/co/12177525.html",
       "first_cited_at": "2026-10-19",
       "status": "archived",
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260903183316/https://www.djc.com/news/co/12177525.html",
       "snapshot_at": "2026-09-03T18:33:16Z"
+    },
+    {
+      "url": "https://www.doe.gov.ae/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
     },
     {
       "url": "https://www.donaana.gov/about_us/economic_development_projects.php",
@@ -10546,6 +10930,11 @@
       "status": "pending"
     },
     {
+      "url": "https://www.ea.govt.nz/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
+    },
+    {
       "url": "https://www.easternecho.com/article/2026/08/ypsilanti-township-issues-land-use-moratorium-impacting-data-centers",
       "first_cited_at": "2026-10-19",
       "status": "archived",
@@ -10556,9 +10945,9 @@
     {
       "url": "https://www.ecologie.gouv.fr/politiques-publiques/loi-simplification-vie-economique-sve-mesures-urbanisme-construction",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.economicdevelopmentcr.com/data-centers",
@@ -10609,9 +10998,9 @@
     {
       "url": "https://www.eduskunta.fi/fi/lakihankkeiden-tietopaketit/sahkoverkkoon-liittymisen-priorisointi",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.eenews.net/articles/amazon-to-run-west-texas-data-center-on-massive-gas-plant/",
@@ -10619,6 +11008,11 @@
       "status": "pending",
       "checked_at": "2026-12-22",
       "note": "No snapshot found. Not yet saved."
+    },
+    {
+      "url": "https://www.egat.co.th/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
     },
     {
       "url": "https://www.eirgrid.ie",
@@ -10645,11 +11039,16 @@
       "snapshot_at": "2026-10-09T13:37:02Z"
     },
     {
+      "url": "https://www.elcom.admin.ch/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
+    },
+    {
       "url": "https://www.eldiarioar.com/politica/beneficios-30-anos-ley-super-rigi-inversiones-apuntan-centros-datos_1_13754809.html",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.eldiarioar.com/politica/gobierno-acepto-cambios-super-rigi-lograr-apoyo-bloques-aliados-senado_1_13482555.html",
@@ -10819,6 +11218,11 @@
       "snapshot_at": "2026-10-09T22:44:58Z"
     },
     {
+      "url": "https://www.erc.or.th/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
+    },
+    {
       "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
       "first_cited_at": "2026-12-21",
       "status": "pending",
@@ -10840,9 +11244,9 @@
     {
       "url": "https://www.estudio-ofarrell.com/sancion-del-regimen-de-incentivo-para-grandes-inversiones-en-nuevas-industrias-super-rigi-ley-27-847/",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.examiner.net/2026/12/09/news/h1-county-extends-data-center-moratorium-h1/",
@@ -10945,9 +11349,9 @@
     {
       "url": "https://www.fingrid.fi/ajankohtaista/tiedotteet/2026/sahkoverkkoon-liittamisen-etusijamenettely-tarvitaan-nopeasti-kayttoon",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.fingrid.fi/en/news/news/2026/fingrid-groups-half-year-report-1.1.30.6.2026/",
@@ -11247,9 +11651,9 @@
     {
       "url": "https://www.frankfurt-gestalten.de/vorlage/M_130_2026",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.frederickcountymd.gov/ArchiveCenter/ViewFile/Item/17236",
@@ -11427,6 +11831,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261130015218/https://www.googlecloudpresscorner.com/2026-06-02-Google-Breaks-Ground-on-Data-Center-in-Horndal,-Sweden",
       "snapshot_at": "2026-11-30T01:52:18Z"
+    },
+    {
+      "url": "https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261110140451/https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment",
+      "snapshot_at": "2026-11-10T14:04:51Z"
     },
     {
       "url": "https://www.gordoncountyga.gov/m/newsflash/Home/Detail/173",
@@ -11805,9 +12217,9 @@
     {
       "url": "https://www.gut-cert.de/de/news-reader/news-2026-12-enefg-und-edl-g-bundestag-beschliesst-novelle-zur-umsetzung-der-energieeffizienzrichtlinie",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.hankyung.com/article/2026092802101",
@@ -11819,9 +12231,9 @@
     {
       "url": "https://www.haslinger-nagele.com/uvp-g-novelle-2026-koennte-ein-grosser-wurf-werden/",
       "first_cited_at": "2026-12-30",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-30",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.hawaiipublicradio.org/text/local-news/2026-11-03/green-wins-second-term-as-hawaii-governor",
@@ -12489,14 +12901,6 @@
       "checked_at": "2026-12-22",
       "wayback_url": "https://web.archive.org/web/20261101063209/https://www.kgou.org/politics-and-government/2026-06-25/norman-city-council-enacts-data-center-moratorium",
       "snapshot_at": "2026-11-01T06:32:09Z"
-    },
-    {
-      "url": "https://www.kharn.kr/news/article.html?no=26588",
-      "first_cited_at": "2026-10-19",
-      "status": "archived",
-      "checked_at": "2026-12-19",
-      "wayback_url": "https://web.archive.org/web/20260810102809/https://kharn.kr/news/article.html?no=26588",
-      "snapshot_at": "2026-08-10T10:28:09Z"
     },
     {
       "url": "https://www.kildare-nationalist.ie/news/kildare-microsoft-data-centre-faces-local-opposition_arid-107867.html",
@@ -13396,6 +13800,13 @@
       "snapshot_at": "2026-10-26T21:17:15Z"
     },
     {
+      "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/thailand-overhauls-its-data-center-regulatory-framework",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
       "url": "https://www.mayerbrown.com/ja/insights/publications/2024/08/singapores-green-data-centre-roadmap-representing-a-necessary-intersection-between-digital-infrastructure-and-sustainability",
       "first_cited_at": "2026-10-19",
       "status": "archived",
@@ -14162,6 +14573,13 @@
       "snapshot_at": "2026-10-26T07:12:02Z"
     },
     {
+      "url": "https://www.notes.zh.ch/appl/zhlex_r.nsf/WebView/3B5992B8A18ACBFEC1258A8C002EEF41/$File/700.21_6.5.81_123.pdf",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
       "url": "https://www.nprillinois.org/economy-business/2026-04-24/champaign-county-board-approves-1-year-data-center-moratorium",
       "first_cited_at": "2026-10-19",
       "status": "archived",
@@ -14208,6 +14626,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261106211504/https://www.nscale.com/press-releases/nscale-microsoft-2025",
       "snapshot_at": "2026-11-06T21:15:04Z"
+    },
+    {
+      "url": "https://www.nscale.com/press-releases/nscale-microsoft-norway",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261207071428/https://www.nscale.com/press-releases/nscale-microsoft-norway",
+      "snapshot_at": "2026-12-07T07:14:28Z"
     },
     {
       "url": "https://www.nst.com.my/amp/business/corporate/2026/08/1505601/googles-us15bil-india-data-centre-project-battles-water-wildlife",
@@ -14843,6 +15269,11 @@
       "snapshot_at": "2026-10-04T20:55:21Z"
     },
     {
+      "url": "https://www.pln.co.id/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
+    },
+    {
       "url": "https://www.pmg-sc.com/progressive_journal/article_579ac91a-8a22-5cea-aec4-cdb4bcf2d33f.html",
       "first_cited_at": "2026-07-25",
       "status": "archived",
@@ -15004,6 +15435,11 @@
       "status": "pending",
       "checked_at": "2026-12-22",
       "note": "No snapshot found. Not yet saved."
+    },
+    {
+      "url": "https://www.pse.pl/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
     },
     {
       "url": "https://www.publicpower.org/periodical/article/imperial-irrigation-district-board-unanimously-approves-large-load-tariff",
@@ -15173,9 +15609,10 @@
     {
       "url": "https://www.retsinformation.dk/eli/lta/2026/866",
       "first_cited_at": "2026-12-30",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-30",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20261117190308/https://www.retsinformation.dk/eli/lta/2026/866",
+      "snapshot_at": "2026-11-17T19:03:08Z"
     },
     {
       "url": "https://www.retsinformation.dk/eli/lta/2026/892",
@@ -16067,6 +16504,11 @@
       "snapshot_at": "2025-10-10T16:12:06Z"
     },
     {
+      "url": "https://www.swissgrid.ch/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
+    },
+    {
       "url": "https://www.taipeitimes.com/News/biz/archives/2026/07/16/2003860797",
       "first_cited_at": "2026-12-18",
       "status": "archived",
@@ -16290,6 +16732,14 @@
       "snapshot_at": "2025-11-25T19:53:20Z"
     },
     {
+      "url": "https://www.thenationalnews.com/business/2025/12/05/stargate-uaes-first-phase-to-be-completed-in-third-quarter-of-2026",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261111180609/https://www.thenationalnews.com/business/2025/12/05/stargate-uaes-first-phase-to-be-completed-in-third-quarter-of-2026/",
+      "snapshot_at": "2026-11-11T18:06:09Z"
+    },
+    {
       "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/google-to-invest-usd-15-billion-in-vizag-data-center-largest-investment-outside-us",
       "first_cited_at": "2026-10-19",
       "status": "archived",
@@ -16494,6 +16944,11 @@
       "snapshot_at": "2026-11-17T21:32:51Z"
     },
     {
+      "url": "https://www.transpower.co.nz/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
+    },
+    {
       "url": "https://www.trentontwp.com/minutes/04.01.26-minutes.pdf",
       "first_cited_at": "2026-11-07",
       "status": "pending",
@@ -16545,6 +17000,11 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260731083040/https://www.ucs.org/about/news/metas-new-data-center-agreement-increases-risk-stranded-assets",
       "snapshot_at": "2026-07-31T08:30:40Z"
+    },
+    {
+      "url": "https://www.ure.gov.pl/",
+      "first_cited_at": "2026-10-19",
+      "status": "pending"
     },
     {
       "url": "https://www.utah.gov/pmn/files/1447725.pdf",
@@ -18566,6 +19026,21 @@
       "checked_at": "2026-12-22",
       "wayback_url": "https://web.archive.org/web/20261121003554/https://x.ai/news/anthropic-compute-partnership",
       "snapshot_at": "2026-11-21T00:35:54Z"
+    },
+    {
+      "url": "https://x.ai/news/grok-goes-global",
+      "first_cited_at": "2026-12-30",
+      "status": "archived",
+      "checked_at": "2026-12-30",
+      "wayback_url": "https://web.archive.org/web/20261109135632/https://x.ai/news/grok-goes-global",
+      "snapshot_at": "2026-11-09T13:56:32Z"
+    },
+    {
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-106431.html",
+      "first_cited_at": "2026-12-30",
+      "status": "pending",
+      "checked_at": "2026-12-30",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-124836.html",

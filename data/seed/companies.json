@@ -305,6 +305,24 @@
       "summary": "Argentine power generator and gas producer, tracked for its chairman's public offer of 800 MW of generation for a data centre in Vaca Muerta. It is not a data-centre developer and no site has been named.",
       "last_reviewed": "2026-10-19",
       "international_only": true
+    },
+    {
+      "slug": "digital-realty",
+      "name": "Digital Realty",
+      "hq": "Austin, TX",
+      "dedicated_page_url": null,
+      "summary": "Data-center landlord tracked here for its planned Neuss campus in Germany. It signed the US Ratepayer Protection Pledge, which covers American households. Its US sites are not tracked, and no standing community-impact page was found.",
+      "last_reviewed": "2026-12-30",
+      "international_only": true
+    },
+    {
+      "slug": "vantage",
+      "name": "Vantage Data Centers",
+      "hq": "Denver, CO",
+      "dedicated_page_url": null,
+      "summary": "Data-center developer tracked here for its planned campus near Bordeaux, France. It signed the US Ratepayer Protection Pledge, which covers American households. Its US sites are not tracked, and no standing community-impact page was found.",
+      "last_reviewed": "2026-12-30",
+      "international_only": true
     }
   ]
 }

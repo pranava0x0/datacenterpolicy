@@ -5,6 +5,8 @@ from __future__ import annotations
 
 import json
 
+from playwright.sync_api import expect
+
 from .conftest import DOCS
 
 INTL = json.loads((DOCS / "data/international.json").read_text())
@@ -66,3 +68,20 @@ def test_ban_and_rejected_proposal_are_not_called_pauses(page, base_url):
     card = page.locator('#world-country-body [data-id="no-storting-capacity-halt-2026"]')
     card.wait_for(state="attached")
     assert "proposed data center pause" in card.inner_text()
+
+
+def test_us_comparison_shows_and_opens_a_record(page, base_url):
+    """The finding shows on arrival; the table is one tap away and links records."""
+    cmp = INTL["comparison"]
+    share = round(100 * cmp["abroad"]["principles"]["new_power"] / cmp["abroad"]["rules"])
+    page.goto(base_url + "/#world")
+    expect(page.locator("#world-compare-lead")).to_contain_text(f"power supply more ({share}%")
+    table = page.locator("#world-compare-body .world-compare-table")
+    expect(table).to_be_hidden()
+    page.locator("#world-compare summary").click()
+    expect(table).to_be_visible()
+    assert table.locator("tbody tr").count() >= 5
+    link = table.locator("tbody a").first
+    rid = link.get_attribute("href").rsplit("/", 1)[1]
+    link.click()
+    expect(page.locator(f'#world-country-body [data-id="{rid}"]')).to_be_visible()

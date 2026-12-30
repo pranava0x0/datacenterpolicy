@@ -49,7 +49,10 @@ from schema import (
     MoratoriumsPayload,
     PoliciesPayload,
     TopicPauseExample,
+    POLICY_PRINCIPLES,
+    InternationalComparison,
     InternationalPayload,
+    RuleCohort,
     ProjectsPayload,
     Project,
     RateCasesPayload,
@@ -1642,8 +1645,32 @@ def _recover_staged_outputs(final_dir: Path) -> None:
             shutil.rmtree(stage, ignore_errors=True)
 
 
+def _rule_cohort(policies, moratoriums, today: date) -> RuleCohort:
+    """Government rules in effect; a company's own plan is not a rule, even one for a single city."""
+    rules = [
+        p for p in policies
+        if p.scope != "company" and p.instrument != "company_plan" and p.status == "in_effect"
+    ]
+    return RuleCohort(
+        rules=len(rules),
+        national=sum(p.scope in ("national", "federal") for p in rules),
+        principles={k: sum(k in p.principles for p in rules) for k in POLICY_PRINCIPLES},
+        pauses=sum(moratorium_in_force(m, today) for m in moratoriums),
+    )
+
+
+def _build_intl_comparison(payloads: dict, *, today: date) -> InternationalComparison:
+    """Both sides of the International tab's US comparison, counted one way."""
+    intl = payloads["international"]
+    return InternationalComparison(
+        us=_rule_cohort(payloads["policies"].policies, payloads["moratoriums"].moratoriums, today),
+        abroad=_rule_cohort(intl.policies, intl.moratoriums, today),
+    )
+
+
 def _write_outputs(payloads: dict, *, today: date, pretty: bool) -> int:
     """Write every generated output into OUT_DIR (a staging copy, see refresh)."""
+    payloads["international"].comparison = _build_intl_comparison(payloads, today=today)
     changes_text = _build_changes(payloads, today=today)
     total = 0
     for name, payload in payloads.items():

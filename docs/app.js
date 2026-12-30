@@ -73,6 +73,8 @@ const COMPANY_SLUGS = [
   "lg-uplus",
   "ecodatacenter",
   "cloudhq",
+  "digital-realty",
+  "vantage",
   "pampa-energia",
 ];
 
@@ -11148,6 +11150,13 @@ const COUNTRY_NAMES = {
   IT: "Italy",
   AT: "Austria",
   PT: "Portugal",
+  CH: "Switzerland",
+  PL: "Poland",
+  NZ: "New Zealand",
+  ID: "Indonesia",
+  TH: "Thailand",
+  AE: "United Arab Emirates",
+  SA: "Saudi Arabia",
 };
 const SUPRANATIONAL_NAMES = { EU: "European Union" };
 const EU_MEMBERS = [
@@ -11224,6 +11233,32 @@ const SUBDIVISION_NAMES = {
   "AT-1": "Burgenland",
   "ES-CT": "Catalonia",
   "DE-HE": "Hesse",
+  "NL-GR": "Groningen",
+  "NL-NH": "North Holland",
+  "DE-BB": "Brandenburg",
+  "DE-NW": "North Rhine-Westphalia",
+  "AT-3": "Lower Austria",
+  "AT-4": "Upper Austria",
+  "NO-18": "Nordland",
+  "NO-40": "Telemark",
+  "PT-15": "Setúbal",
+  "DK-83": "Southern Denmark",
+  "DK-84": "Capital Region of Denmark",
+  "DK-85": "Zealand",
+  "FR-33": "Gironde",
+  "BR-SP": "São Paulo",
+  "TW-CHA": "Changhua",
+  "TW-TAO": "Taoyuan",
+  "MY-10": "Selangor",
+  "MY-05": "Negeri Sembilan",
+  "AU-QLD": "Queensland",
+  "PL-14": "Masovia",
+  "NZ-AUK": "Auckland",
+  "ID-JB": "West Java",
+  "AE-AZ": "Abu Dhabi",
+  "TH-20": "Chonburi",
+  "CH-ZH": "Zurich",
+  "CH-SH": "Schaffhausen",
 };
 const CURRENCIES = ["USD", "EUR", "GBP", "SEK", "AUD", "SGD", "CAD", "CLP", "ARS", "JPY", "KRW", "INR", "MXN"];
 const LANGUAGE_NAMES = {
@@ -11231,6 +11266,7 @@ const LANGUAGE_NAMES = {
   ja: "Japanese", ko: "Korean", hi: "Hindi", nl: "Dutch",
   nb: "Norwegian Bokmål", nn: "Norwegian Nynorsk", ms: "Malay", da: "Danish",
   pt: "Portuguese", zh: "Chinese", de: "German", it: "Italian", ca: "Catalan",
+  pl: "Polish", id: "Indonesian", th: "Thai", ar: "Arabic",
 };
 const TRANSLATION_SOURCE_LABELS = {
   official: "Official English version",
@@ -11547,6 +11583,70 @@ function renderWorldInstruments() {
   if (meta) meta.textContent = `${rows.length} of ${all.length} records`;
 }
 
+// The US comparison. Every figure comes from refresh.py's `comparison` (both
+// sides counted one way); the wording is curated and links its records.
+// [topic, principle key or cohort field, text with {record id|label} links]
+const WORLD_COMPARE_ROWS = [
+  ["Power supply", "new_power", "The most common topic abroad. {dk-grid-priority-order-2026|Denmark} puts most data centres last in the queue, and {es-rd-1032-2026-data-centres|Spain} requires 80% renewable cover."],
+  ["Waste heat", "heat_reuse", "{de-enefg-data-centre-duties|Germany} requires reuse, and {ch-zurich-waste-heat-duty|Zurich} makes owners offer surplus heat at cost."],
+  ["Electricity costs", "pay_own_way", "The White House pledge is about American households. The nearest matches recorded abroad are the UK's voluntary {gb-data-centre-covenant-2026|covenant} and {at-burgenland-data-centre-siting-law-2026|Burgenland's} test for household grid costs."],
+  ["Community benefits", "community_benefits", "US cities and counties sign agreements site by site. {it-lombardy-data-centre-law-2026|Lombardy's} law provides compensation for host municipalities."],
+  ["Made by national government", "national", "US rules come mostly from states, counties and cities."],
+  ["Pauses and bans in force", "pauses", "US pauses are mostly local. {th-data-centre-project-pause-2026|Thailand} and {my-non-ai-data-centre-stop-2026|Malaysia} acted nationally."],
+];
+
+function renderWorldCompare() {
+  const box = document.getElementById("world-compare");
+  const cmp = state.intl.comparison;
+  if (!box || !cmp || box.dataset.ready) return;
+  const byId = new Map([...state.intl.policies, ...state.intl.moratoriums].map((r) => [r.id, r]));
+  const figure = (side, key) => {
+    if (key === "pauses") return side.pauses.toLocaleString();
+    const n = key === "national" ? side.national : side.principles[key] || 0;
+    return side.rules ? `${Math.round((100 * n) / side.rules)}%` : "0%";
+  };
+  const table = el("table", "world-compare-table");
+  const head = el("tr");
+  for (const t of ["Topic", `United States (${cmp.us.rules} rules)`, `Elsewhere (${cmp.abroad.rules} rules)`, "In practice"]) {
+    const th = el("th", null, t);
+    th.scope = "col";
+    head.append(th);
+  }
+  const thead = el("thead");
+  thead.append(head);
+  const tbody = el("tbody");
+  for (const [topic, key, text] of WORLD_COMPARE_ROWS) {
+    const tr = el("tr");
+    const th = el("th", null, topic);
+    th.scope = "row";
+    const us = el("td", "world-compare-figure", figure(cmp.us, key));
+    us.dataset.label = "United States";
+    const abroad = el("td", "world-compare-figure", figure(cmp.abroad, key));
+    abroad.dataset.label = "Elsewhere";
+    const words = el("td", "world-compare-words");
+    for (const part of text.split(/(\{[^}]+\})/)) {
+      const link = part.match(/^\{([^|]+)\|(.+)\}$/);
+      const r = link && byId.get(link[1]);
+      if (!r) { words.append(link ? link[2] : part); continue; }
+      const a = el("a", null, link[2]);
+      a.href = `#country/${r.country}/${encodeURIComponent(r.id)}`;
+      words.append(a);
+    }
+    tr.append(th, us, abroad, words);
+    tbody.append(tr);
+  }
+  table.append(thead, tbody);
+  document.getElementById("world-compare-body").replaceChildren(
+    table,
+    el("p", "muted world-compare-note", "Share of the government rules in effect recorded here, not of all rules worldwide. Each rule lists up to three topics.")
+  );
+  const versus = (key) => `${figure(cmp.abroad, key)}, US ${figure(cmp.us, key)}`;
+  document.getElementById("world-compare-lead").textContent =
+    `Rules abroad cover power supply more (${versus("new_power")}) and electricity costs less (${versus("pay_own_way")}).`;
+  box.hidden = false;
+  box.dataset.ready = "1";
+}
+
 function renderWorld() {
   const d = state.intl;
   if (!d) return;
@@ -11570,6 +11670,7 @@ function renderWorld() {
       .map(([v, l]) => `<li class="rp-stat"><span class="rp-stat-value">${escapeHtml(String(v))}</span><span class="rp-stat-label">${escapeHtml(l)}</span></li>`)
       .join("");
   }
+  renderWorldCompare();
   setSubtabCount("world-countries-count", nCountries);
   setSubtabCount("world-instruments-count", worldInstruments().length);
   setSubtabCount("world-sites-count", d.projects.length);
