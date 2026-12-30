@@ -240,8 +240,7 @@ feature correctness.
 cd docs && python -m http.server 8000
 ```
 
-**Don't assume the port is free — probe before binding.** Multiple
-worktrees of this project run concurrently; a stale `http.server` from
+**Don't assume the port is free — probe before binding.** A stale `http.server` from
 another session can silently squat 8000 (this has happened — a second,
 unrelated `uvicorn` process answering on the same port produced a
 confusing 404 that had nothing to do with this repo). If `curl -s -o
@@ -527,17 +526,11 @@ synthesis), keep the run cheap and clean:
 
 ## Cross-project hygiene
 
-This repo lives in `.claude/worktrees/` alongside sibling worktrees of
-the same project, and the user runs many other small projects in
-parallel on the same machine.
-
-- **Stay within this project's scope.** Don't open files from a sibling
-  project or worktree unless explicitly asked.
-- **Check `git worktree list` before assuming you're the only active
-  session** — a sibling worktree may already have committed the change
-  you're about to make (this happened: a `tab-order-moratorium-bills-*`
-  worktree finished the tab-reorder + PDF-export fix this worktree was
-  also set up to do; the fix was to fast-forward-merge, not redo it).
+- Follow [canonical project ownership](../../AGENTS.md#canonical-project-ownership)
+  for policy and community benefits work. Keep research and changes in the
+  same checkout. Leave sibling projects alone unless explicitly asked.
+- Check `git status` and recent commits before starting and before staging.
+  Preserve concurrent changes and stage only the intended files.
 - **This project's tests are independent of sibling projects'.** Don't
   infer test status across repos.
 

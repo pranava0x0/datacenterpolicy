@@ -14,7 +14,7 @@ Runs `python3 refresh.py` to validate seed data and write `docs/data/*.json`.
 
 ## Steps
 
-1. Run from the project root (the active `.claude/worktrees/` path or the main project checkout).
+1. Run from the existing `datacenterpolicy` root. Follow [canonical project ownership](../../AGENTS.md#canonical-project-ownership) even when starting from the former community benefits alias.
 2. Report: record counts per type, total payload size, and any validation errors.
 3. If validation fails, read the error, identify the offending record in `data/seed/`, fix it, and re-run until clean.
 
