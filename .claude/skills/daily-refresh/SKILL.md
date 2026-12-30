@@ -20,11 +20,27 @@ Leaving a record unchanged is always better than guessing.
 
 ## 0. Clock and setup (≤2 min)
 
+Follow [canonical project ownership](../../../AGENTS.md#canonical-project-ownership).
+Run local refreshes in the existing `datacenterpolicy` folder. In a managed
+environment, verify the assigned repository before starting. If the checkout
+has local edits or commits that would be lost, preserve them and report the
+conflict.
+
 ```bash
 START=$(date +%s); echo "start $(date -u +%FT%TZ)"
 elapsed() { echo $(( ($(date +%s) - START) / 60 ))m; }
-git fetch -q origin main && git reset -q --hard origin/main   # start from the latest main (nothing is committed yet)
-[ "$(git branch --show-current)" = "main" ] && git checkout -q -b "daily-refresh-$(date +%F)"
+cd -P "$(git rev-parse --show-toplevel)" || exit 1
+case "$(basename "$(git remote get-url origin)" .git)" in
+  datacenterpolicy|datacenterpolicytracker) ;;
+  *) echo "Unexpected repository" >&2; exit 1 ;;
+esac
+changes=$(git status --porcelain --untracked-files=no) || exit 1
+[ -z "$changes" ] || { echo "Tracked changes present" >&2; exit 1; }
+git fetch -q origin main || exit 1
+git merge --ff-only origin/main || exit 1
+if [ "$(git branch --show-current)" = "main" ]; then
+  git switch -c "daily-refresh-$(date +%F)" origin/main || exit 1
+fi
 ```
 The cloud session may start on `main` itself (the 2026-09-26 run did). Never
 commit or push there: the PR, with its sources and quotes, is the run's audit

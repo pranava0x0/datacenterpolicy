@@ -1,10 +1,13 @@
 
 ## Canonical project ownership
 
-This repository is `datacenterpolicy`. Work in that one
-folder on each computer. Keep one canonical folder per repository; do not create
-helper clones, worktrees, review checkouts, or forked folders. Preserve concurrent
-work and verify the session label and checkout before editing or releasing.
+`datacenterpolicy` owns all Data Center Community Benefits work, including
+research, agreements, plans, source checks, refreshes and dashboard changes.
+Use the existing `datacenterpolicy` folder on each computer. The former
+`data center community benefits` folder name is an alias. Resolve it with
+`pwd -P` and verify the Git root and project label before editing or releasing.
+Preserve concurrent work. Do not create helper clones, worktrees, review
+checkouts or forked folders.
 
 The private sibling `datacentermodeling` coordinates the public Vercel homepage
 and routes. Policy, zoning, noise, digital twins, and water work belongs in its
@@ -146,7 +149,7 @@ or navigation change and report the before/after in the PR.
 
 ## Working here
 
-- Python: `../../../.venv/bin/python` from a worktree (system Python 3.9 needs
+- Python: `.venv/bin/python` from the repository root (system Python 3.9 needs
   `eval_type_backport`). Unit tests: `python -m pytest --ignore=tests/e2e -n 4`.
   E2E: `python -m pytest tests/e2e -n 4` (~80 s). Run both before a PR.
 - Preview: `python3 tools/build_preview.py --verify` → `.preview/dashboard.html`.
