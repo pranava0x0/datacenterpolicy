@@ -6692,15 +6692,35 @@
       "state_code": "UT",
       "status": "enacted",
       "duration_months": 6,
-      "duration_description": "180 days",
+      "duration_description": "180 days, set to expire December 30, 2026",
       "key_reasons": [],
-      "summary": "Logan's city council voted on June 30, 2026 to approve a 180-day moratorium on data centers and data center power plants inside city limits. No applications are accepted, approved or permitted during the pause. The vote tally is not stated in the source.",
-      "source_url": "https://hoodline.com/2026/07/logan-slams-brakes-on-data-center-boom-with-180-day-freeze/",
-      "source_title": "Hoodline — Logan slams brakes on data center boom with 180-day freeze",
+      "summary": "Logan's Municipal Council voted 5-0 on June 30, 2026 to adopt Ordinance 26-12, a 180-day pause on data centers and data center power plants inside city limits. The city does not accept, process, approve or issue applications during the pause. Permanent rules that would bar large-scale data centers went to the Planning Commission on December 10, 2026, and more discussion is set for its January 14, 2027 meeting; no council vote on them has been found.",
+      "source_url": "https://www.utah.gov/pmn/files/1465039.pdf",
+      "source_title": "Logan Municipal Council — Special meeting minutes, June 30, 2026 (Ordinance 26-12)",
       "enacted_by": "City Council",
       "session": "2026",
-      "captured_at": "2026-10-19",
-      "enacted_date": "2026-06-30"
+      "captured_at": "2026-12-30",
+      "enacted_date": "2026-06-30",
+      "bill_number": "Ordinance 26-12",
+      "resources": [
+        {
+          "url": "https://www.utah.gov/pmn/files/1447725.pdf",
+          "title": "Logan — Ordinance 26-12 (unsigned copy)"
+        },
+        {
+          "url": "https://www.loganutah.gov/news_detail_T2_R426.php",
+          "title": "Logan City — Planning Commission to consider proposed data center regulations"
+        },
+        {
+          "url": "https://www.cachevalleydaily.com/news/logan-planning-commissioners-address-concerns-about-data-centers-bubble-bursting/article_b07a690f-5e63-4f76-b479-9ed412add922.html",
+          "title": "Cache Valley Daily — Logan planning commissioners address concerns about data centers bubble bursting"
+        },
+        {
+          "url": "https://usustatesman.com/logan-to-hold-second-data-center-open-house-oct-5/",
+          "title": "The Utah Statesman — Logan to hold second data center open house Oct. 5"
+        }
+      ],
+      "ends_on": "2026-12-30"
     },
     {
       "id": "knoxville-tn-2026-08",
@@ -9966,6 +9986,125 @@
       "session": "2026",
       "captured_at": "2026-12-27",
       "city_council_vote": "unanimous"
+    },
+    {
+      "id": "cache-county-ut-2026-06",
+      "jurisdiction": "Cache County",
+      "jurisdiction_type": "county",
+      "state_code": "UT",
+      "status": "enacted",
+      "enacted_date": "2026-06-23",
+      "duration_months": 6,
+      "duration_description": "180 days, ending December 19, 2026",
+      "key_reasons": [
+        "energy",
+        "water"
+      ],
+      "summary": "The Cache County Council voted 6-0 on June 23, 2026 to adopt Ordinance 2026-32, a 180-day pause on data center applications in unincorporated Cache County. The council adopted permanent data center rules on December 1, 2026, before the pause ended.",
+      "source_url": "https://www.utah.gov/pmn/files/1464039.pdf",
+      "source_title": "Cache County Council — Minutes, June 23, 2026 (Ordinance 2026-32)",
+      "enacted_by": "County Council",
+      "session": "2026",
+      "captured_at": "2026-12-30",
+      "bill_number": "Ordinance 2026-32",
+      "effective_date": "2026-06-23",
+      "resources": [
+        {
+          "url": "https://www.cachecounty.gov/assets/department/countycouncil/pr/dcmo.pdf",
+          "title": "Cache County — Press release and proposed text of Ordinance 2026-32"
+        },
+        {
+          "url": "https://www.sltrib.com/news/2026/07/01/cache-county-oks-data-center/",
+          "title": "Salt Lake Tribune — Cache County moratorium vote"
+        },
+        {
+          "url": "https://www.cachegop.com/post/cache-county-data-center-rules-moratorium-ends-dec-19",
+          "title": "Cache County Republican Party — summary of the council packet, with the end date"
+        }
+      ],
+      "lifted_date": "2026-12-19"
+    },
+    {
+      "id": "grand-county-ut-2026-07",
+      "jurisdiction": "Grand County",
+      "jurisdiction_type": "county",
+      "state_code": "UT",
+      "status": "enacted",
+      "enacted_date": "2026-07-07",
+      "duration_months": 6,
+      "duration_description": "180 days, expiring January 3, 2027",
+      "key_reasons": [
+        "water",
+        "energy"
+      ],
+      "summary": "The Grand County Commission unanimously approved a 180-day temporary land use regulation on July 7, 2026. It pauses the acceptance, processing and approval of applications for data centers, data center power plants and associated digital infrastructure. On November 4 commissioners approved up to $5,000 for draft rules covering two options: prohibiting data centers to the extent state law allows, or allowing smaller facilities.",
+      "source_url": "https://www.sltrib.com/news/2026/07/10/grand-county-pauses-data-center/",
+      "source_title": "The Times-Independent via Salt Lake Tribune — Grand County pauses data center applications to develop new land-use rules",
+      "enacted_by": "County Commission",
+      "session": "2026",
+      "captured_at": "2026-12-30",
+      "ends_on": "2027-01-03",
+      "resources": [
+        {
+          "url": "https://www.sltrib.com/news/2026/11/09/grand-county-debates-data-center/",
+          "title": "The Times-Independent via Salt Lake Tribune — Grand County debates data center ban or allowing small facilities"
+        }
+      ]
+    },
+    {
+      "id": "salt-lake-city-ut-2026-11",
+      "jurisdiction": "Salt Lake City",
+      "jurisdiction_type": "city",
+      "state_code": "UT",
+      "status": "enacted",
+      "enacted_date": "2026-11-17",
+      "duration_months": 6,
+      "duration_description": "180 days after its effective date",
+      "key_reasons": [
+        "energy",
+        "water",
+        "air_quality",
+        "noise"
+      ],
+      "summary": "The Salt Lake City Council adopted Ordinance 59 of 2026 on November 17, 2026. It removes data centers as an allowed use for 180 days while the city drafts zoning rules. The Salt Lake Tribune reported that it came in reaction to Qlevr LLC's applications for a data center in the Northpoint neighborhood.",
+      "source_url": "https://www.utah.gov/pmn/sitemap/notice/1124671.html",
+      "source_title": "Salt Lake City Recorder — Synopsis of Ordinance 59 of 2026",
+      "enacted_by": "City Council",
+      "session": "2026",
+      "captured_at": "2026-12-30",
+      "bill_number": "Ordinance 59 of 2026",
+      "resources": [
+        {
+          "url": "https://www.sltrib.com/news/2026/11/19/salt-lake-city-bans-data-centers/",
+          "title": "Salt Lake Tribune — A big Utah city bans data centers, at least for now"
+        }
+      ]
+    },
+    {
+      "id": "st-george-ut-2026-12",
+      "jurisdiction": "St. George",
+      "jurisdiction_type": "city",
+      "state_code": "UT",
+      "status": "enacted",
+      "enacted_date": "2026-12-17",
+      "duration_months": 6,
+      "duration_description": "Up to six months",
+      "key_reasons": [
+        "energy",
+        "water"
+      ],
+      "summary": "The St. George City Council unanimously approved a temporary zoning ordinance on December 17, 2026. It suspends permitting and application processing for data centers, data center power plants and solar power plants while staff drafts regulations. The city was not reviewing a data center proposal at the time.",
+      "source_url": "https://www.sltrib.com/news/2026/12/19/st-george-puts-6-month-moratorium/",
+      "source_title": "Salt Lake Tribune — St. George pauses new data centers, solar plants for 6 months to draft rules",
+      "enacted_by": "City Council",
+      "session": "2026",
+      "captured_at": "2026-12-30",
+      "resources": [
+        {
+          "url": "https://www.stgeorgeutah.com/news/st-george-takes-proactive-approach-to-data-centers-with-6-month-moratorium/article_7dada0b1-c140-4ed6-a517-4e28f4f714b4.html",
+          "title": "St. George News — St. George takes proactive approach to data centers with 6-month moratorium"
+        }
+      ]
     }
   ]
 }
