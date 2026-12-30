@@ -15338,7 +15338,7 @@
       "value_usd": 10500000,
       "key_terms": [
         "Annual payments to the City of $1.5 million through 2032, totaling $10.5 million, to support city services, infrastructure and other priorities determined by local leaders in accordance with the agreement.",
-        "Up to $5 million in additional infrastructure assistance.",
+        "Up to $5 million in additional infrastructure assistance for additional community projects such as roads, utilities, drainage and public facilities.",
         "A one-time water infrastructure contribution to support replacement of the City's aging water tower and sewer system improvements"
       ],
       "summary": "QTS and Lancium announced an agreement with Turkey for $10.5 million in payments through 2032, up to $5 million in additional infrastructure assistance and a separate water-tower/sewer contribution. The campus is outside city limits.",
@@ -15375,7 +15375,7 @@
           ]
         },
         "key_terms[1]": {
-          "value": "Up to $5 million in additional infrastructure assistance.",
+          "value": "Up to $5 million in additional infrastructure assistance for additional community projects such as roads, utilities, drainage and public facilities.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -15385,13 +15385,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-agreement-to-support-turkeys-infrastructure-and-community-priorities/",
               "title": "QTS — QTS / Lancium – Turkey infrastructure and community agreement",
-              "quote": "Up to $5 million in additional infrastructure assistance.",
+              "quote": "Up to $5 million in additional infrastructure assistance for additional community projects such as roads, utilities, drainage and public facilities.",
               "published_at": null
             }
           ]
@@ -18467,7 +18467,7 @@
     },
     {
       "id": "beaver-county-ut-google-uipa-resolution-2026-55",
-      "title": "Beaver County, UT — Google tax rebate agreement terms",
+      "title": "Beaver County, UT — resolution authorizing Google rebate terms",
       "instrument": "benefit_agreement",
       "status": "in_effect",
       "scope": "county",
@@ -18502,7 +18502,7 @@
         "Payment by Company to Beaver County of a pre-construction community impact payment in an amount of $5,000,000.00",
         "receive one hundred percent (100%) of the real property tax differential"
       ],
-      "summary": "The Utah Inland Port Authority Board voted unanimously on December 28, 2026 to authorize a post-performance property tax rebate for Google's proposed campus near Milford, capped at about $6.14 billion over up to 73 years. Local taxing bodies keep all real property tax, and Beaver County gets $1.1 million a year to lower its tax rate. The rebate is conditioned on minimum local revenue, a payment equal to 4% of Google's electricity purchases, and a community benefits agreement with the county; the authority puts Google's community commitments at $26 million. The resolution authorizes staff to negotiate and sign the final agreements, and no signed agreement was found.",
+      "summary": "On December 28, 2026, the Utah Inland Port Authority Board authorized negotiations for a Google property tax rebate near Milford, capped at about $6.14 billion over up to 73 years. The proposed terms reserve all real property tax for local taxing bodies and $1.1 million a year for county tax relief. Conditions include a minimum local revenue guarantee, a payment based on 4% of electricity purchases and a county community benefits agreement. The authority separately reports $26 million in community impact funds. The rebate agreement takes effect when the last party signs. No signed copy was located.",
       "source_url": "https://www.utah.gov/pmn/files/1536925.pdf",
       "source_title": "Utah Inland Port Authority — Resolution 2026-55, tax increment incentive to Google (Dec. 28, 2026; unsigned copy)",
       "resources": [
@@ -18528,6 +18528,24 @@
       ],
       "captured_at": "2026-12-29",
       "field_evidence": {
+        "value_usd": {
+          "value": 26000000,
+          "value_as_stated": "$26 million",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": "Beaver County community impact funds",
+          "unit": "USD",
+          "currency": "USD",
+          "checked_at": "2026-12-30",
+          "limitation": "The authority reports the commitment. The release does not establish payment or execution of the final agreement.",
+          "sources": [
+            {
+              "url": "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/",
+              "title": "Utah Inland Port Authority — UIPA approves data center agreement (Dec. 28, 2026)",
+              "quote": "$26 million to Beaver County across a series of community impact funds"
+            }
+          ]
+        },
         "key_terms[0]": {
           "value": "up to a lifetime cap of $6,137,033,351.00 over up to 73 years, in a post-performance tax rebate",
           "status": "unverified",
