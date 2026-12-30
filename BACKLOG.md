@@ -2217,7 +2217,7 @@ of site notes, country rules newest first, "Date not stated", stat row first.
 
 - **New records (English sources):** done 2026-12-18: CN Green DC Action
   Plan, GB data centres as Critical National Infrastructure, TW Taipower 5 MW
-  suspension (CN, TW and `zh` added to the registries). Done 2026-12-19: DE EnEfG section 11 (gesetze-im-internet.de, machine translation) and BR Redata (Law 15.504/2026, Ministry of Finance page; `DE` and `de` added to the registries). Still to add: TH BOI rules (June 2026 Royal Gazette notification; only law-firm summaries found, and they disagree on the renewable requirement and the approval pause). Leads: NL, ES, IT, KE, AU, NO, MY (see gaps.md).
+  suspension (CN, TW and `zh` added to the registries). Done 2026-12-19: DE EnEfG section 11 (gesetze-im-internet.de, machine translation) and BR Redata (Law 15.504/2026, Ministry of Finance page; `DE` and `de` added to the registries). Still to add: TH BOI rules (June 2026 Royal Gazette notification; only law-firm summaries found, and they disagree on the renewable requirement and the approval pause). Leads: KE, MY (see gaps.md); NL, ES, IT, AU and NO done 2026-12-30.
 - **Held, non-English evidence only:** KR grid impact assessment in force
   16 Nov 2026 (75-point capital-region pass mark); BR Pecém public civil
   action 10 Sep 2026. (AR Super RIGI half-sanction done 2026-12-18, Spanish
@@ -2291,3 +2291,44 @@ Chrome: `get_page_text`, or `javascript_tool` with a normalised
   disagree; no boi.go.th or Royal Gazette text found), Korea (no English official
   text from MOTIE), India (the UP policy is already in the dataset), the 312
   unarchived pages (Wayback resets every connection from the sandbox today).
+
+## International ordinances, 2026-12-30: leads not yet recorded
+
+Shipped: 21 rules and 5 pauses, with NL, IT, AT and PT added as countries.
+Evidence rows are in `notes/refresh/2026-12-30/international-evidence.jsonl`.
+Quotes on five sites were read in a browser or a page reader because the
+scripted check cannot open them: retsinformation.dk, eduskunta.fi,
+diariodarepublica.pt, planning.vic.gov.au and boe.es.
+
+- **Watch, dated:** DE EnEfG amendment (publication in the Federal Law Gazette;
+  then merge into `de-enefg-data-centre-duties`); AR Ley 27.847 (Official
+  Gazette publication, then `in_effect`); FI HE 354/2026 (planned start
+  1 March 2027); GB draft NPS (consultation closes 8 January 2027); EU rating
+  scheme (two-month scrutiny ended about 21 November 2026; entry into force
+  not confirmed); SE and NO grid pauses (30 June and 1 August 2027);
+  NL national data-centre plan (expected January 2027). **high**
+- **NL local bans without an official final text:** Amsterdam data-centre plan
+  (June 2025), Zaanstad chapter 22h (May 2026), Oldambt preparatory decision
+  (June 2026), Westland (18-month ban from April 2025, Gemeenteblad 2025
+  174785; what replaced it was not found). **medium**
+- **KR:** AIDC Act enforcement decree draft (notice 20 November to 30 December
+  2026; would exempt sites up to 50 MW outside the capital region from the grid
+  impact assessment), grid impact assessment in force 16 November 2026, Incheon
+  2024 planning ordinance. Ministry pages did not load. **medium**
+- **AU:** national Expectations (23 March 2026), Queensland's move to take
+  approvals from councils (October 2026), and the text of Victoria's Statement
+  of Expectations; the official pages did not load. **medium**
+- **Primary text wanted:** AT Burgenland regulation (state law gazette) and the
+  federal EIA bill; BE Walloon framework; IT Lombardy L.R. 11/2026 and its
+  November 2026 changes; FR article 35 on water-stressed areas. **medium**
+- **Other leads:** MY Johor approval terms (only press reports found); JP Tokyo
+  Metropolitan guideline (March 2026); CH Zürich waste-heat rule and Beringen;
+  DE Eisenach plan withdrawn (July 2026) and Groß-Gerau (February 2026);
+  PL Dobre zoning change (August 2026); PT decree on renewable supply;
+  BE Google Farciennes stop order and Écaussinnes permit refusal. **low**
+- **Archive:** the Internet Archive refused new saves from the cloud session,
+  so pages without an earlier snapshot are still `pending` or `failed` in
+  `source_archive.json`; rerun `scripts/archive_sources.py --lookup 60 --save`. **medium**
+- US Technology Prosperity Deals (GB, JP, KR, SE, FI, AR) are cooperation
+  memoranda. The Swedish and Finnish texts were read and set no data-center
+  siting or energy terms, so none is recorded as a rule. **note**

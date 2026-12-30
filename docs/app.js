@@ -11144,6 +11144,10 @@ const COUNTRY_NAMES = {
   CN: "China",
   TW: "Taiwan",
   DE: "Germany",
+  NL: "Netherlands",
+  IT: "Italy",
+  AT: "Austria",
+  PT: "Portugal",
 };
 const SUPRANATIONAL_NAMES = { EU: "European Union" };
 const EU_MEMBERS = [
@@ -11214,13 +11218,19 @@ const SUBDIVISION_NAMES = {
   "SE-W": "Dalarna County",
   "FI-12": "Ostrobothnia",
   "KR-49": "Jeju",
+  "NL-ZH": "South Holland",
+  "NL-NB": "North Brabant",
+  "IT-25": "Lombardy",
+  "AT-1": "Burgenland",
+  "ES-CT": "Catalonia",
+  "DE-HE": "Hesse",
 };
 const CURRENCIES = ["USD", "EUR", "GBP", "SEK", "AUD", "SGD", "CAD", "CLP", "ARS", "JPY", "KRW", "INR", "MXN"];
 const LANGUAGE_NAMES = {
   en: "English", fr: "French", sv: "Swedish", fi: "Finnish", el: "Greek", ga: "Irish", es: "Spanish",
   ja: "Japanese", ko: "Korean", hi: "Hindi", nl: "Dutch",
   nb: "Norwegian Bokmål", nn: "Norwegian Nynorsk", ms: "Malay", da: "Danish",
-  pt: "Portuguese", zh: "Chinese", de: "German",
+  pt: "Portuguese", zh: "Chinese", de: "German", it: "Italian", ca: "Catalan",
 };
 const TRANSLATION_SOURCE_LABELS = {
   official: "Official English version",
@@ -11405,13 +11415,17 @@ function intlPolicyCard(p, hTag = "h3") {
 function intlPauseCard(m, hTag = "h3") {
   const li = el("li", "cba-card world-record");
   li.dataset.id = m.id;
+  // A standing ban is not a pause, and a proposal or a rejected one never paused anything.
+  const isBan = /\bban\b/i.test(m.policy_type || "");
+  const kind = `${m.status === "enacted" ? "" : "proposed "}data center ${isBan ? "ban" : "pause"}`;
+  const formality = MORATORIUM_FORMALITY_LABELS[m.formality || "formal"];
   const status = effectiveStatus(m) === "lifted" ? `Lifted ${formatAsOf(m.lifted_date)}` : effectiveStatus(m) === "expired" ? `Expired ${formatAsOf(m.ends_on)}` : m.status;
   const head = el("header", "cba-head");
   head.append(
     el("span", `badge badge-moratorium-status-${effectiveStatus(m)}`, status),
-    el("span", `cba-kind world-formality world-formality-${m.formality || "formal"}`, MORATORIUM_FORMALITY_LABELS[m.formality || "formal"]),
+    el("span", `cba-kind world-formality world-formality-${m.formality || "formal"}`, isBan ? formality.replace("pause", "ban") : formality),
     ...[intlLevelChip(m)].filter(Boolean),
-    el(hTag, "cba-title", `${m.jurisdiction}: data center pause`),
+    el(hTag, "cba-title", `${m.jurisdiction}: ${kind}`),
     el("p", "cba-facts", [intlPlace(m), m.enacted_date ? formatAsOf(m.enacted_date) : "Date not stated", m.duration_description].filter(Boolean).join(" · "))
   );
   li.append(head, el("p", "cba-summary", m.summary), sourceLine(m));

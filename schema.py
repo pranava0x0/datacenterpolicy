@@ -476,6 +476,10 @@ COUNTRIES: dict[str, str] = {
     "CN": "China",
     "TW": "Taiwan",
     "DE": "Germany",
+    "NL": "Netherlands",
+    "IT": "Italy",
+    "AT": "Austria",
+    "PT": "Portugal",
 }
 # ISO 3166-1 "exceptionally reserved" code; supranational policies only.
 SUPRANATIONAL: dict[str, str] = {"EU": "European Union"}
@@ -548,6 +552,12 @@ SUBDIVISIONS: dict[str, str] = {
     "SE-W": "Dalarna County",
     "FI-12": "Ostrobothnia",
     "KR-49": "Jeju",
+    "NL-ZH": "South Holland",
+    "NL-NB": "North Brabant",
+    "IT-25": "Lombardy",
+    "AT-1": "Burgenland",
+    "ES-CT": "Catalonia",
+    "DE-HE": "Hesse",
 }
 # What a first-level subdivision is called, for labels.
 SUBDIVISION_TERMS: dict[str, str] = {
@@ -556,6 +566,7 @@ SUBDIVISION_TERMS: dict[str, str] = {
     "CL": "region", "AR": "province",
     "JP": "prefecture", "KR": "province", "IN": "state",
     "MX": "state", "ES": "autonomous community", "BE": "region",
+    "NL": "province", "IT": "region", "AT": "state", "DE": "state",
 }
 NO_SUBDIVISION_COUNTRIES: tuple[str, ...] = ("SG",)
 CURRENCIES: tuple[str, ...] = (
@@ -566,7 +577,7 @@ LANGUAGES: dict[str, str] = {
     "en": "English", "fr": "French", "sv": "Swedish", "fi": "Finnish", "el": "Greek",
     "ga": "Irish", "es": "Spanish", "ja": "Japanese", "ko": "Korean", "hi": "Hindi", "nl": "Dutch",
     "nb": "Norwegian Bokmål", "nn": "Norwegian Nynorsk", "ms": "Malay", "da": "Danish",
-    "pt": "Portuguese", "zh": "Chinese", "de": "German",
+    "pt": "Portuguese", "zh": "Chinese", "de": "German", "it": "Italian", "ca": "Catalan",
 }
 TRANSLATION_SOURCES: tuple[str, ...] = ("official", "human", "machine")
 TranslationSource = Literal["official", "human", "machine"]
