@@ -3069,6 +3069,28 @@
       "source_url": "https://www.fox13now.com/news/politics/critics-question-utahs-6-1-billion-tax-deal-for-google-data-center-project",
       "source_title": "FOX 13 — Google's new Utah data center project comes with $6.1 billion in incentives (Dec. 2026)",
       "single_source": false
+    },
+    {
+      "id": "resp-google-clay-county-willett-2026-02",
+      "project_id": "google-clay-county-mo",
+      "date": "2026-02-14",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Kansas City Council member Nathan Willett of the First District called for transparency and said too many incentives were being given to data centers. Willett wants more money to go to Northland school districts.",
+      "source_url": "https://www.yahoo.com/news/articles/google-confirms-10b-500-acre-120000333.html",
+      "source_title": "The Kansas City Star via Yahoo News — Google confirms $10B, 500-acre data center in Kansas City's Northland (Feb. 14, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-google-clay-county-withington-2026-02",
+      "project_id": "google-clay-county-mo",
+      "date": "2026-02-14",
+      "stance": "positive",
+      "constituency": "local_government",
+      "summary": "Clay County Commissioner Jason Withington welcomed Google's confirmation of the campus, saying it means jobs, opportunity and momentum for the county.",
+      "source_url": "https://www.yahoo.com/news/articles/google-confirms-10b-500-acre-120000333.html",
+      "source_title": "The Kansas City Star via Yahoo News — Google confirms $10B, 500-acre data center in Kansas City's Northland (Feb. 14, 2026)",
+      "single_source": true
     }
   ]
 }
