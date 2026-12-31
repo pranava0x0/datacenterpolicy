@@ -15494,6 +15494,184 @@
           ]
         }
       }
+    },
+    {
+      "id": "google-haskell-energy-solar-storage-2025",
+      "company_slug": "google",
+      "project_id": "google-haskell-tx",
+      "country": "US",
+      "theme": "energy",
+      "statement": "One of our new Haskell County data centers will be built alongside a new solar and battery storage plant.",
+      "source_url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-texas/",
+      "source_title": "Google — New $40 billion investment in Texas",
+      "published_at": "2025-11-14",
+      "captured_at": "2026-12-31",
+      "field_evidence": {
+        "statement": {
+          "value": "One of our new Haskell County data centers will be built alongside a new solar and battery storage plant.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-texas/",
+              "title": "Google — New $40 billion investment in Texas",
+              "quote": "One of our new Haskell County data centers will be built alongside a new solar and battery storage plant.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "google-haskell-water-air-cooling-2025",
+      "company_slug": "google",
+      "project_id": "google-haskell-tx",
+      "country": "US",
+      "theme": "water",
+      "statement": "Once complete, these facilities will use advanced air-cooling technology, limiting water use to site operations like kitchens.",
+      "source_url": "https://datacenters.google/google-advances-water-security-in-texas/",
+      "source_title": "Google Data Centers — Google advances water security in Texas (Nov. 14, 2025)",
+      "published_at": "2025-11-14",
+      "captured_at": "2026-12-31",
+      "field_evidence": {
+        "statement": {
+          "value": "Once complete, these facilities will use advanced air-cooling technology, limiting water use to site operations like kitchens.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/google-advances-water-security-in-texas/",
+              "title": "Google Data Centers — Google advances water security in Texas (Nov. 14, 2025)",
+              "quote": "Once complete, these facilities will use advanced air-cooling technology, limiting water use to site operations like kitchens.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "google-haskell-engagement-partner-2026",
+      "company_slug": "google",
+      "project_id": "google-haskell-tx",
+      "country": "US",
+      "theme": "engagement",
+      "statement": "We have been told candidly that we haven't always been the best partner.",
+      "source_url": "https://lufkindailynews.com/news_reuters/state/google-pledges-6-million-to-west-texas-towns-as-data-center-is-built/article_04521bd9-3074-54f3-b42e-b80b023ae011.html",
+      "source_title": "Abilene Reporter-News via The Lufkin Daily News — Google pledges $6 million to West Texas towns as data center is built",
+      "captured_at": "2026-12-31",
+      "field_evidence": {
+        "statement": {
+          "value": "We have been told candidly that we haven't always been the best partner.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://lufkindailynews.com/news_reuters/state/google-pledges-6-million-to-west-texas-towns-as-data-center-is-built/article_04521bd9-3074-54f3-b42e-b80b023ae011.html",
+              "title": "Abilene Reporter-News via The Lufkin Daily News — Google pledges $6 million to West Texas towns as data center is built",
+              "quote": "We have been told candidly that we haven't always been the best partner.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "google-haskell-jobs-long-term-2026",
+      "company_slug": "google",
+      "project_id": "google-haskell-tx",
+      "country": "US",
+      "theme": "jobs",
+      "statement": "These are long-term, consistent career jobs.",
+      "source_url": "https://lufkindailynews.com/news_reuters/state/google-pledges-6-million-to-west-texas-towns-as-data-center-is-built/article_04521bd9-3074-54f3-b42e-b80b023ae011.html",
+      "source_title": "Abilene Reporter-News via The Lufkin Daily News — Google pledges $6 million to West Texas towns as data center is built",
+      "captured_at": "2026-12-31",
+      "field_evidence": {
+        "statement": {
+          "value": "These are long-term, consistent career jobs.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://lufkindailynews.com/news_reuters/state/google-pledges-6-million-to-west-texas-towns-as-data-center-is-built/article_04521bd9-3074-54f3-b42e-b80b023ae011.html",
+              "title": "Abilene Reporter-News via The Lufkin Daily News — Google pledges $6 million to West Texas towns as data center is built",
+              "quote": "These are long-term, consistent career jobs.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "google-lagrange-energy-generation-costs-2026",
+      "company_slug": "google",
+      "project_id": "google-lagrange-ga",
+      "country": "US",
+      "theme": "energy",
+      "statement": "All of the costs associated with bringing new generation resources are going to be borne by us",
+      "source_url": "https://www.wsbtv.com/news/local/thats-game-changer-lagrange-excited-be-site-google-data-center/MP5JXXKMFBEERJZMLFINDP32OM/",
+      "source_title": "WSB-TV — 'That's a game changer': LaGrange excited to be the site of a Google data center (Apr. 21, 2026)",
+      "published_at": "2026-04-21",
+      "captured_at": "2026-12-31",
+      "field_evidence": {
+        "statement": {
+          "value": "All of the costs associated with bringing new generation resources are going to be borne by us",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.wsbtv.com/news/local/thats-game-changer-lagrange-excited-be-site-google-data-center/MP5JXXKMFBEERJZMLFINDP32OM/",
+              "title": "WSB-TV — 'That's a game changer': LaGrange excited to be the site of a Google data center (Apr. 21, 2026)",
+              "quote": "All of the costs associated with bringing new generation resources are going to be borne by us",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }

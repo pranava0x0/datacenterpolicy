@@ -3091,6 +3091,39 @@
       "source_url": "https://www.yahoo.com/news/articles/google-confirms-10b-500-acre-120000333.html",
       "source_title": "The Kansas City Star via Yahoo News — Google confirms $10B, 500-acre data center in Kansas City's Northland (Feb. 14, 2026)",
       "single_source": true
+    },
+    {
+      "id": "resp-google-haskell-decker-2026-06",
+      "project_id": "google-haskell-tx",
+      "date": "2026-06-03",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Mayor James Decker of neighboring Stamford said the city is nervous but cautiously hopeful about the two campuses. Decker said Stamford would not have talked with Google about open-loop evaporative cooling and wants its help with additional water supplies.",
+      "source_url": "https://ktxs.com/news/cross-point/full-interviews/youd-have-to-be-nervous-googles-40-billion-texas-project-raises-water-concerns",
+      "source_title": "KTXS — 'You'd have to be nervous': Google's $40 billion Texas project raises water concerns (June 3, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-google-haskell-isbell-2026-11",
+      "project_id": "google-haskell-tx",
+      "date": "2026-11-19",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Haskell Mayor Christina Isbell said nobody in the city or county sought out data centers, and that the job now is to make the projects work for Haskell. City sales tax collections rose about 123% from 2025 to 2026, which Isbell called hard to predict.",
+      "source_url": "https://www.yahoo.com/news/articles/rural-texas-county-shrinking-then-114658874.html",
+      "source_title": "The Dallas Morning News via Yahoo News — A rural Texas county was shrinking. Then Google brought two hyperscale data center campuses (Nov. 19, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-google-haskell-thompson-2026-11",
+      "project_id": "google-haskell-tx",
+      "date": "2026-11-19",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Outgoing Haskell County Judge Kenny Thompson said the projects are changing the local way of life and residents are having to adapt. Thompson also said they give young people a chance to earn good money without leaving.",
+      "source_url": "https://www.yahoo.com/news/articles/rural-texas-county-shrinking-then-114658874.html",
+      "source_title": "The Dallas Morning News via Yahoo News — A rural Texas county was shrinking. Then Google brought two hyperscale data center campuses (Nov. 19, 2026)",
+      "single_source": true
     }
   ]
 }

@@ -4977,10 +4977,10 @@
       "announced_year": 2026,
       "claimed_investment_usd": 8000000000,
       "claimed_jobs": null,
-      "notes": "420-acre site at 411 Pegasus Parkway, Troup County (former Jindal Films plant). Google's second Georgia data center. ~400 MW estimated capacity. Google commits to paying 100% of power + infrastructure costs. $1M Groundswell SOUL energy-efficiency grant; Trust for Public Land partnership for Chattahoochee River habitat restoration. Numeric source check, November 28, 2026: investment, power capacity, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "420-acre site at 411 Pegasus Parkway, Troup County (former Jindal Films plant). Google's second Georgia data center. ~400 MW estimated capacity. Google commits to paying 100% of power + infrastructure costs. $1M Groundswell SOUL energy-efficiency grant; Trust for Public Land partnership for Chattahoochee River habitat restoration. Numeric source check, November 28, 2026: investment, power capacity, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. A July 22, 2026 state regional-impact filing (DRI 4797, PRL2) for the same address describes an existing data center building and a second of about 470,000 square feet, due in 2029. For the project it estimates a value of $1 billion, 40 to 60 full-time jobs, $4 to $6 million a year in local taxes and water demand of two to four million gallons a day from the City of LaGrange. Peak connected load is listed as 350 MW, supplied by MEAG. The state lists the review as completed.",
       "source_url": "https://www.atlantanewsfirst.com/2026/04/21/google-build-new-data-center-lagrange/",
       "source_title": "Atlanta News First — Google announces new data center in LaGrange (Apr 21 2026)",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-31",
       "acreage": 420,
       "power_mw": 400,
       "offtaker": "Google",
@@ -5035,6 +5035,16 @@
           "upcoming": false,
           "source_url": "https://www.atlantanewsfirst.com/2026/04/21/google-build-new-data-center-lagrange/",
           "source_title": "Atlanta News First — Google announces new data center in LaGrange"
+        },
+        {
+          "date": "2026-07-22",
+          "kind": "filing",
+          "title": "Regional-impact filing for a second LaGrange building",
+          "summary": "The City of LaGrange submitted a state filing for a second data center building of about 470,000 square feet at 411 Pegasus Parkway.",
+          "authority": "Georgia Department of Community Affairs",
+          "upcoming": false,
+          "source_url": "https://apps.dca.ga.gov/DRI/InitialForm.aspx?driid=4797",
+          "source_title": "Georgia DCA — DRI #4797 (PRL2), initial information form"
         }
       ],
       "field_evidence": {
@@ -5104,7 +5114,8 @@
             }
           ]
         }
-      }
+      },
+      "announced_date": "2026-04-21"
     },
     {
       "id": "google-stillwater-ok",
@@ -9327,10 +9338,10 @@
       "announced_year": 2025,
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "notes": "Part of Google's $40B Texas investment package. Two data center campuses in Haskell County, West Texas. One campus co-located with a solar plus battery storage project. On ERCOT grid. Construction underway as of early 2026.",
+      "notes": "Part of Google's $40 billion Texas investment through 2027. Two campuses about 20 miles apart, Journey on Red Creek Road and Thelma on Loop Road; one is to be built alongside a new solar and battery storage plant. Both were under construction in late October 2026, with more than 1,200 skilled trades workers at peak across the two sites (The Dallas Morning News, Nov. 19, 2026). State building filings by Homebound Group LLC list four data center buildings: Thelma at 280,000 and 350,000 square feet, and Journey at 285,282 and 210,420 square feet, with estimated costs totalling $1.5 billion and completion dates from April 2027 to March 2028. Haskell County signed tax abatement agreements for both campuses dated June 24, 2025. On Aug. 7, 2026 Google pledged $6 million to nonprofits around Haskell, Rule and Stamford. The map point is Haskell, not either site.",
       "source_url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-texas/",
       "source_title": "Google — New $40 billion investment in Texas",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-31",
       "offtaker": "Google",
       "field_evidence": {
         "claimed_investment_usd": {
@@ -9344,8 +9355,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "checked_at": "2026-12-31",
+          "limitation": "The $40 billion is state-wide and covers more than one site. State building filings estimate $1.5 billion for four Haskell County buildings, which is a construction estimate and not an investment Google has announced, so none is recorded.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/texas/",
@@ -9355,7 +9366,9 @@
             }
           ]
         }
-      }
+      },
+      "announced_date": "2025-11-14",
+      "project_page_url": "https://datacenters.google/locations/texas/"
     },
     {
       "id": "openai-saline-mi",

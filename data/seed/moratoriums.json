@@ -7820,14 +7820,24 @@
       "status": "enacted",
       "enacted_date": "2026-07-01",
       "effective_date": "2026-07-01",
-      "duration_months": 6,
+      "duration_months": 12,
       "bill_number": "Resolution 23-2026",
       "source_url": "https://www.montrosecounty.net/DocumentCenter/View/26287/Resolution-23-2026",
       "source_title": "Montrose County — Resolution 23-2026, 2026-07-01",
-      "captured_at": "2026-11-07",
-      "summary": "Montrose County adopted a data-center moratorium on July 1, 2026. The county pauses acceptance and processing of new applications for data-center facilities.",
-      "duration_description": "6 months from July 1, 2026, or until new regulations are adopted, whichever occurs first",
-      "key_reasons": []
+      "captured_at": "2026-12-31",
+      "summary": "Montrose County adopted a data-center moratorium on July 1, 2026, pausing acceptance and processing of new applications for data-center facilities. In December 2026 commissioners extended it for six months because draft regulations were not ready. The Planning Commission closed its public hearing on December 17 and plans to work on a final draft on January 28, 2027.",
+      "duration_description": "Six months from July 1, 2026, extended in December 2026 by a further six months. The original resolution ends sooner if new regulations are adopted.",
+      "key_reasons": [],
+      "resources": [
+        {
+          "url": "https://www.kjct8.com/news/local-news/montrose-county-extends-data-center-moratorium-6-months-to-craft-new-regulations",
+          "title": "KJCT — Montrose County extends data center moratorium 6 months to craft new regulations"
+        },
+        {
+          "url": "https://www.kvnf.org/podcast/kvnf-regional-newscast/2026-12-27/kvnf-regional-newscast-december-28-2026",
+          "title": "KVNF — Regional Newscast, December 28, 2026"
+        }
+      ]
     },
     {
       "id": "marietta-ga-2026-07",
@@ -10125,6 +10135,141 @@
           "title": "St. George News — St. George takes proactive approach to data centers with 6-month moratorium"
         }
       ]
+    },
+    {
+      "id": "fort-collins-co-2026-11",
+      "jurisdiction": "Fort Collins",
+      "jurisdiction_type": "city",
+      "state_code": "CO",
+      "status": "enacted",
+      "enacted_date": "2026-11-03",
+      "duration_months": null,
+      "duration_description": "Until April 6, 2027",
+      "ends_on": "2027-04-06",
+      "key_reasons": [],
+      "bill_number": "Ordinance No. 147, 2026",
+      "enacted_by": "City Council",
+      "summary": "Fort Collins adopted Ordinance No. 147 on second reading on November 3, 2026, after a unanimous first reading on October 20. It pauses new applications for any data center as a primary use and for accessory data centers above 10 megawatts. Staff aim to bring permanent rules to a first reading on March 2, 2027.",
+      "source_url": "https://collegian.com/articles/news/2026/11/category-news-october-city-council-recap-biennial-budget-housing-follow-up-data-center-moratorium/",
+      "source_title": "The Rocky Mountain Collegian — October city council recap (Nov. 12, 2026)",
+      "resources": [
+        {
+          "url": "https://mccmeetings.blob.core.usgovcloudapi.net/fortcollco-pubu/MEET-Packet-598bc75958fb449185d8e1246cf812dc.pdf",
+          "title": "City of Fort Collins — City Council agenda packet, Oct. 20, 2026 (Item 18, Ordinance No. 147)"
+        }
+      ],
+      "session": "2026",
+      "captured_at": "2026-12-31"
+    },
+    {
+      "id": "brighton-co-2026-10",
+      "jurisdiction": "Brighton",
+      "jurisdiction_type": "city",
+      "state_code": "CO",
+      "status": "enacted",
+      "enacted_date": "2026-10-20",
+      "duration_months": 12,
+      "duration_description": "One year from the ordinance's effective date, which the city's release does not state; extended by 90 days if replacement rules are not finished by then",
+      "key_reasons": [
+        "water",
+        "energy"
+      ],
+      "enacted_by": "City Council",
+      "city_council_vote": "9-0",
+      "summary": "The Brighton City Council approved a one-year moratorium 9-0 on second reading on October 20, 2026. The city will not accept, process or approve permit, license, zoning or other land use applications where a data center is a proposed use while staff draft regulations.",
+      "source_url": "https://www.brightonco.gov/m/newsflash/Home/Detail/2989",
+      "source_title": "City of Brighton — City Council approves one-year data center moratorium (Oct. 21, 2026)",
+      "resources": [
+        {
+          "url": "https://www.brightonco.gov/m/newsflash/home/detail/2985",
+          "title": "City of Brighton — City Council approves data center moratorium on first reading (Oct. 7, 2026)"
+        }
+      ],
+      "session": "2026",
+      "captured_at": "2026-12-31"
+    },
+    {
+      "id": "loveland-co-2026-09",
+      "jurisdiction": "Loveland",
+      "jurisdiction_type": "city",
+      "state_code": "CO",
+      "status": "enacted",
+      "enacted_date": "2026-09-15",
+      "duration_months": 12,
+      "duration_description": "12 months, or less if the council approves new land-use regulations first",
+      "power_threshold_mw": 10,
+      "key_reasons": [],
+      "enacted_by": "City Council",
+      "city_council_vote": "7-2",
+      "summary": "The Loveland City Council voted 7-2 on September 15, 2026 for a resolution suspending new land use applications for certain types of data centers. Projects needing less than 10 megawatts are still allowed. The council lengthened the pause from the nine months staff proposed.",
+      "source_url": "https://bizwest.com/2026/09/16/loveland-imposes-12-month-data-center-moratorium/",
+      "source_title": "BizWest — Loveland imposes 12-month data center moratorium (Sept. 16, 2026)",
+      "resources": [
+        {
+          "url": "https://bizwest.com/2026/10/23/loveland-council-to-weigh-data-center-impacts/",
+          "title": "BizWest — Loveland council to weigh data-center impacts (Oct. 23, 2026)"
+        },
+        {
+          "url": "https://mccmeetings.blob.core.usgovcloudapi.net/fortcollco-pubu/MEET-Packet-598bc75958fb449185d8e1246cf812dc.pdf",
+          "title": "City of Fort Collins — City Council agenda packet, Oct. 20, 2026 (lists regional moratoriums)"
+        }
+      ],
+      "session": "2026",
+      "captured_at": "2026-12-31"
+    },
+    {
+      "id": "berthoud-co-2026-09",
+      "jurisdiction": "Berthoud",
+      "jurisdiction_type": "city",
+      "state_code": "CO",
+      "status": "enacted",
+      "enacted_date": "2026-09-22",
+      "duration_months": 12,
+      "duration_description": "One year",
+      "key_reasons": [],
+      "bill_number": "Ordinance 1391",
+      "enacted_by": "Board of Trustees",
+      "city_council_vote": "5-2",
+      "summary": "The Berthoud Board of Trustees voted 5-2 on September 22, 2026 for a one-year moratorium on large data center applications. Ordinance 1391 suspends their acceptance, processing and approval while the town considers permanent rules.",
+      "source_url": "https://www.longmontleader.com/colorado-news/berthoud-develops-data-center-regulations-following-one-year-moratorium-12951783",
+      "source_title": "The Longmont Leader — Berthoud develops data center regulations following one-year moratorium (Oct. 28, 2026)",
+      "resources": [
+        {
+          "url": "https://bizwest.com/2026/09/23/berthoud-oks-1-year-pause-on-data-center-applications/",
+          "title": "BizWest — Berthoud OKs 1-year pause on data-center applications (Sept. 23, 2026)"
+        }
+      ],
+      "session": "2026",
+      "captured_at": "2026-12-31"
+    },
+    {
+      "id": "aurora-co-2026-11",
+      "jurisdiction": "Aurora",
+      "jurisdiction_type": "city",
+      "state_code": "CO",
+      "status": "enacted",
+      "enacted_date": "2026-11-23",
+      "duration_months": null,
+      "duration_description": "Through September 30, 2027, or until the council determines appropriate land use regulations are in place",
+      "ends_on": "2027-09-30",
+      "key_reasons": [],
+      "enacted_by": "City Council",
+      "city_council_vote": "Unanimous; Councilmember Curtis Gardner was excused",
+      "summary": "The Aurora City Council unanimously passed a partial moratorium on November 23, 2026. It bars new data centers west and south of Powhaton Road and Interstate 70, most of the city. Projects with accepted applications, including Trident and a Microsoft campus, are not covered. Two broader proposals failed earlier in 2026.",
+      "source_url": "https://sentinelcolorado.com/metro/aurora-city-council-passes-data-center-moratorium-through-september-2027/",
+      "source_title": "Sentinel Colorado — Aurora City Council passes data center moratorium through September 2027 (Nov. 23, 2026)",
+      "resources": [
+        {
+          "url": "https://sentinelcolorado.com/metro/microsoft-moves-forward-with-data-center-amid-new-aurora-moratorium-and-regulations/",
+          "title": "Sentinel Colorado — Microsoft moves forward with data center amid new Aurora moratorium and regulations"
+        },
+        {
+          "url": "https://sentinelcolorado.com/metro/aurora-city-council-unanimously-approves-new-data-center-regs-including-residential-setbacks/",
+          "title": "Sentinel Colorado — Aurora City Council unanimously approves new data center regs, including residential setbacks (Dec. 28, 2026)"
+        }
+      ],
+      "session": "2026",
+      "captured_at": "2026-12-31"
     }
   ]
 }

@@ -19000,6 +19000,407 @@
           ]
         }
       }
+    },
+    {
+      "id": "haskell-county-tx-homebound-google-abatement-2025",
+      "title": "Haskell County, TX — tax abatement agreements for the Google campuses",
+      "instrument": "benefit_agreement",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Haskell County, TX",
+      "state_code": "TX",
+      "date": "2025-06-24",
+      "company_slugs": [
+        "google"
+      ],
+      "counterparties": [
+        "Haskell County",
+        "Homebound Group LLC"
+      ],
+      "benefit_themes": [
+        "tax_revenue",
+        "jobs",
+        "community_grants"
+      ],
+      "principles": [
+        "incentive_terms",
+        "community_benefits"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "Phase 1 of which is anticipated to have initial capital costs of approximately $1 billion dollars",
+        "a 100% property tax abatement of the ad valorem property taxes levied by the County",
+        "the Project Entity agrees to create at least fifty (50) permanent full time jobs at the Project (regardless of the number of Phases or Data Centers)",
+        "in the aggregate amount of $20,000.00 per year of this Agreement to which an abatement applies",
+        "the County shall be entitled to recapture all property taxes which have been abated by this Agreement less all payments in lieu of taxes actually paid by Project Entity"
+      ],
+      "summary": "Haskell County signed separate abatement agreements with Homebound Group LLC for the Journey and Thelma campuses, dated June 24, 2025; the county lists both as Google. The quoted terms are Journey's. Each phase gets a full abatement of county property tax for ten years, other than the debt-service rate, in return for a payment of 25% of the abated real property tax on phase 1 and 20% on later phases. The company signed the Journey agreement on July 31, 2025. The job requirement applies only if the project is built.",
+      "source_url": "https://newtools.cira.state.tx.us/upload/page/9220/docs/Homebound%20Group%20LLC.pdf",
+      "source_title": "Haskell County, TX — Tax abatement agreement with Homebound Group LLC, Journey (signed 2025)",
+      "resources": [
+        {
+          "url": "https://newtools.cira.state.tx.us/upload/page/9220/docs/Homebound%20data%20center%20Thelma.pdf",
+          "title": "Haskell County, TX — Amended and restated tax abatement agreement with Homebound Group LLC, Thelma (scanned)"
+        },
+        {
+          "url": "https://newtools.cira.state.tx.us/page/haskell.Abatement",
+          "title": "Haskell County, TX — Abatement agreements page"
+        }
+      ],
+      "related_project_ids": [
+        "google-haskell-tx"
+      ],
+      "captured_at": "2026-12-31",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Phase 1 of which is anticipated to have initial capital costs of approximately $1 billion dollars",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://newtools.cira.state.tx.us/upload/page/9220/docs/Homebound%20Group%20LLC.pdf",
+              "title": "Haskell County, TX — Tax abatement agreement with Homebound Group LLC, Journey (signed 2025)",
+              "quote": "Phase 1 of which is anticipated to have initial capital costs of approximately $1 billion dollars",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "a 100% property tax abatement of the ad valorem property taxes levied by the County",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://newtools.cira.state.tx.us/upload/page/9220/docs/Homebound%20Group%20LLC.pdf",
+              "title": "Haskell County, TX — Tax abatement agreement with Homebound Group LLC, Journey (signed 2025)",
+              "quote": "a 100% property tax abatement of the ad valorem property taxes levied by the County",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "the Project Entity agrees to create at least fifty (50) permanent full time jobs at the Project (regardless of the number of Phases or Data Centers)",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://newtools.cira.state.tx.us/upload/page/9220/docs/Homebound%20Group%20LLC.pdf",
+              "title": "Haskell County, TX — Tax abatement agreement with Homebound Group LLC, Journey (signed 2025)",
+              "quote": "the Project Entity agrees to create at least fifty (50) permanent full time jobs at the Project (regardless of the number of Phases or Data Centers)",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "in the aggregate amount of $20,000.00 per year of this Agreement to which an abatement applies",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://newtools.cira.state.tx.us/upload/page/9220/docs/Homebound%20Group%20LLC.pdf",
+              "title": "Haskell County, TX — Tax abatement agreement with Homebound Group LLC, Journey (signed 2025)",
+              "quote": "in the aggregate amount of $20,000.00 per year of this Agreement to which an abatement applies",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[4]": {
+          "value": "the County shall be entitled to recapture all property taxes which have been abated by this Agreement less all payments in lieu of taxes actually paid by Project Entity",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://newtools.cira.state.tx.us/upload/page/9220/docs/Homebound%20Group%20LLC.pdf",
+              "title": "Haskell County, TX — Tax abatement agreement with Homebound Group LLC, Journey (signed 2025)",
+              "quote": "the County shall be entitled to recapture all property taxes which have been abated by this Agreement less all payments in lieu of taxes actually paid by Project Entity",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "adams-county-co-data-center-conditional-use-2026-11",
+      "title": "Adams County limits data centers to industrial parcels of at least 100 acres",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Adams County",
+      "state_code": "CO",
+      "date": "2026-11-17",
+      "benefit_themes": [
+        "engagement"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Add data centers as a primary use, conditionally permitted in all industrial zone districts, and add a 100-acre minimum parcel size requirement"
+      ],
+      "summary": "Adams County commissioners unanimously approved an overhaul of the county's land use rules on November 17, 2026. It makes data centers a conditional use in every industrial zone district and requires a parcel of at least 100 acres. Commissioners called for a moratorium while fuller rules are written and passed one on December 15, 2026. The adopted text was not reachable, so this record cites press coverage.",
+      "source_url": "https://www.denvergazette.com/2026/11/17/adams-county-commissioners-vote-to-overhaul-development-regulations/",
+      "source_title": "The Denver Gazette — Adams County approves development regulation overhaul (Nov. 17, 2026)",
+      "captured_at": "2026-12-31",
+      "related": [
+        {
+          "kind": "moratorium",
+          "id": "adams-county-co-2026-12",
+          "relation": "related",
+          "note": "Passed four weeks later while the county writes fuller rules."
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Add data centers as a primary use, conditionally permitted in all industrial zone districts, and add a 100-acre minimum parcel size requirement",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.denvergazette.com/2026/11/17/adams-county-commissioners-vote-to-overhaul-development-regulations/",
+              "title": "The Denver Gazette — Adams County approves development regulation overhaul (Nov. 17, 2026)",
+              "quote": "Add data centers as a primary use, conditionally permitted in all industrial zone districts, and add a 100-acre minimum parcel size requirement",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "aurora-co-data-center-code-2026-12",
+      "title": "Aurora, CO bars data centers within 750 feet of homes",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Aurora, CO",
+      "state_code": "CO",
+      "date": "2026-12-21",
+      "benefit_themes": [
+        "engagement"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "ban data centers within 750 feet of homes and make them a conditional use between 750 feet and a half-mile away from homes",
+        "the new regulations require data centers to conduct noise modeling studies and put up screening walls for ground or roof equipment"
+      ],
+      "summary": "On December 21, 2026 the Aurora City Council unanimously approved development code changes for data centers on final vote. Data centers are barred within 750 feet of homes and need a public hearing between 750 feet and half a mile. They remain limited to certain zoning districts, including industrial and airport zones. Applications the city had already accepted are not covered.",
+      "source_url": "https://sentinelcolorado.com/metro/aurora-city-council-unanimously-approves-new-data-center-regs-including-residential-setbacks/",
+      "source_title": "Sentinel Colorado — Aurora City Council unanimously approves new data center regs, including residential setbacks (Dec. 28, 2026)",
+      "captured_at": "2026-12-31",
+      "related": [
+        {
+          "kind": "moratorium",
+          "id": "aurora-co-2026-11",
+          "relation": "related",
+          "note": "The partial moratorium runs until the council determines appropriate rules are in place."
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "ban data centers within 750 feet of homes and make them a conditional use between 750 feet and a half-mile away from homes",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sentinelcolorado.com/metro/aurora-city-council-unanimously-approves-new-data-center-regs-including-residential-setbacks/",
+              "title": "Sentinel Colorado — Aurora City Council unanimously approves new data center regs, including residential setbacks (Dec. 28, 2026)",
+              "quote": "ban data centers within 750 feet of homes and make them a conditional use between 750 feet and a half-mile away from homes",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "the new regulations require data centers to conduct noise modeling studies and put up screening walls for ground or roof equipment",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://sentinelcolorado.com/metro/aurora-city-council-unanimously-approves-new-data-center-regs-including-residential-setbacks/",
+              "title": "Sentinel Colorado — Aurora City Council unanimously approves new data center regs, including residential setbacks (Dec. 28, 2026)",
+              "quote": "the new regulations require data centers to conduct noise modeling studies and put up screening walls for ground or roof equipment",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "boulder-county-co-data-center-code-2026-11",
+      "title": "Boulder County, CO prohibits data centers over 50 kW",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Boulder County",
+      "state_code": "CO",
+      "date": "2026-11-10",
+      "benefit_themes": [
+        "engagement"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "Defines data center as a use and prohibits data centers over 50 kW of IT energy.",
+        "Requires Limited Impact Special Review for approval.",
+        "Limits the use to the General and Light Industrial zoning districts."
+      ],
+      "summary": "Boulder County commissioners approved Land Use Code amendments for data centers on November 10, 2026. In unincorporated areas, data centers over 50 kilowatts of IT energy are prohibited, and smaller ones need special review in industrial districts. The rules replaced a moratorium adopted in June.",
+      "source_url": "https://bouldercounty.gov/property-and-land/land-use/planning/land-use-code-update/dc-26-0003/",
+      "source_title": "Boulder County — DC-26-0003: Data Centers",
+      "captured_at": "2026-12-31",
+      "related": [
+        {
+          "kind": "moratorium",
+          "id": "boulder-county-co-2026-06",
+          "relation": "replaces",
+          "note": "The moratorium ended when the rules took effect."
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Defines data center as a use and prohibits data centers over 50 kW of IT energy.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://bouldercounty.gov/property-and-land/land-use/planning/land-use-code-update/dc-26-0003/",
+              "title": "Boulder County — DC-26-0003: Data Centers",
+              "quote": "Defines data center as a use and prohibits data centers over 50 kW of IT energy.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Requires Limited Impact Special Review for approval.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://bouldercounty.gov/property-and-land/land-use/planning/land-use-code-update/dc-26-0003/",
+              "title": "Boulder County — DC-26-0003: Data Centers",
+              "quote": "Requires Limited Impact Special Review for approval.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "Limits the use to the General and Light Industrial zoning districts.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-31",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://bouldercounty.gov/property-and-land/land-use/planning/land-use-code-update/dc-26-0003/",
+              "title": "Boulder County — DC-26-0003: Data Centers",
+              "quote": "Limits the use to the General and Light Industrial zoning districts.",
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "identifier": "Docket DC-26-0003"
     }
   ]
 }
