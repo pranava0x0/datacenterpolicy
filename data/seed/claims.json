@@ -10972,7 +10972,7 @@
       "id": "amazon-montgomery-city-mo-jobs-community-2026",
       "company_slug": "amazon",
       "theme": "jobs",
-      "statement": "We're building data centers that will create hundreds of new jobs, support educators and students, and strengthen local infrastructure. Our investment matters most when the community is better for it.",
+      "statement": "We're building data centers that will create hundreds of new jobs, support educators and students, and strengthen local infrastructure. That includes $3 million to support local emergency dispatch services, and more than $1 million for a new community gathering space at the Montgomery County Fairgrounds. Our investment matters most when the community is better for it.",
       "source_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
       "source_title": "Amazon — Amazon announces multibillion-dollar data center investment in Missouri (David Zapolsky, Chief Global Affairs and Legal Officer)",
       "captured_at": "2026-07-05",
@@ -10980,24 +10980,106 @@
       "project_id": "amazon-montgomery-city-mo",
       "field_evidence": {
         "statement": {
-          "value": "We're building data centers that will create hundreds of new jobs, support educators and students, and strengthen local infrastructure. Our investment matters most when the community is better for it.",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
+          "value": "We're building data centers that will create hundreds of new jobs, support educators and students, and strengthen local infrastructure. That includes $3 million to support local emergency dispatch services, and more than $1 million for a new community gathering space at the Montgomery County Fairgrounds. Our investment matters most when the community is better for it.",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Amazon's Montgomery County, Missouri campus.",
+          "unit": "text",
           "source_unit": null,
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "checked_at": "2026-12-30",
+          "limitation": "A company statement; no agreement was reviewed.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
               "title": "Amazon — Amazon announces multibillion-dollar data center investment in Missouri (David Zapolsky, Chief Global Affairs and Legal Officer)",
-              "quote": "We're building data centers that will create hundreds of new jobs, support educators and students, and strengthen local infrastructure. Our investment matters most when the community is better for it.",
-              "published_at": null
+              "quote": "We're building data centers that will create hundreds of new jobs, support educators and students, and strengthen local infrastructure. That includes $3 million to support local emergency dispatch services, and more than $1 million for a new community gathering space at the Montgomery County Fairgrounds. Our investment matters most when the community is better for it.",
+              "published_at": "2026-06-15"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "amazon-montgomery-city-mo-jobs-2026",
+      "company_slug": "amazon",
+      "theme": "jobs",
+      "statement": "The project will enable road and water infrastructure improvements and is expected to create over 400 full-time data center jobs and thousands of construction jobs.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+      "source_title": "About Amazon — Amazon announces multibillion-dollar data center investment in Missouri",
+      "captured_at": "2026-12-30",
+      "published_at": "2026-06-15",
+      "project_id": "amazon-montgomery-city-mo",
+      "metric": {
+        "value": 400,
+        "unit": "jobs",
+        "kind": "operational"
+      },
+      "formal_agreement": false,
+      "field_evidence": {
+        "statement": {
+          "value": "The project will enable road and water infrastructure improvements and is expected to create over 400 full-time data center jobs and thousands of construction jobs.",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Amazon's Montgomery County, Missouri campus.",
+          "unit": "text",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "A projection; no hiring record was reviewed.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+              "title": "About Amazon — Amazon announces multibillion-dollar data center investment in Missouri",
+              "quote": "The project will enable road and water infrastructure improvements and is expected to create over 400 full-time data center jobs and thousands of construction jobs.",
+              "published_at": "2026-06-15"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "amazon-montgomery-city-mo-community-2026",
+      "company_slug": "amazon",
+      "theme": "community_grants",
+      "statement": "A new data center campus in Montgomery County will include over $7 million in community contributions from Amazon including funding for emergency dispatch services, a new gathering space at the fairgrounds, and a new community fund to provide grants for community projects.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+      "source_title": "About Amazon — Amazon announces multibillion-dollar data center investment in Missouri",
+      "captured_at": "2026-12-30",
+      "published_at": "2026-06-15",
+      "project_id": "amazon-montgomery-city-mo",
+      "metric": {
+        "value": 7000000,
+        "unit": "usd",
+        "kind": "community_investment"
+      },
+      "formal_agreement": false,
+      "field_evidence": {
+        "statement": {
+          "value": "A new data center campus in Montgomery County will include over $7 million in community contributions from Amazon including funding for emergency dispatch services, a new gathering space at the fairgrounds, and a new community fund to provide grants for community projects.",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Amazon's Montgomery County, Missouri campus.",
+          "unit": "text",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-30",
+          "limitation": "A company statement; no payment record or agreement was reviewed.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+              "title": "About Amazon — Amazon announces multibillion-dollar data center investment in Missouri",
+              "quote": "A new data center campus in Montgomery County will include over $7 million in community contributions from Amazon including funding for emergency dispatch services, a new gathering space at the fairgrounds, and a new community fund to provide grants for community projects.",
+              "published_at": "2026-06-15"
             }
           ]
         }

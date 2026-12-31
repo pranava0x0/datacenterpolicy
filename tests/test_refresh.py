@@ -307,14 +307,18 @@ class TestHomeDigest:
 
 
 def test_home_digest_enacted_count_excludes_lifted() -> None:
-    """A moratorium with a lifted_date has ended; Home must not call it enacted."""
+    """A pause that was lifted, or whose end date has passed, is over; Home must not count it."""
     import json as _json
 
     morats = _json.loads((ROOT / "data" / "seed" / "moratoriums.json").read_text())["moratoriums"]
     home = _json.loads((ROOT / "docs" / "data" / "home.json").read_text())
     lifted = [m for m in morats if m["status"] == "enacted" and m.get("lifted_date")]
     assert lifted, "no lifted record in the seed; the test would prove nothing"
-    expect = sum(m["status"] == "enacted" and not m.get("lifted_date") for m in morats)
+    built = home["generated_at"][:10]
+    expect = sum(
+        m["status"] == "enacted" and not m.get("lifted_date") and (m.get("ends_on") or built) >= built
+        for m in morats
+    )
     assert home["totals"]["moratoriums_enacted"] == expect
 
 

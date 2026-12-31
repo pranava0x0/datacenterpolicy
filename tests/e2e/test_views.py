@@ -4245,10 +4245,13 @@ class TestPr86ReviewFixes:
         morats = self._morats()
         lifted = [m for m in morats if m.get("lifted_date")]
         assert lifted, "seed has no lifted moratorium; the test would prove nothing"
-        want = sum(1 for m in morats if m["status"] == "enacted" and not m.get("lifted_date"))
-        assert want < sum(1 for m in morats if m["status"] == "enacted")
         page.goto(base_url + "/#moratoriums")
         page.wait_for_selector("#moratoriums-tbody tr[data-id]", timeout=E2E_WAIT)
+        # A pause past its end date is over too; effectiveStatus uses the UTC day.
+        today = page.evaluate("() => new Date().toISOString().slice(0, 10)")
+        want = sum(1 for m in morats if m["status"] == "enacted" and not m.get("lifted_date")
+                   and (m.get("ends_on") or today) >= today)
+        assert want < sum(1 for m in morats if m["status"] == "enacted")
         tile = page.locator("#moratorium-stats .rp-stat", has_text="Enacted").locator(".rp-stat-value")
         assert int(tile.inner_text()) == want
         # Status filter: Enacted excludes them, Lifted shows exactly them.

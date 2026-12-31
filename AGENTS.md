@@ -161,6 +161,10 @@ or navigation change and report the before/after in the PR.
   audits, evidence dumps, specs and progress notes go under `notes/` (only
   `notes/agent/` is tracked), `AGENT_RUNS.md`, `ISSUES.md` or `uat/`, all in
   `.gitignore`. Never `git add -f` them. PR text says what changed, briefly.
+- Reconcile every checkout before calling work done (owner, 2026-12-30):
+  uncommitted edits, stashes, unpushed branches and loose commits. Compare
+  contents with main, then bring in only what is useful and missing, as new
+  commits.
 - Bugs and fixes go in commit messages; leads and deferred work in
   `BACKLOG.md`; reusable lessons in the matching companion file.
 - Attribution: commits and PRs name no AI tool or model. No `Co-Authored-By`

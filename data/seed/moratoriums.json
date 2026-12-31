@@ -668,7 +668,13 @@
           "title": "GovInfo — H.R.9442 (House companion, status)"
         }
       ],
-      "state_code": null
+      "state_code": null,
+      "bill_number": "S.4214 / H.R.9442",
+      "session": "119th Congress",
+      "sponsors": [
+        "Sen. Bernie Sanders (I-VT)",
+        "Rep. Alexandria Ocasio-Cortez (D-NY)"
+      ]
     },
     {
       "id": "florida-state-2026-07",
@@ -724,17 +730,17 @@
       "status": "failed",
       "enacted_date": null,
       "effective_date": null,
-      "duration_months": 14,
-      "duration_description": "Until March 1, 2027",
+      "duration_months": null,
+      "duration_description": "From the act's effective date to March 1, 2027 (bill failed)",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency",
         "energy"
       ],
-      "summary": "Georgia HB1012 (proposed 2026) blocks local governments from issuing new data center permits until March 1, 2027. Provides time for state and local review of DC impacts on water, grid, and communities. Supported by environmental groups and municipalities wary of uncontrolled DC expansion. Balances Georgia's interest in data center jobs (Amazon HQ) against concerns about rapid growth. Creates state-level oversight structure for permitting.",
-      "source_url": "https://www.deseret.com/business/2026/05/16/data-centers-bans-moratoriums-state-legislatures-citizen-opposition-initiatives-referendum-artificial-intelligence-water-sair-quality/",
-      "source_title": "Deseret News — Data centers bans and moratoriums",
-      "captured_at": "2026-07-15",
+      "summary": "Georgia HB1012 would have barred counties, cities, local authorities and other political subdivisions from issuing permits, licenses or certificates for data center construction until March 1, 2027. Permits issued before July 1, 2026 were exempt. The bill died in the House when the 2025-2026 session ended.",
+      "source_url": "https://www.legis.ga.gov/api/legislation/document/20252026/240070",
+      "source_title": "Georgia General Assembly — House Bill 1012 (LC 64 0026), bill text",
+      "captured_at": "2026-12-30",
       "resources": [
         {
           "url": "https://www.legis.ga.gov/",
@@ -743,14 +749,18 @@
         {
           "url": "https://datacenterbans.com/",
           "title": "DatacenterBans.com"
-        },
-        {
-          "url": "https://www.deseret.com/business/2026/05/16/data-centers-bans-moratoriums-state-legislatures-citizen-opposition-initiatives-referendum-artificial-intelligence-water-sair-quality/",
-          "title": "Regional Coverage"
         }
       ],
       "failure_reason": "Did not pass the House by Crossover Day (March 6, 2026); died at Sine Die adjournment of the 2025-2026 Georgia General Assembly biennium on April 2, 2026, having stalled at House Second Readers (last action January 28, 2026).",
-      "state_code": "GA"
+      "state_code": "GA",
+      "bill_number": "HB1012",
+      "session": "2025-2026",
+      "sponsors": [
+        "Rep. Romman (97th)",
+        "Rep. Ridley (22nd)",
+        "Rep. Oliver (84th)",
+        "Rep. Frye (122nd)"
+      ]
     },
     {
       "id": "greenfield-ma-2026-07",
@@ -1856,18 +1866,22 @@
       "status": "failed",
       "enacted_date": null,
       "effective_date": null,
-      "duration_months": 24,
-      "duration_description": "2 years pending grid modernization",
-      "power_threshold_mw": 10,
+      "duration_months": 12,
+      "duration_description": "1 year from the act's effective date (bill failed)",
+      "power_threshold_mw": null,
       "key_reasons": [
         "transparency",
         "energy"
       ],
-      "summary": "HB1265: proposed one-year moratorium on new data-center construction plus a legislative study committee on environmental impact, while the state modernizes electrical grid infrastructure. Voted Inexpedient to Legislate (ITL) on the House floor, March 11, 2026 — the bill died.",
+      "summary": "HB1265 would have barred starting construction of a new data center anywhere in New Hampshire for one year and created a legislative committee to study environmental impact. It set no size or megawatt threshold. The House voted it Inexpedient to Legislate by voice vote on March 11, 2026.",
       "source_url": "https://gc.nh.gov/bill_status/billinfo.aspx?id=1685",
       "source_title": "New Hampshire General Court — HB1265 bill status",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-12-30",
       "resources": [
+        {
+          "url": "https://bills.nhliberty.org/bills/2026/HB1265",
+          "title": "NH Liberty Alliance — copy of the HB1265 text and docket"
+        },
         {
           "url": "https://gc.nh.gov/",
           "title": "New Hampshire Legislature"
@@ -1879,7 +1893,13 @@
       ],
       "bill_number": "HB1265",
       "failure_reason": "Voted \"Inexpedient to Legislate\" (ITL) by voice vote on the House floor, March 11, 2026.",
-      "state_code": "NH"
+      "state_code": "NH",
+      "sponsors": [
+        "Rep. Schmidt (Strafford 14)",
+        "Rep. W. Thomas (Hillsborough 12)",
+        "Rep. Caplan (Merrimack 8)"
+      ],
+      "session": "2026"
     },
     {
       "id": "new-orleans-city-2026-01",
