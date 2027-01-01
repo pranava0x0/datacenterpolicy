@@ -389,6 +389,16 @@
       "last_reviewed": "2026-11-22",
       "summary": "Checked news since May capture; added Signal Ohio Jul 16: Ohio EPA air permit granted late May + 0.7-acre wetland fill permit (notes) and a residents' response. Source_url (DCD) not re-fetched."
     },
+    "site:google-linn-county-ia": {
+      "last_reviewed": "2027-01-01",
+      "summary": "Annexed by Palo 5-0 Dec 21 (added response, acreage, investment, water study). Development, water and road agreements pending. No state water permit found. Ratepayer assessment unchanged; original source blocks scripts.",
+      "follow_ups": [
+        {
+          "due": "2027-04-01",
+          "what": "Linn County regional water study results (expected March 2027) and any Palo-Google development agreement"
+        }
+      ]
+    },
     "site:google-little-rock-ar": {
       "last_reviewed": "2026-11-22",
       "summary": "No new status source (DCD blocked). Added two Jun 2 City Board responses (ordinance passed unanimously; Sweet Home residents) from Arkansas Times. Leads: possible two-site blend, LR ordinance as Policy, ADG contract lawsuit."
@@ -783,8 +793,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-30",
-        "summary": "Archuleta: Dec 30 search finds no extension or lapse notice. Record unchanged; Jan 6 follow-up stands."
+        "date": "2027-01-01",
+        "summary": "Archuleta: Jan 1 search finds no citable extension or lapse notice. Record unchanged; Jan 6 follow-up stands."
       },
       "last_reviewed": "2026-12-31",
       "summary": "Added moratoriums (Aurora, Fort Collins, Brighton, Loveland, Berthoud) and rules (Aurora, Adams, Boulder counties); Montrose extended six months; Xcel tariff provisions approved, written decision not read. Archuleta: still no citable extension or lapse. Other proposed items not re-read."
@@ -806,27 +816,39 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2027-01-01",
-          "what": "Bulloch County moratorium ends Dec 31, 2026 unless extended or replaced (bulloch-county-ga-2026-02)"
+          "due": "2027-01-08",
+          "what": "Clayton County (clayton-county-ga-2026-06): was the moratorium extended past Dec 31, 2026? Check the county page and December minutes"
+        },
+        {
+          "due": "2027-01-13",
+          "what": "Coweta County: result of the Jan 12 special election on Project Sail and data center zoning"
+        },
+        {
+          "due": "2027-01-15",
+          "what": "Newton County (newton-county-ga-2026-12): 30-day moratorium from Dec 15 ends about Jan 14; extended?"
         },
         {
           "due": "2027-01-15",
           "what": "Savannah: data-center ordinance and the extension's exact end date (60 days max from the Dec 10 vote / Jan 29 sunset); Garden City: was the data-center zoning ordinance adopted before or after the Dec 15 lapse?"
         },
         {
+          "due": "2027-01-20",
+          "what": "Effingham County (effingham-county-ga-2026-11): did commissioners adopt the moratorium tabled to January?"
+        },
+        {
           "due": "2027-02-03",
           "what": "Coweta County (coweta-county-ga-2026-06): moratorium extended to Feb 2 2027 — lapsed, extended again, or replaced by amended ordinance? Also the Jan 12 2027 special election on banning data centers."
+        },
+        {
+          "due": "2027-08-04",
+          "what": "Camden County (camden-county-ga-2026-05): nine-month extension voted Nov 3, 2026 nears its end; ordinance adopted?"
         }
       ],
-      "last_reviewed": "2026-10-12",
-      "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
+      "last_reviewed": "2027-01-01",
+      "summary": "Updated nine moratoriums (Bulloch, Hart, Franklin, Meriwether, Coweta extended; Garden City and Augusta replaced by rules; Chatham end date). Added Camden, Newton and Effingham moratoriums and Augusta and Garden City ordinances. Clayton extension unconfirmed. Tariff, rate case, legislation and PSC items not re-read.",
       "last_check": {
         "date": "2026-12-28",
         "summary": "Paulding: sources say in force through Jan 1 2027; ends_on set. No December extension found."
-      },
-      "blocked": {
-        "date": "2026-12-10",
-        "reason": "Forest Park: one search (2026-12-10) found no report of TA-2026-04 adoption or of the 90-day moratorium's extension or lapse; the only minutes PDF surfaced is a July 2025 file. Unblocks when the Nov 16 2026 council minutes post on CivicClerk or local press reports the vote."
       }
     },
     "state:IA": {
@@ -1023,8 +1045,8 @@
     },
     "state:NY": {
       "last_check": {
-        "date": "2026-12-26",
-        "summary": "Added Buffalo's two-year ban (council vote Dec 22) as proposed pending the mayor's action."
+        "date": "2027-01-01",
+        "summary": "ny-ch595-amendment watch: no amendment bill found Jan 1. Assembly and Senate pages for A11560 show nothing after the Dec 23 signing; governor.ny.gov returned 403. Assembly bill search not run. Buffalo: no mayoral action found."
       },
       "follow_ups": [
         {
@@ -1065,13 +1087,13 @@
     },
     "state:OK": {
       "last_check": {
-        "date": "2026-12-25",
-        "summary": "Tulsa: council voted unanimously Dec 2, 2026 to extend the moratorium through March 31, 2027 (News On 6, Tulsa Flyer); record updated. Zoning amendments go to council after the new year."
+        "date": "2027-01-01",
+        "summary": "Luther: no citable outcome of the Dec 8 extension vote; record unchanged. Oklahoma City: added the Nov 10 extension through 2027. Edmond's June 30, 2027 end already recorded."
       },
       "follow_ups": [
         {
-          "due": "2027-01-01",
-          "what": "Luther (luther-ok-2026-06): extended, lapsed or replaced after Dec 31, 2026?"
+          "due": "2027-01-15",
+          "what": "Luther (luther-ok-2026-06): did trustees extend the moratorium past Dec 31, 2026? (Dec 8 meeting minutes, KOSU, KFOR)"
         },
         {
           "due": "2027-01-15",
@@ -1088,15 +1110,9 @@
       ]
     },
     "state:OR": {
-      "follow_ups": [
-        {
-          "due": "2027-01-01",
-          "what": "Oregon PUC deadline Dec 31 on PacifiCorp Schedule 401 (UE 463; Order 26-310 suspended it to Dec 31)"
-        }
-      ],
       "last_check": {
-        "date": "2026-11-27",
-        "summary": "Hillsboro: council voted Tue Nov 17 to adopt a six-month extension (KPTV Nov 18); duration_months 4->10, end date and vote count not reported"
+        "date": "2027-01-01",
+        "summary": "UE 463: order 26-443 adopted the stipulation Nov 13; compliance tariffs filed Nov 24 with a Jan 1, 2027 effective date. The docket shows no later suspension."
       }
     },
     "state:PA": {
@@ -1187,8 +1203,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-31",
-        "summary": "Logan: pause ended Dec 30; no extension or adopted rules found Dec 31. City page still shows rules at Planning Commission. Jan 15 follow-up stands."
+        "date": "2027-01-01",
+        "summary": "Logan: pause ended Dec 30; no extension or council vote on rules found Jan 1. Record reworded. Jan 15 follow-up stands."
       }
     },
     "state:VA": {

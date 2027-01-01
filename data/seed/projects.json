@@ -6685,12 +6685,12 @@
       "lon": -91.7846,
       "status": "announced",
       "announced_year": 2026,
-      "claimed_investment_usd": null,
+      "claimed_investment_usd": 14000000000,
       "claimed_jobs": null,
-      "notes": "Up to six data-center buildings near the Duane Arnold Energy Center. NextEra-Google PPA to restart the Duane Arnold nuclear plant; Google takes >90% of plant output. Community-betterment payments of $1M/building/yr with a 2% annual escalator. Estimated water draw at full buildout: 12-14M gallons/day.",
+      "notes": "Up to six data-center buildings near the Duane Arnold Energy Center. NextEra-Google PPA to restart the Duane Arnold nuclear plant; Google takes >90% of plant output. Community-betterment payments of $1M/building/yr with a 2% annual escalator. Estimated water draw at full buildout: 12-14M gallons/day. Dec 21 2026: the Palo City Council voted 5-0 to annex more than 650 acres for the project, covering annexation and zoning only; development, water and sewer, and road-use agreements are still to be negotiated. The 557-acre site would hold six single-story buildings of 280,000 to 300,000 square feet each. Corridor Business Journal reports a $14 billion investment and $170 million in tax revenue over 20 years. Google plans to draw cooling water from the Cedar River and says it will not use bedrock aquifers for cooling. Under a memorandum with Linn County, Google will pay close to $250,000 for a third-party regional water study, expected in March 2027.",
       "source_url": "https://www.datacenterdynamics.com/en/news/google-looks-to-build-up-to-six-data-centers-near-nuclear-power-site-in-linn-county-iowa/",
       "source_title": "Data Center Dynamics — Google looks to build up to six data centers near nuclear power site in Linn County, Iowa",
-      "captured_at": "2026-10-19",
+      "captured_at": "2027-01-01",
       "offtaker": "Google",
       "ratepayer": {
         "status": "pledge_only",
@@ -6774,7 +6774,8 @@
           "source_url": "https://www.kcrg.com/2026/07/21/palo-city-council-approves-data-center-ordinance-despite-resident-opposition/",
           "source_title": "KCRG — Palo city council approves data center ordinance despite resident opposition"
         }
-      ]
+      ],
+      "acreage": 557
     },
     {
       "id": "openai-milam-county-tx",

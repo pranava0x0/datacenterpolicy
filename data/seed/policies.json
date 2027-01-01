@@ -19401,6 +19401,119 @@
         }
       },
       "identifier": "Docket DC-26-0003"
+    },
+    {
+      "id": "augusta-ga-data-center-ordinance-2026-10",
+      "title": "Augusta keeps data centers out of residential and agricultural zones",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Augusta",
+      "state_code": "GA",
+      "date": "2026-10-06",
+      "benefit_themes": [
+        "engagement"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "It keeps data centers out of residential and agricultural zones and instead steers them to industrial, business and mixed‑use areas."
+      ],
+      "summary": "Augusta commissioners adopted a 29-page data center ordinance 6-5 on second reading on October 6, 2026. It limits where data centers can go, sets noise limits and buffers, requires closed-loop cooling and bars private wells for cooling. The QTS facility under construction off Gordon Highway is not covered.",
+      "source_url": "https://www.wrdw.com/2026/10/06/augusta-finalizes-data-center-rules-resident-urges-tougher-oversight-enforcement/",
+      "source_title": "WRDW — After pleas for oversight, Augusta finalizes data center rules (Oct. 6, 2026)",
+      "captured_at": "2027-01-01",
+      "related": [
+        {
+          "kind": "moratorium",
+          "id": "augusta-ga-2026-06",
+          "relation": "replaces",
+          "note": "The rules were adopted after a 60-day extension of the moratorium."
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "It keeps data centers out of residential and agricultural zones and instead steers them to industrial, business and mixed‑use areas.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2027-01-01",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.wrdw.com/2026/10/06/augusta-finalizes-data-center-rules-resident-urges-tougher-oversight-enforcement/",
+              "title": "WRDW — After pleas for oversight, Augusta finalizes data center rules (Oct. 6, 2026)",
+              "quote": "It keeps data centers out of residential and agricultural zones and instead steers them to industrial, business and mixed‑use areas.",
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "identifier": "Ordinance 8016"
+    },
+    {
+      "id": "garden-city-ga-data-center-ordinance-2026-12",
+      "title": "Garden City limits data centers to heavy industrial zones",
+      "instrument": "local_ordinance",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Garden City",
+      "state_code": "GA",
+      "date": "2026-12-07",
+      "benefit_themes": [
+        "engagement"
+      ],
+      "principles": [
+        "local_control"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "The ordinance restricts data centers to heavy industrial zoning districts and requires developers to obtain approval from the Board of Zoning Appeals and City Council."
+      ],
+      "summary": "The Garden City Council unanimously adopted data center rules on December 7, 2026. Data centers are limited to heavy industrial districts and need city approval. The rules require closed-loop cooling, set acreage, setback and noise standards, and require developers to sign agreements with the city covering construction, operations and decommissioning.",
+      "source_url": "https://savannahagenda.com/government-matters-dec-7-2026-2/",
+      "source_title": "Savannah Agenda — Garden City adopts data center regulations ahead of moratorium’s expiration (Dec. 2026)",
+      "captured_at": "2027-01-01",
+      "related": [
+        {
+          "kind": "moratorium",
+          "id": "garden-city-ga-2026-06",
+          "relation": "replaces",
+          "note": "The moratorium was due to expire December 15, 2026."
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "The ordinance restricts data centers to heavy industrial zoning districts and requires developers to obtain approval from the Board of Zoning Appeals and City Council.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2027-01-01",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://savannahagenda.com/government-matters-dec-7-2026-2/",
+              "title": "Savannah Agenda — Garden City adopts data center regulations ahead of moratorium’s expiration (Dec. 2026)",
+              "quote": "The ordinance restricts data centers to heavy industrial zoning districts and requires developers to obtain approval from the Board of Zoning Appeals and City Council.",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }

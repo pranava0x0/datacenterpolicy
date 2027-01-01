@@ -3124,6 +3124,17 @@
       "source_url": "https://www.yahoo.com/news/articles/rural-texas-county-shrinking-then-114658874.html",
       "source_title": "The Dallas Morning News via Yahoo News — A rural Texas county was shrinking. Then Google brought two hyperscale data center campuses (Nov. 19, 2026)",
       "single_source": true
+    },
+    {
+      "id": "resp-google-linn-palo-council-annexation",
+      "project_id": "google-linn-county-ia",
+      "date": "2026-12-21",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "The Palo City Council voted 5-0 on December 21, 2026 to annex Linn County land for Google’s proposed data center. Council member Eric Van Kerckhove said the vote was on annexation and zoning and approved no project.",
+      "source_url": "https://cbs2iowa.com/newsletter-daily/palo-council-votes-5-0-to-annex-linn-county-land-tied-to-proposed-google-data-center",
+      "source_title": "CBS2 Iowa — Palo council votes 5-0 to annex Linn County land tied to proposed Google data center",
+      "single_source": false
     }
   ]
 }

@@ -2103,13 +2103,13 @@
       "enacted_date": "2026-04-21",
       "effective_date": "2026-04-21",
       "duration_months": null,
-      "duration_description": "Effective immediately through December 31, 2026 (or earlier if code amendments are approved). Halts acceptance of new applications and processing/issuance of rezoning requests and permits for construction or expansion of data centers; two pending rezoning cases exempted. In May 2026 the council amended it to let data centers using up to 75 MW apply.",
+      "duration_description": "Through the end of 2027, or until the zoning code is updated, whichever comes first. First set on April 21, 2026 to run to December 31, 2026; extended November 10, 2026. Covers data centers over 75 MW.",
       "power_threshold_mw": null,
       "key_reasons": [
         "energy",
         "transparency"
       ],
-      "summary": "On April 21, 2026 the Oklahoma City Council unanimously approved an emergency moratorium halting new applications and rezoning/permits for data-center construction or expansion through December 31, 2026, while staff evaluate concerns and possible code changes. Two pending rezoning cases are exempt; a May 2026 amendment allowed data centers up to 75 MW to apply. Status: enacted.",
+      "summary": "On April 21, 2026 the Oklahoma City Council unanimously approved an emergency moratorium halting new applications and rezoning/permits for data-center construction or expansion through December 31, 2026, while staff evaluate concerns and possible code changes. Two pending rezoning cases are exempt; a May 2026 amendment allowed data centers up to 75 MW to apply. On November 10, 2026 the council voted unanimously to extend it through the end of 2027, or until the zoning code is updated.",
       "source_url": "https://www.okenergytoday.com/2026/04/data-center-moratorium-in-okc/",
       "source_title": "Data center moratorium in OKC (Oklahoma Energy Today)",
       "bill_number": null,
@@ -2119,8 +2119,18 @@
       "city_council_vote": "unanimous",
       "failure_reason": null,
       "session": "2026",
-      "captured_at": "2026-07-14",
-      "state_code": "OK"
+      "captured_at": "2027-01-01",
+      "state_code": "OK",
+      "resources": [
+        {
+          "url": "https://freepressokc.com/city-council-extends-pause-on-new-data-centers-through-end-of-2027/",
+          "title": "Oklahoma City Free Press — City Council extends pause on new data centers through end of 2027"
+        },
+        {
+          "url": "https://okcfox.com/news/local/oklahoma-city-extends-moratorium-on-data-center-applications-rezoning-requests",
+          "title": "OKC Fox (KOKH) — Oklahoma City extends moratorium on data center projects"
+        }
+      ]
     },
     {
       "id": "oklahoma-county-ok-2026-04",
@@ -3734,7 +3744,7 @@
         "noise",
         "equity"
       ],
-      "summary": "The Coweta County Board of Commissioners unanimously approved a second 180-day data center moratorium on June 17, 2026, halting acceptance of new permit, rezoning, conditional-use and variance applications and public hearings related to data centers while the county revisits its 2025 data center ordinance. Commissioners cited a desire to review on-site power generation requirements and consider limits on the number of data centers countywide. Five already-proposed data centers retain vested rights under state law and are exempt from the pause, which expires December 23, 2026 or when amended ordinance language is adopted. The Newnan Times-Herald reported on Dec 3, 2026 that the board voted to extend the moratorium until Feb. 2, 2027; Commissioner Bob Blackburn had proposed March 16, 2027.",
+      "summary": "The Coweta County Board of Commissioners unanimously approved a second 180-day data center moratorium on June 17, 2026, halting acceptance of new permit, rezoning, conditional-use and variance applications and public hearings related to data centers while the county revisits its 2025 data center ordinance. Commissioners cited a desire to review on-site power generation requirements and consider limits on the number of data centers countywide. Five already-proposed data centers retain vested rights under state law and are exempt from the pause, which was first set to expire December 23, 2026 or when amended ordinance language is adopted. The Newnan Times-Herald reported on Dec 3, 2026 that the board voted to extend the moratorium until Feb. 2, 2027; Commissioner Bob Blackburn had proposed March 16, 2027. A January 12, 2027 special election will ask voters whether to repeal the Project Sail rezoning and prohibit data centers in all county zoning districts.",
       "source_url": "https://www.times-herald.com/news/commissioners-approve-180-day-data-center-moratorium/article_29dd50b8-88fb-4424-98d9-9d87abfb4588.html",
       "source_title": "Newnan Times-Herald — Commissioners approve 180-day data center moratorium",
       "resources": [
@@ -3745,12 +3755,21 @@
         {
           "url": "https://www.times-herald.com/news/data-center-moratorium-extended-into-2027/article_9a091a76-539c-4e32-bf0d-d8cce47375bd.html",
           "title": "Newnan Times-Herald — Data center moratorium extended into 2027 (Dec 3, 2026)"
+        },
+        {
+          "url": "https://www.times-herald.com/news/commissioners-deny-rezoning-for-self-storage-facility-extend-data-center-moratorium/article_02cda6c4-fe84-41f9-8d20-b10c9c27dcfe.html",
+          "title": "Newnan Times-Herald — Commissioners deny rezoning for self-storage facility, extend data center moratorium"
+        },
+        {
+          "url": "https://www.atlantanewsfirst.com/2026/11/26/coweta-county-voters-decide-jan-12-17-billion-data-center-project/",
+          "title": "Atlanta News First — Coweta County voters to decide Jan. 12 on $17 billion data center project (Nov. 26, 2026)"
         }
       ],
       "enacted_by": "Board of Commissioners",
       "city_council_vote": "Unanimous",
       "session": "2026",
-      "captured_at": "2026-12-18"
+      "captured_at": "2027-01-01",
+      "ends_on": "2027-02-02"
     },
     {
       "id": "augusta-ga-2026-06",
@@ -3761,25 +3780,33 @@
       "enacted_date": "2026-06-02",
       "effective_date": "2026-06-02",
       "duration_months": null,
-      "duration_description": "Originally 49 days from June 2, 2026; commissioners declined to adopt proposed permanent regulations on July 22, 2026 and instead extended the pause by another 60 days to give staff more time to gather public feedback",
+      "duration_description": "Originally 49 days from June 2, 2026; commissioners declined to adopt proposed permanent regulations on July 22, 2026 and instead extended the pause by another 60 days to give staff more time to gather public feedback. A further 30-day extension failed 5-6 on September 15, 2026. The reports do not say what day the pause ended.",
       "power_threshold_mw": null,
       "key_reasons": [
         "water",
         "energy",
         "transparency"
       ],
-      "summary": "Augusta commissioners approved a 49-day moratorium on new data centers on June 2, 2026 to allow public input and completion of new zoning rules covering neighborhood buffers, noise and lighting limits, utility planning and environmental standards. On July 22, 2026 commissioners unanimously declined to adopt the proposed permanent ordinance after resident pushback over water and energy cost concerns, instead extending the moratorium another 60 days. The QTS data center ('Project Eisenhower') already planned along Gordon Highway is not covered by the pause.",
+      "summary": "Augusta commissioners approved a 49-day moratorium on new data centers on June 2, 2026 to allow public input and completion of new zoning rules covering neighborhood buffers, noise and lighting limits, utility planning and environmental standards. On July 22, 2026 commissioners unanimously declined to adopt the proposed permanent ordinance after resident pushback over water and energy cost concerns, instead extending the moratorium another 60 days. The QTS data center ('Project Eisenhower') already planned along Gordon Highway is not covered by the pause. A motion to extend it another 30 days failed 5-6 on September 15, 2026, and commissioners adopted permanent rules 6-5 on second reading on October 6, 2026.",
       "source_url": "https://www.wrdw.com/2026/06/02/augustans-urge-city-leaders-put-data-centers-hold/",
       "source_title": "WRDW — Augustans urge city leaders to put data centers on hold",
       "resources": [
         {
           "url": "https://theaugustapress.com/augusta-extends-data-center-moratorium-another-60-days/",
           "title": "The Augusta Press — Augusta extends data center moratorium another 60 days"
+        },
+        {
+          "url": "https://www.wrdw.com/2026/10/06/augusta-finalizes-data-center-rules-resident-urges-tougher-oversight-enforcement/",
+          "title": "WRDW — After pleas for oversight, Augusta finalizes data center rules (Oct. 6, 2026)"
+        },
+        {
+          "url": "https://www.wrdw.com/2026/09/15/residents-press-augusta-toughen-data-center-rules-before-final-vote/",
+          "title": "WRDW — Augusta leaders approve data center rules despite push from residents (Sept. 15, 2026)"
         }
       ],
       "enacted_by": "Augusta Commission",
       "session": "2026",
-      "captured_at": "2026-08-24"
+      "captured_at": "2027-01-01"
     },
     {
       "id": "athens-clarke-county-ga-2025-12",
@@ -3825,24 +3852,29 @@
       "enacted_date": "2026-06-15",
       "effective_date": "2026-06-15",
       "duration_months": 6,
-      "duration_description": "Six months. The moratorium is set to expire December 15, 2026, according to the council agenda packet (WTOC, Dec 8, 2026).",
+      "duration_description": "Six months, to December 15, 2026. Permanent data center rules were adopted December 7, 2026.",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency"
       ],
-      "summary": "The Garden City Council (Chatham County) unanimously voted on June 15, 2026 to impose a six-month moratorium on 'the acceptance, processing, review, or issuance of any new applications for zoning permits, building permits, business licenses, conditional use permits, or variances related to the establishment, construction, or expansion of Data Centers' within any city zoning district. The pause gives city staff, the planning commission and council time to review data centers' impacts and consider amendments to the zoning ordinance. On Monday, December 7, 2026, the council held a public hearing on data center regulations as the moratorium neared its end; the proposed ordinance would allow major and minor data centers in heavy industrial districts with Zoning Board of Appeals approval and subject to conditions. No one from the audience spoke. Mayor Bruce Campbell said no data center is currently planned for Garden City (WTOC). The source does not report a vote on the ordinance.",
+      "summary": "The Garden City Council (Chatham County) unanimously voted on June 15, 2026 to impose a six-month moratorium on 'the acceptance, processing, review, or issuance of any new applications for zoning permits, building permits, business licenses, conditional use permits, or variances related to the establishment, construction, or expansion of Data Centers' within any city zoning district. The pause gives city staff, the planning commission and council time to review data centers' impacts and consider amendments to the zoning ordinance. On December 7, 2026 the council unanimously adopted data center rules, before the moratorium’s December 15 expiration.",
       "source_url": "https://thecurrentga.org/2026/06/16/garden-city-puts-brakes-on-data-centers/",
       "source_title": "The Current — Garden City puts brakes on data centers",
       "enacted_by": "City Council",
       "city_council_vote": "Unanimous (mayor and four council members present)",
       "session": "2026",
-      "captured_at": "2026-12-15",
+      "captured_at": "2027-01-01",
       "resources": [
         {
           "url": "https://www.wtoc.com/2026/12/08/garden-city-moves-forward-with-data-center-rules/",
           "title": "WTOC — Garden City moves forward with data center rules (Dec 8, 2026)"
+        },
+        {
+          "url": "https://savannahagenda.com/government-matters-dec-7-2026-2/",
+          "title": "Savannah Agenda — Garden City adopts data center regulations ahead of moratorium’s expiration (Dec. 2026)"
         }
-      ]
+      ],
+      "ends_on": "2026-12-15"
     },
     {
       "id": "louisville-ky-2026-08",
@@ -4740,7 +4772,12 @@
         "energy",
         "water"
       ],
-      "resources": null,
+      "resources": [
+        {
+          "url": "https://www.yahoo.com/news/articles/where-local-data-centers-stand-183130507.html",
+          "title": "WSAV — Where local data centers stand heading into 2027 (Dec. 21, 2026)"
+        }
+      ],
       "bill_number": null,
       "sponsors": null,
       "key_stakeholders": null,
@@ -4750,7 +4787,7 @@
       "city_council_vote": null,
       "failure_reason": null,
       "session": "2026",
-      "captured_at": "2026-09-22",
+      "captured_at": "2027-01-01",
       "id": "chatham-county-ga-2026-09",
       "jurisdiction": "Chatham County",
       "jurisdiction_type": "county",
@@ -4759,7 +4796,8 @@
       "duration_description": "155 days, expiring February 16, 2027; may be extended up to 60 additional days if the study is incomplete",
       "summary": "The Chatham County Board of Commissioners voted on Friday, September 11, 2026 to impose a 155-day moratorium, expiring February 16, 2027, on proposals for data centers of 10 megawatts or larger in unincorporated Chatham County (and on converting warehouses and large industrial buildings to data center use) while it studies impacts on public resources, including electricity and water use, and the relationship between residential areas and large commercial development. Commissioner Dean Kicklighter had proposed a year-long pause; the county attorney recommended 155 days. It follows municipal moratoriums in Savannah, Garden City and Bloomingdale.",
       "source_url": "https://thecurrentga.org/2026/09/11/chatham-county-enacts-155-day-moratorium-on-large-data-centers/",
-      "source_title": "The Current — Chatham County enacts 155-day moratorium on large data centers"
+      "source_title": "The Current — Chatham County enacts 155-day moratorium on large data centers",
+      "ends_on": "2027-02-16"
     },
     {
       "enacted_date": "2026-08-20",
@@ -5612,13 +5650,13 @@
       "enacted_date": "2026-02-17",
       "effective_date": "2026-02-17",
       "duration_months": null,
-      "duration_description": "Originally 90 days from Feb. 17, 2026; extended May 5, 2026 through December 31, 2026 (or an earlier board vote to end it, approve an extension, or adopt an impact-fee ordinance). A separate proposed zoning text amendment that would have banned data centers outright failed 4-3 on Sept. 1, 2026, but that vote did not affect the moratorium itself, which remains in force. On Tuesday, December 1, 2026, commissioners voted unanimously to extend the moratorium through June 2027 (WTOC); the source gives no exact end day.",
+      "duration_description": "Through July 1, 2027, unless commissioners extend or end it, or amend the zoning ordinance to address data centers, sooner. Originally 90 days from February 17, 2026; extended May 5, 2026 through December 31, 2026, and again on December 1, 2026.",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency",
         "equity"
       ],
-      "summary": "The Bulloch County Board of Commissioners approved a 90-day moratorium on data center permitting on February 17, 2026 to research whether data centers should be prohibited or allowed (and under what standards) in unincorporated Bulloch County; commissioners extended it May 5, 2026 through the end of 2026. A follow-on proposal to ban data centers outright via zoning text amendment failed 4-3 on September 1, 2026, leaving the moratorium itself -- and the underlying by-right question -- unresolved. On Tuesday, December 1, 2026, commissioners voted unanimously to extend the moratorium on data center permits through June 2027, giving a citizens committee appointed in October more time to recommend zoning rules; Chairman David Bennett said an outright ban could invite lawsuits the county cannot afford (WTOC, Dec 2).",
+      "summary": "The Bulloch County Board of Commissioners approved a 90-day moratorium on data center permitting on February 17, 2026 to research whether data centers should be prohibited or allowed (and under what standards) in unincorporated Bulloch County; commissioners extended it May 5, 2026 through the end of 2026. A follow-on proposal to ban data centers outright via zoning text amendment failed 4-3 on September 1, 2026, leaving the moratorium itself -- and the underlying by-right question -- unresolved. On December 1, 2026, commissioners voted 3-0 to extend the moratorium on data center permits to July 1, 2027, giving a citizens committee appointed in October more time to recommend zoning rules; Chairman David Bennett said an outright ban could invite lawsuits the county cannot afford (WTOC, Dec 2).",
       "source_url": "https://www.statesboroherald.com/local/commissioners-extend-both-moratoriums-step-toward-outright-ban-on-data-centers/",
       "source_title": "Statesboro Herald — Commissioners extend both moratoriums, step toward outright ban on data centers",
       "resources": [
@@ -5633,10 +5671,15 @@
         {
           "url": "https://www.wtoc.com/2026/12/02/bulloch-county-extends-data-center-permit-pause-through-june-2027/",
           "title": "WTOC — Bulloch County extends data center permit pause through June 2027 (Dec 2, 2026)"
+        },
+        {
+          "url": "https://www.statesboroherald.com/local/bulloch-commissioners-extend-data-center-moratorium-another-6-months/",
+          "title": "Statesboro Herald — Bulloch commissioners extend data center moratorium another 6 months"
         }
       ],
       "session": "2026",
-      "captured_at": "2026-12-15"
+      "captured_at": "2027-01-01",
+      "ends_on": "2027-07-01"
     },
     {
       "id": "indiantown-fl-2026-09",
@@ -6471,16 +6514,22 @@
       "state_code": "GA",
       "status": "enacted",
       "enacted_date": "2026-07-15",
-      "duration_months": 12,
-      "duration_description": "About 1 year from July 15, 2026",
+      "duration_months": null,
+      "duration_description": "Extended December 7, 2026 for 6 months, to expire in June 2027. Local reports differ on the original July 2026 term: a year, or 150 days.",
       "key_reasons": [],
-      "summary": "Franklin County commissioners voted unanimously on July 15, 2026 for a year-long moratorium on data centers, directing that no data center applications be processed until specifics are added to the zoning code and comprehensive plan.",
+      "summary": "Franklin County commissioners voted unanimously on July 15, 2026 to pause data center applications until specifics are added to the zoning code and comprehensive plan. On December 7, 2026 they extended the moratorium for six months, to June 2027.",
       "source_url": "https://franklincounty.news/2026/07/21/franklin-county-puts-a-hold-on-data-centers/",
       "source_title": "Franklin County News — Franklin County puts a hold on data centers",
       "enacted_by": "Board of Commissioners",
       "session": "2026",
-      "captured_at": "2026-10-19",
-      "city_council_vote": "unanimous"
+      "captured_at": "2027-01-01",
+      "city_council_vote": "unanimous",
+      "resources": [
+        {
+          "url": "https://921wlhr.com/year-in-review-data-center-dilemma-affects-hart-and-franklin-counties/",
+          "title": "92.1 WLHR — Year-In-Review: Data Center Dilemma Affects Hart and Franklin Counties (Dec. 31, 2026)"
+        }
+      ]
     },
     {
       "id": "springhill-township-pa-2026-09",
@@ -6712,14 +6761,14 @@
       "state_code": "UT",
       "status": "enacted",
       "duration_months": 6,
-      "duration_description": "180 days, set to expire December 30, 2026",
+      "duration_description": "180 days, to December 30, 2026",
       "key_reasons": [],
-      "summary": "Logan's Municipal Council voted 5-0 on June 30, 2026 to adopt Ordinance 26-12, a 180-day pause on data centers and data center power plants inside city limits. The city does not accept, process, approve or issue applications during the pause. Permanent rules that would bar large-scale data centers went to the Planning Commission on December 10, 2026, and more discussion is set for its January 14, 2027 meeting; no council vote on them has been found.",
+      "summary": "Logan's Municipal Council voted 5-0 on June 30, 2026 to adopt Ordinance 26-12, a 180-day pause on data centers and data center power plants inside city limits. The city did not accept, process, approve or issue applications during the pause, which was set to expire December 30, 2026. Permanent rules that would bar large-scale data centers went to the Planning Commission on December 10, 2026, and more discussion is set for its January 14, 2027 meeting; no council vote on them or extension of the pause has been found.",
       "source_url": "https://www.utah.gov/pmn/files/1465039.pdf",
       "source_title": "Logan Municipal Council — Special meeting minutes, June 30, 2026 (Ordinance 26-12)",
       "enacted_by": "City Council",
       "session": "2026",
-      "captured_at": "2026-12-30",
+      "captured_at": "2027-01-01",
       "enacted_date": "2026-06-30",
       "bill_number": "Ordinance 26-12",
       "resources": [
@@ -7902,10 +7951,20 @@
       "bill_number": null,
       "source_url": "http://www.hartcountyga.gov/documents/bocminutes/REG%20MTG%20MIN%205.26.26.pdf",
       "source_title": "Hart County — Data-center moratorium adoption record, 2026-05-26",
-      "captured_at": "2026-11-07",
-      "summary": "Hart County adopted a data-center moratorium on May 26, 2026. The commissioners approved a moratorium on construction of data centers by a 5–0 vote.",
-      "duration_description": "180 days",
-      "key_reasons": []
+      "captured_at": "2027-01-01",
+      "summary": "Hart County adopted a data-center moratorium on May 26, 2026. The commissioners approved a moratorium on construction of data centers by a 5–0 vote. On November 10, 2026 they voted 5–0 to extend it for another six months.",
+      "duration_description": "Originally 180 days from May 26, 2026; extended November 10, 2026 for another 6 months",
+      "key_reasons": [],
+      "resources": [
+        {
+          "url": "http://www.hartcountyga.gov/documents/bocminutes/REG%20MTG%20MIN%2011.10.26.pdf",
+          "title": "Hart County Board of Commissioners — minutes, November 10, 2026"
+        },
+        {
+          "url": "https://921wlhr.com/year-in-review-data-center-dilemma-affects-hart-and-franklin-counties/",
+          "title": "92.1 WLHR — Year-In-Review: Data Center Dilemma Affects Hart and Franklin Counties (Dec. 31, 2026)"
+        }
+      ]
     },
     {
       "id": "lamar-county-ga-2026-09",
@@ -7936,10 +7995,17 @@
       "bill_number": null,
       "source_url": "https://www.meriwethercountyga.gov/AgendaCenter/ViewFile/Minutes/_07282026-650",
       "source_title": "Meriwether County — Data-center moratorium adoption record, 2026-07-28",
-      "captured_at": "2026-11-07",
-      "summary": "Meriwether County commissioners extended the existing data-center moratorium on July 28 through November 21, 2026, adding 90 days to its previous term. The extension allows time to complete a proposed data-center ordinance.",
-      "duration_description": "90-day extension of the prior term, through November 21, 2026",
-      "key_reasons": []
+      "captured_at": "2027-01-01",
+      "summary": "Meriwether County first adopted a moratorium on data-center applications and public hearings on February 24, 2026. Commissioners extended it on July 28 through November 21, 2026, and on October 27 through February 19, 2027, which the county administrator said was intended to be the final extension. The extra time is for completing zoning amendments on data centers.",
+      "duration_description": "Through February 19, 2027, unless regulations are adopted or the board ends it sooner. First adopted February 24, 2026; extended July 28, 2026 to November 21, 2026, and by another 90 days on October 27, 2026.",
+      "key_reasons": [],
+      "ends_on": "2027-02-19",
+      "resources": [
+        {
+          "url": "https://www.meriwethercountyga.gov/AgendaCenter/ViewFile/Minutes/_10272026-661",
+          "title": "Meriwether County Board of Commissioners — minutes, October 27, 2026"
+        }
+      ]
     },
     {
       "id": "thomas-county-ga-2026-01",
@@ -10270,6 +10336,73 @@
       ],
       "session": "2026",
       "captured_at": "2026-12-31"
+    },
+    {
+      "id": "camden-county-ga-2026-05",
+      "jurisdiction": "Camden County",
+      "jurisdiction_type": "county",
+      "state_code": "GA",
+      "status": "enacted",
+      "enacted_date": "2026-05-05",
+      "duration_months": null,
+      "duration_description": "Originally 6 months from May 5, 2026; extended November 3, 2026 for nine months. No end date is stated.",
+      "key_reasons": [],
+      "summary": "The Camden County Board of Commissioners adopted a six-month moratorium on data centers on May 5, 2026. On November 3, 2026 it voted 3-2 to extend the pause on accepting and processing data center applications for nine months, and the county posted a 33-page draft ordinance for public comment.",
+      "source_url": "https://www.yahoo.com/news/us/articles/data-center-moratorium-extended-camden-025037028.html",
+      "source_title": "First Coast News (via Yahoo) — Data center moratorium extended in Camden County; draft ordinance released for review (Nov. 6, 2026)",
+      "enacted_by": "Board of Commissioners",
+      "session": "2026",
+      "captured_at": "2027-01-01",
+      "resources": [
+        {
+          "url": "https://www.wabe.org/camden-becomes-first-county-on-the-coast-to-adopt-data-center-moratorium/",
+          "title": "WABE — Camden becomes first county on the Georgia coast to adopt data center moratorium (May 7, 2026)"
+        }
+      ]
+    },
+    {
+      "id": "newton-county-ga-2026-12",
+      "jurisdiction": "Newton County",
+      "jurisdiction_type": "county",
+      "state_code": "GA",
+      "status": "enacted",
+      "enacted_date": "2026-12-15",
+      "duration_months": 1,
+      "duration_description": "30 days from December 15, 2026",
+      "key_reasons": [],
+      "summary": "The Newton County Board of Commissioners voted unanimously on December 15, 2026 to enact a 30-day emergency moratorium on applications for data centers. It followed approval of an updated Unified Development Ordinance that creates a Technology Center zoning district, requires a conditional use permit and sets a 300-acre minimum for data centers. The county first paused applications in February 2026.",
+      "source_url": "https://www.covnews.com/news/county-extends-data-center-moratorium/article_60efc4d1-0fdc-4811-8e96-5d38ea1a42e4.html",
+      "source_title": "The Covington News — County extends data center moratorium (Dec. 17, 2026)",
+      "enacted_by": "Board of Commissioners",
+      "session": "2026",
+      "captured_at": "2027-01-01",
+      "resources": [
+        {
+          "url": "https://www.wsbtv.com/news/local/newton-county/newton-county-commissioners-approve-2-moratoriums-data-centers-convenience-stores/IF5PU4677VDLLHWXWN6VD4XRME/",
+          "title": "WSB-TV — Newton County commissioners approve 2 moratoriums for data centers, convenience stores (Feb. 19, 2026)"
+        }
+      ]
+    },
+    {
+      "id": "effingham-county-ga-2026-11",
+      "jurisdiction": "Effingham County",
+      "jurisdiction_type": "county",
+      "state_code": "GA",
+      "status": "proposed",
+      "duration_months": null,
+      "duration_description": "Not yet determined",
+      "key_reasons": [],
+      "summary": "Effingham County commissioners on November 17, 2026 postponed a vote on a proposed data center moratorium until January 2027. It would cover future data centers and exclude OpenAI’s Project Camellia, whose site plan they approved at the same meeting.",
+      "source_url": "https://www.effinghamherald.net/data-centers/effingham-approves-openai-site-plan-tables-moratorium-project-camellia-data-center-georgia/",
+      "source_title": "Effingham Herald — Effingham Approves OpenAI Site Plan, Tables Moratorium",
+      "session": "2026",
+      "captured_at": "2027-01-01",
+      "resources": [
+        {
+          "url": "https://thecurrentga.org/2026/11/17/openai-site-plan-approved-for-effingham/",
+          "title": "The Current — OpenAI site plan approved for Effingham (Nov. 17, 2026)"
+        }
+      ]
     }
   ]
 }
