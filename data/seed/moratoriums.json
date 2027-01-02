@@ -1718,8 +1718,12 @@
       "summary": "Minneapolis enacted a six-month pause on new data center permits in May 2026. It ended on November 21, 2026. The council failed to override the mayor’s veto of replacement regulations on November 20. On December 17 it unanimously approved revised rules limiting new data centers to existing buildings downtown and capping their size; the mayor’s action on them is not yet recorded here.",
       "source_url": "https://www.mprnews.org/story/2026/12/17/minneapolis-city-council-votes-on-data-center-regulations-after-frey-veto",
       "source_title": "MPR News — Minneapolis council unanimously passes revised data center regulations, December 17, 2026",
-      "captured_at": "2026-12-23",
+      "captured_at": "2027-01-02",
       "resources": [
+        {
+          "url": "https://www.mprnews.org/story/2026/05/22/minneapolis-city-council-imposes-six-month-halt-on-data-centers",
+          "title": "MPR News — Minneapolis City Council imposes six-month halt on data centers (May 22, 2026)"
+        },
         {
           "url": "https://datacenterbans.com/",
           "title": "DatacenterBans.com"
@@ -8988,13 +8992,19 @@
       "enacted_date": "2026-07-07",
       "effective_date": null,
       "duration_months": null,
-      "duration_description": "180 days, ending January 3, 2027",
+      "duration_description": "180 days, ending January 3, 2027. The township has scheduled the data center ordinance hearing for February 2, 2027.",
       "summary": "Conewago Township initiated a municipal curative amendment addressing data centers and a 180-day pause on data-center applications. The resolution protects the township’s zoning ordinance from substantive-validity challenges during that process.",
       "key_reasons": [],
       "bill_number": "Resolution 2026-13",
       "source_url": "https://www.conewagotwp.com/wp-content/uploads/Special-Meeting-Presentation-07.23.2026.pdf",
       "source_title": "Conewago Township, York County — Resolution 2026-13, 2026-07-07",
-      "captured_at": "2026-11-07"
+      "captured_at": "2027-01-02",
+      "resources": [
+        {
+          "url": "https://www.conewagotwp.com/",
+          "title": "Conewago Township — Data Center Information 2026"
+        }
+      ]
     },
     {
       "id": "box-elder-county-ut-2026-06",
@@ -10403,6 +10413,119 @@
           "title": "The Current — OpenAI site plan approved for Effingham (Nov. 17, 2026)"
         }
       ]
+    },
+    {
+      "id": "carver-mn-2026-04",
+      "jurisdiction": "Carver",
+      "jurisdiction_type": "city",
+      "state_code": "MN",
+      "status": "enacted",
+      "enacted_date": "2026-04-06",
+      "effective_date": null,
+      "duration_months": 12,
+      "duration_description": "One year from its effective date, unless repealed earlier",
+      "key_reasons": [
+        "water",
+        "noise"
+      ],
+      "summary": "The Carver City Council unanimously adopted a one-year interim ordinance on April 6, 2026 pausing data center construction while staff study local impacts and zoning rules. No data center had been proposed in the city.",
+      "source_url": "https://www.fox9.com/news/minnesota-data-centers-carver-city-council-1-year-moratorium-april-11",
+      "source_title": "FOX 9 — Carver City Council approves 1-year moratorium",
+      "captured_at": "2027-01-02",
+      "city_council_vote": "unanimous",
+      "enacted_by": "City Council",
+      "session": "2026",
+      "resources": [
+        {
+          "url": "https://www.cityofcarver.com/DocumentCenter/View/4127/Interim-Ordinance-Data-Center-Moratorium---Proposed",
+          "title": "City of Carver — Interim ordinance, proposed text for April 6, 2026"
+        }
+      ],
+      "bill_number": "Ordinance 01-2026"
+    },
+    {
+      "id": "rosemount-mn-2026-04",
+      "jurisdiction": "Rosemount",
+      "jurisdiction_type": "city",
+      "state_code": "MN",
+      "status": "enacted",
+      "enacted_date": "2026-04-21",
+      "effective_date": null,
+      "duration_months": 12,
+      "duration_description": "One year",
+      "key_reasons": [],
+      "summary": "The Rosemount City Council voted unanimously on April 21, 2026 to pause new data center developments for one year while the city studies impacts and possible rules. The Meta data center already under construction is not affected.",
+      "source_url": "https://www.hometownsource.com/sun_thisweek/community/rosemount/rosemount-halts-new-data-center-discussion-with-moratorium/article_59c956b3-230d-4e67-aeeb-57028a66816a.html",
+      "source_title": "Sun Thisweek — Rosemount halts new data center discussion with moratorium",
+      "captured_at": "2027-01-02",
+      "city_council_vote": "unanimous",
+      "enacted_by": "City Council",
+      "session": "2026",
+      "resources": [
+        {
+          "url": "https://rosemountmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4233,plainText=false)",
+          "title": "City of Rosemount — April 21, 2026 council agenda packet with Ordinance 2026-03 (unsigned)"
+        }
+      ],
+      "bill_number": "Ordinance 2026-03"
+    },
+    {
+      "id": "waite-park-mn-2026-05",
+      "jurisdiction": "Waite Park",
+      "jurisdiction_type": "city",
+      "state_code": "MN",
+      "status": "enacted",
+      "enacted_date": "2026-05-04",
+      "effective_date": null,
+      "duration_months": 12,
+      "duration_description": "12 months; the city can end it early",
+      "key_reasons": [
+        "water",
+        "noise"
+      ],
+      "summary": "The Waite Park City Council unanimously approved a one-year interim moratorium on data center uses on May 4, 2026 while the city studies its rules. A small fiber-optic facility of 300 square feet or less is exempt.",
+      "source_url": "https://www.ci.waitepark.mn.us/AgendaCenter/ViewFile/Minutes/_05042026-946",
+      "source_title": "City of Waite Park — City Council minutes, May 4, 2026",
+      "captured_at": "2027-01-02",
+      "city_council_vote": "unanimous",
+      "enacted_by": "City Council",
+      "session": "2026",
+      "resources": [
+        {
+          "url": "https://www.stcloudlive.com/news/local/waite-park-city-council-unanimously-backs-year-long-data-center-moratorium",
+          "title": "St. Cloud LIVE — Waite Park City Council unanimously backs year-long data center moratorium"
+        }
+      ]
+    },
+    {
+      "id": "st-joseph-mn-2026-06",
+      "jurisdiction": "St. Joseph",
+      "jurisdiction_type": "city",
+      "state_code": "MN",
+      "status": "enacted",
+      "enacted_date": "2026-06-15",
+      "effective_date": null,
+      "duration_months": 12,
+      "duration_description": "Up to one year, through June 17, 2027",
+      "key_reasons": [
+        "energy",
+        "water",
+        "noise"
+      ],
+      "summary": "The St. Joseph City Council unanimously adopted an interim ordinance on June 15, 2026 pausing all data center land use applications for up to one year while the city studies zoning and development standards.",
+      "source_url": "https://www.stjosephmn.gov/AgendaCenter/ViewFile/Item/1096?fileID=997",
+      "source_title": "City of St. Joseph — City Council minutes, June 15, 2026",
+      "captured_at": "2027-01-02",
+      "city_council_vote": "unanimous",
+      "enacted_by": "City Council",
+      "session": "2026",
+      "resources": [
+        {
+          "url": "https://www.stjosephmn.gov/DocumentCenter/View/3114",
+          "title": "City of St. Joseph — Interim ordinance text (unsigned)"
+        }
+      ],
+      "bill_number": "Ordinance 2026-004"
     }
   ]
 }

@@ -14,11 +14,11 @@
       "announced_year": 2026,
       "claimed_investment_usd": 650000000,
       "claimed_jobs": null,
-      "notes": "Confirmed as Google March 3, 2026 (initially 'Project Birch'). The original proposal covered 403 acres adjacent to Minnesota Power's Arrowhead substation. On October 30, the City Council approved a development agreement, special-use permit and decommissioning agreement for a reduced three-building campus; MPR reports expected electricity demand of 500 MW. Minnesota PUC approval of the electric service agreement remained pending in that October 31 report. Google withdrew its tax-abatement request before the council vote. Numeric source check, November 28, 2026: investment, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Confirmed as Google March 3, 2026 (initially 'Project Birch'). The original proposal covered 403 acres adjacent to Minnesota Power's Arrowhead substation. On October 30, the City Council approved a development agreement, special-use permit and decommissioning agreement for a reduced three-building campus; MPR reports expected electricity demand of 500 MW. Minnesota PUC approval of the electric service agreement remained pending in that October 31 report. Google withdrew its tax-abatement request before the council vote. The approved site covers 234 acres. On November 4, 2026, two groups filed a second lawsuit over the city's environmental review. The company still needs wetland and construction permits. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. The previously recorded figure is retained as an unverified observation.",
       "source_url": "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
       "source_title": "Data Center Dynamics — Google confirms 403-acre Hermantown, Minnesota campus",
-      "captured_at": "2026-11-15",
-      "acreage": 403.0,
+      "captured_at": "2027-01-02",
+      "acreage": 234.0,
       "offtaker": "Google",
       "at_a_glance": {
         "energy": "$650M / 700 MW new clean energy — Minnesota Power partnership"
@@ -55,6 +55,16 @@
           "authority": "City of Hermantown",
           "source_url": "https://hermantownmn.com/project/",
           "source_title": "City of Hermantown — Project updates and October 19 council presentation"
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "lawsuit",
+          "title": "Reported: judge denies request to block Hermantown permits",
+          "summary": "Stop the Hermantown Data Center, LLC had asked the court to block any permits or construction work.",
+          "authority": "St. Louis County District Court",
+          "upcoming": false,
+          "source_url": "https://www.yahoo.com/news/articles/protestors-request-temporary-restraining-order-132324535.html",
+          "source_title": "Yahoo News — Judge denies Hermantown data center protestors' request for temporary restraining order (Oct. 30, 2026)"
         },
         {
           "date": "2026-10-30",
@@ -119,23 +129,23 @@
           ]
         },
         "acreage": {
-          "value": 403.0,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "value": 234.0,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Hermantown site approved October 30, 2026",
           "unit": "acres",
           "source_unit": null,
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2027-01-02",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
-              "title": "Data Center Dynamics — Google confirms 403-acre Hermantown, Minnesota campus",
-              "quote": null,
+              "url": "https://www.duluthnewstribune.com/news/local/despite-protest-hermantown-grants-data-center-key-permit",
+              "title": "Duluth News Tribune — Despite protest, Hermantown grants data center key permit",
+              "quote": "The 234-acre site would additionally include three utility pads totaling 200,000 square feet, approximately 750,000 square feet of equipment yards, 570 parking spaces and seven stormwater basins totaling over 12 acres.",
               "published_at": null
             }
           ]
@@ -155,14 +165,14 @@
       "announced_year": 2026,
       "claimed_investment_usd": null,
       "claimed_jobs": 100,
-      "notes": "Announced February 24, 2026. 480-acre campus in Pine Island Township, Goodhue County, served by Xcel Energy. Google committed to finance 1,900 MW of new clean energy resources for the Minnesota grid (solar, wind, battery storage). $25M community investment fund over 20 years, benefiting Pine Island schools. Google says it \"will pay all costs associated with our electric service.\" ~500 construction trades during build phase. As of Oct 11, 2026, MPR News reports the data center is on pause while a judge considers whether the project requires further environmental review. Numeric source check, November 28, 2026: acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Announced February 24, 2026. Campus of about 482 acres in Pine Island Township, Goodhue County, served by Xcel Energy. Google committed to finance 1,900 MW of new clean energy resources for the Minnesota grid (solar, wind, battery storage). $25M community investment fund over 20 years, benefiting Pine Island schools. Google says it \"will pay all costs associated with our electric service.\" ~500 construction trades during build phase. An October 2026 settlement ended the lawsuit over the city's environmental review. Google must submit a new Environmental Assessment Worksheet to the Minnesota Pollution Control Agency, and construction cannot start until the city approves a mitigation plan. Ryan Companies said construction would likely not start before 2028. The Xcel electric service agreement is before the Public Utilities Commission in docket E-002/M-26-170.",
       "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
       "source_title": "Google Blog — Pine Island, Minnesota data center announcement (Feb 2026)",
-      "captured_at": "2026-10-19",
-      "acreage": 480.0,
+      "captured_at": "2027-01-02",
+      "acreage": 482.0,
       "offtaker": "Google",
       "at_a_glance": {
-        "jobs": "100 direct jobs / 480 ac",
+        "jobs": "100 direct jobs / 482 ac",
         "energy": "Pays all costs of its electric service"
       },
       "ratepayer": {
@@ -206,6 +216,16 @@
           "upcoming": false,
           "source_url": "https://mprnews.org/story/2026/10/11/rochester-business-group-backs-googles-controversial-pine-island-data-center",
           "source_title": "MPR News — Rochester business group backs Google's controversial Pine Island data center"
+        },
+        {
+          "date": "2026-10-28",
+          "kind": "agreement",
+          "title": "Settlement ends the environmental review lawsuit and requires a new state review",
+          "summary": "The City Council approved the settlement 4-0. The Minnesota Pollution Control Agency will run a further environmental assessment, and on-site generation is capped at 50 MW.",
+          "authority": "Pine Island City Council",
+          "upcoming": false,
+          "source_url": "https://www.yahoo.com/news/us/articles/pine-island-city-council-approves-035900106.html",
+          "source_title": "Yahoo News — Pine Island City Council approves settlement in data center lawsuit (Oct. 28, 2026)"
         }
       ],
       "field_evidence": {
@@ -238,28 +258,51 @@
           ]
         },
         "acreage": {
-          "value": 480.0,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "value": 482.0,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Project Skyway area",
           "unit": "acres",
           "source_unit": null,
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2027-01-02",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
-              "title": "Google Blog — Pine Island, Minnesota data center announcement (Feb 2026)",
-              "quote": null,
+              "url": "https://pineislandmn.gov/skyway",
+              "title": "City of Pine Island — Project Skyway",
+              "quote": "Project Skyway refers to an area encompassing approximately 482 acres located to the NE, partially in the City of Pine Island and Pine Island Township.",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": 780.0,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Pine Island data center, projected electricity need",
+          "unit": "MW",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2027-01-02",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://cubminnesota.org/latest-mn-data-centers-pine-island-hermantown",
+              "title": "Citizens Utility Board of Minnesota — The latest on MN data centers: Pine Island & Hermantown (Oct. 19, 2026)",
+              "quote": "The Pine Island data center will require 780 megawatts (MW) of electricity, and the Hermantown data center will require 500 MW.",
               "published_at": null
             }
           ]
         }
-      }
+      },
+      "power_mw": 780.0
     },
     {
       "id": "google-sand-springs-ok",
