@@ -123,11 +123,17 @@
     },
     "federal:eia": {
       "last_check": {
-        "date": "2026-12-19",
-        "summary": "2026-12-19: No Form EIA-861 revision for computational load sites found (web search; federalregister.gov API unreachable). EIA instead noticed a proposed new survey, Form EIA-872 Data Center Energy Consumption Survey (FR doc 2026-24077, scheduled for publication 2026-11-27, 60-day comment period); filed as a lead."
+        "date": "2027-01-02",
+        "summary": "No Form EIA-861 revision in the Federal Register through Jan 2, 2027. eia.gov returns 403 to scripts."
       },
       "last_reviewed": "2026-12-22",
-      "summary": "eia.gov/survey (fetched 2026-12-22): lists 'EIA-872, Data Center Energy Consumption Survey' in the survey index and EIA-861/861M/861S with no revision notice for computational-load reporting. federalregister.gov agency page and API redirect to unblock page (blocked). No BAAJA sec. 2114(b) EIA-861 revision found; no records changed."
+      "summary": "eia.gov/survey (fetched 2026-12-22): lists 'EIA-872, Data Center Energy Consumption Survey' in the survey index and EIA-861/861M/861S with no revision notice for computational-load reporting. federalregister.gov agency page and API redirect to unblock page (blocked). No BAAJA sec. 2114(b) EIA-861 revision found; no records changed.",
+      "follow_ups": [
+        {
+          "due": "2027-01-27",
+          "what": "Form EIA-861 revision: any Federal Register notice? EIA-872 comments close Jan 26"
+        }
+      ]
     },
     "federal:ferc": {
       "last_reviewed": "2026-12-23",
@@ -369,6 +375,16 @@
       "last_reviewed": "2026-11-25",
       "summary": "Re-fetched Google's Henderson page: $6B is statewide (Henderson + Storey County), so claimed_investment_usd cleared to null; both claims still verbatim on page; no 2026 permits or news found"
     },
+    "site:google-hermantown-mn": {
+      "last_reviewed": "2027-01-02",
+      "summary": "Added second environmental lawsuit (Nov 4, 2026), reported denial of a restraining order, 234-acre approved site, 1 response. Federal dismissal of the landowner suit is a lead. City page returns 403 to scripts.",
+      "follow_ups": [
+        {
+          "due": "2027-02-15",
+          "what": "Outcome of the Dec 8, 2026 motions hearing, and any PUC vote on Minnesota Power's Google agreement"
+        }
+      ]
+    },
     "site:google-jackson-county-al": {
       "last_reviewed": "2026-11-26",
       "summary": "Re-read Google blog (investment, 100% cost funding confirmed); corrected power_mw 300 -> null: AL Reporter says 300+ MW is new generation contracted across the Tennessee Valley, not campus draw; added Ledbetter/Livingston response; no local opposition or permits found"
@@ -388,6 +404,16 @@
     "site:google-lima-oh": {
       "last_reviewed": "2026-11-22",
       "summary": "Checked news since May capture; added Signal Ohio Jul 16: Ohio EPA air permit granted late May + 0.7-acre wetland fill permit (notes) and a residents' response. Source_url (DCD) not re-fetched."
+    },
+    "site:google-linn-county-ia": {
+      "last_reviewed": "2027-01-01",
+      "summary": "Annexed by Palo 5-0 Dec 21 (added response, acreage, investment, water study). Development, water and road agreements pending. No state water permit found. Ratepayer assessment unchanged; original source blocks scripts.",
+      "follow_ups": [
+        {
+          "due": "2027-04-01",
+          "what": "Linn County regional water study results (expected March 2027) and any Palo-Google development agreement"
+        }
+      ]
     },
     "site:google-little-rock-ar": {
       "last_reviewed": "2026-11-22",
@@ -412,6 +438,16 @@
     "site:google-owasso-ok": {
       "last_reviewed": "2026-12-11",
       "summary": "Checked KTUL source (live), Tulsa Regional Chamber Aug 19 release and News 9: set serving_utility PSO (chamber: 'Powered by Public Service Company of Oklahoma (PSO)'); added Stop Data Colonialism response (KTUL). $1B investment still not on any fetched page; no post-September news, permits or county actions found; no Google project page."
+    },
+    "site:google-pine-island-mn": {
+      "last_reviewed": "2027-01-02",
+      "summary": "Lawsuit settled Oct 28, 2026: new state environmental review, no construction until the city approves a mitigation plan. Added 2 responses, 1 update, 780 MW and 482 acres. No PUC decision found in docket 26-170.",
+      "follow_ups": [
+        {
+          "due": "2027-02-15",
+          "what": "PUC docket E-002/M-26-170 (Xcel-Google agreement): any reply comments, hearing or order? Has the MPCA published the environmental worksheet?"
+        }
+      ]
     },
     "site:google-putnam-county-wv": {
       "last_reviewed": "2026-11-10",
@@ -783,8 +819,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-30",
-        "summary": "Archuleta: Dec 30 search finds no extension or lapse notice. Record unchanged; Jan 6 follow-up stands."
+        "date": "2027-01-02",
+        "summary": "Archuleta: Jan 2 search finds no citable extension or lapse notice; guessed December minutes URLs return 404. Record unchanged; Jan 6 follow-up stands."
       },
       "last_reviewed": "2026-12-31",
       "summary": "Added moratoriums (Aurora, Fort Collins, Brighton, Loveland, Berthoud) and rules (Aurora, Adams, Boulder counties); Montrose extended six months; Xcel tariff provisions approved, written decision not read. Archuleta: still no citable extension or lapse. Other proposed items not re-read."
@@ -806,27 +842,43 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2027-01-01",
-          "what": "Bulloch County moratorium ends Dec 31, 2026 unless extended or replaced (bulloch-county-ga-2026-02)"
+          "due": "2027-01-08",
+          "what": "Clayton County (clayton-county-ga-2026-06): was the moratorium extended past Dec 31, 2026? Check the county page and December minutes"
+        },
+        {
+          "due": "2027-01-13",
+          "what": "Coweta County: result of the Jan 12 special election on Project Sail and data center zoning"
+        },
+        {
+          "due": "2027-01-15",
+          "what": "Newton County (newton-county-ga-2026-12): 30-day moratorium from Dec 15 ends about Jan 14; extended?"
         },
         {
           "due": "2027-01-15",
           "what": "Savannah: data-center ordinance and the extension's exact end date (60 days max from the Dec 10 vote / Jan 29 sunset); Garden City: was the data-center zoning ordinance adopted before or after the Dec 15 lapse?"
         },
         {
+          "due": "2027-01-16",
+          "what": "Paulding County: was the pause extended or replaced at a January board meeting?"
+        },
+        {
+          "due": "2027-01-20",
+          "what": "Effingham County (effingham-county-ga-2026-11): did commissioners adopt the moratorium tabled to January?"
+        },
+        {
           "due": "2027-02-03",
           "what": "Coweta County (coweta-county-ga-2026-06): moratorium extended to Feb 2 2027 — lapsed, extended again, or replaced by amended ordinance? Also the Jan 12 2027 special election on banning data centers."
+        },
+        {
+          "due": "2027-08-04",
+          "what": "Camden County (camden-county-ga-2026-05): nine-month extension voted Nov 3, 2026 nears its end; ordinance adopted?"
         }
       ],
-      "last_reviewed": "2026-10-12",
-      "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
+      "last_reviewed": "2027-01-01",
+      "summary": "Updated nine moratoriums (Bulloch, Hart, Franklin, Meriwether, Coweta extended; Garden City and Augusta replaced by rules; Chatham end date). Added Camden, Newton and Effingham moratoriums and Augusta and Garden City ordinances. Clayton extension unconfirmed. Tariff, rate case, legislation and PSC items not re-read.",
       "last_check": {
-        "date": "2026-12-28",
-        "summary": "Paulding: sources say in force through Jan 1 2027; ends_on set. No December extension found."
-      },
-      "blocked": {
-        "date": "2026-12-10",
-        "reason": "Forest Park: one search (2026-12-10) found no report of TA-2026-04 adoption or of the 90-day moratorium's extension or lapse; the only minutes PDF surfaced is a July 2025 file. Unblocks when the Nov 16 2026 council minutes post on CivicClerk or local press reports the vote."
+        "date": "2027-01-02",
+        "summary": "Paulding: pause due to end Jan 1, 2027; no extension, lapse notice or new rules found. Record unchanged."
       }
     },
     "state:IA": {
@@ -945,8 +997,8 @@
     },
     "state:MN": {
       "last_check": {
-        "date": "2026-12-23",
-        "summary": "Minneapolis: MPR News (Dec 17) reports the council unanimously approved revised data center rules Thursday Dec 17 (downtown existing buildings, size cap); next stop the mayor. Moratorium record updated. Mayor's action not yet reported."
+        "date": "2027-01-02",
+        "summary": "Added St. Joseph, Rosemount, Carver and Waite Park moratoriums; confirmed Minneapolis adoption date. HF 4888, Hastings and PUC dockets not re-read."
       },
       "follow_ups": [
         {
@@ -1023,8 +1075,8 @@
     },
     "state:NY": {
       "last_check": {
-        "date": "2026-12-26",
-        "summary": "Added Buffalo's two-year ban (council vote Dec 22) as proposed pending the mayor's action."
+        "date": "2027-01-01",
+        "summary": "ny-ch595-amendment watch: no amendment bill found Jan 1. Assembly and Senate pages for A11560 show nothing after the Dec 23 signing; governor.ny.gov returned 403. Assembly bill search not run. Buffalo: no mayoral action found."
       },
       "follow_ups": [
         {
@@ -1065,13 +1117,13 @@
     },
     "state:OK": {
       "last_check": {
-        "date": "2026-12-25",
-        "summary": "Tulsa: council voted unanimously Dec 2, 2026 to extend the moratorium through March 31, 2027 (News On 6, Tulsa Flyer); record updated. Zoning amendments go to council after the new year."
+        "date": "2027-01-01",
+        "summary": "Luther: no citable outcome of the Dec 8 extension vote; record unchanged. Oklahoma City: added the Nov 10 extension through 2027. Edmond's June 30, 2027 end already recorded."
       },
       "follow_ups": [
         {
-          "due": "2027-01-01",
-          "what": "Luther (luther-ok-2026-06): extended, lapsed or replaced after Dec 31, 2026?"
+          "due": "2027-01-15",
+          "what": "Luther (luther-ok-2026-06): did trustees extend the moratorium past Dec 31, 2026? (Dec 8 meeting minutes, KOSU, KFOR)"
         },
         {
           "due": "2027-01-15",
@@ -1088,26 +1140,24 @@
       ]
     },
     "state:OR": {
-      "follow_ups": [
-        {
-          "due": "2027-01-01",
-          "what": "Oregon PUC deadline Dec 31 on PacifiCorp Schedule 401 (UE 463; Order 26-310 suspended it to Dec 31)"
-        }
-      ],
       "last_check": {
-        "date": "2026-11-27",
-        "summary": "Hillsboro: council voted Tue Nov 17 to adopt a six-month extension (KPTV Nov 18); duration_months 4->10, end date and vote count not reported"
+        "date": "2027-01-01",
+        "summary": "UE 463: order 26-443 adopted the stipulation Nov 13; compliance tariffs filed Nov 24 with a Jan 1, 2027 effective date. The docket shows no later suspension."
       }
     },
     "state:PA": {
       "last_check": {
-        "date": "2026-12-27",
-        "summary": "Added Springhill, Penn Township (Butler) and Upper Burrell ordinances; Springhill's interim pause closed Sept 17. Philadelphia record looks false (see backlog)."
+        "date": "2027-01-02",
+        "summary": "Conewago: ordinance hearing set for Feb 2, 2027, after the pause ends Jan 3; no extension found."
       },
       "follow_ups": [
         {
           "due": "2027-01-04",
           "what": "Conewago Township (York): was the data center ordinance adopted before the moratorium ended Jan 3, 2027?"
+        },
+        {
+          "due": "2027-02-03",
+          "what": "Conewago Township (York): was the data center ordinance adopted at the Feb 2 hearing?"
         }
       ]
     },
@@ -1187,8 +1237,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-31",
-        "summary": "Logan: pause ended Dec 30; no extension or adopted rules found Dec 31. City page still shows rules at Planning Commission. Jan 15 follow-up stands."
+        "date": "2027-01-01",
+        "summary": "Logan: pause ended Dec 30; no extension or council vote on rules found Jan 1. Record reworded. Jan 15 follow-up stands."
       }
     },
     "state:VA": {

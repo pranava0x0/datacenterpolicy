@@ -8523,14 +8523,14 @@
       "tariff_name": "Schedule 401 — Service to New Large Energy Use Facilities (Advice No. 25-015)",
       "tariff_type": "Data center / large energy use facility rate class (HB 3546 POWER Act implementation)",
       "status": "approved",
-      "status_detail": "Docket UE 463 shows status SUSPENDED (under Commission investigation); Order No. 26-310 (Aug. 31, 2026) suspended the tariff sheets' effective date until December 31, 2026. Filed October 2, 2025 as ADV 1790, which the Commission closed December 16, 2025 with all filings moved to UE 463 after AWEC, Amazon and the Data Center Coalition intervened. On September 16, 2026 PacifiCorp filed a motion to admit an executed stipulation among PUC Staff, PacifiCorp, the Citizens' Utility Board and Environmental Intervenors, with joint supporting testimony from Robert Meredith, Bret Stevens, Ryan Tran and Jeremy Fisher. As of September 25, 2026 the docket's own filing log shows no Commission order acting on the stipulation yet; the December 31, 2026 suspension deadline is the next dated step. Docket log through October 20, 2026: on October 1 the Data Center Coalition filed a notice of opposition to the stipulation; on October 16 the Stipulating Parties filed a joint brief; on October 19 an ALJ ruling set the deadline for motions to admit testimony and witness declarations; PacifiCorp (October 19) and AWEC (October 20) filed such motions. No order on the stipulation had issued. On November 13, 2026 the Commission entered Order No. 26-443 (disposition: stipulation adopted), finding that the stipulation is in the public interest and will result in just and reasonable rates; the docket lists an effective date of January 1, 2027.",
+      "status_detail": "Docket UE 463 shows status SUSPENDED (under Commission investigation); Order No. 26-310 (Aug. 31, 2026) suspended the tariff sheets' effective date until December 31, 2026. Filed October 2, 2025 as ADV 1790, which the Commission closed December 16, 2025 with all filings moved to UE 463 after AWEC, Amazon and the Data Center Coalition intervened. On September 16, 2026 PacifiCorp filed a motion to admit an executed stipulation among PUC Staff, PacifiCorp, the Citizens' Utility Board and Environmental Intervenors, with joint supporting testimony from Robert Meredith, Bret Stevens, Ryan Tran and Jeremy Fisher. As of September 25, 2026 the docket's own filing log shows no Commission order acting on the stipulation yet; the December 31, 2026 suspension deadline is the next dated step. Docket log through October 20, 2026: on October 1 the Data Center Coalition filed a notice of opposition to the stipulation; on October 16 the Stipulating Parties filed a joint brief; on October 19 an ALJ ruling set the deadline for motions to admit testimony and witness declarations; PacifiCorp (October 19) and AWEC (October 20) filed such motions. No order on the stipulation had issued. On November 13, 2026 the Commission entered Order No. 26-443 (disposition: stipulation adopted), finding that the stipulation is in the public interest and will result in just and reasonable rates; the docket lists an effective date of January 1, 2027. On November 24, 2026 PacifiCorp filed compliance tariffs (Advice No. 26-020) for Schedule 401 and Schedule 289, the Community Energy Benefits Charge, with a January 1, 2027 effective date.",
       "regulator": "Public Utility Commission of Oregon (OPUC)",
       "docket_number": "UE 463 (originally ADV 1790 / Advice No. 25-015)",
       "filed_date": "2025-10-02",
       "decision_date": "2026-11-13",
       "min_load_mw": 20,
       "customers": null,
-      "summary": "PacifiCorp's proposed Schedule 401 implements Oregon HB 3546 (the POWER Act) by creating a separate customer class for new Large Energy Use Facilities — facilities that 'use or are able to use 20 megawatts (MW) or more' and are primarily engaged in NAICS 518210 data processing and hosting — and requiring each to sign a Commission-approved service agreement of not less than 10 years with minimum-payment provisions, so that the significant investments needed to serve loads ranging 'from 20 MW to potentially 1 gigawatt or more' are not shifted to residential and other customers. A stipulation resolving the case was filed September 16, 2026 and awaits Commission action. The OPUC adopted the stipulation resolving the case in Order No. 26-443 on November 13, 2026; the order describes a direct contracting and direct assignment approach plus a 1-cent per kilowatt-hour surcharge on large data centers.",
+      "summary": "PacifiCorp's proposed Schedule 401 implements Oregon HB 3546 (the POWER Act) by creating a separate customer class for new Large Energy Use Facilities — facilities that 'use or are able to use 20 megawatts (MW) or more' and are primarily engaged in NAICS 518210 data processing and hosting — and requiring each to sign a Commission-approved service agreement of not less than 10 years with minimum-payment provisions, so that the significant investments needed to serve loads ranging 'from 20 MW to potentially 1 gigawatt or more' are not shifted to residential and other customers. A stipulation resolving the case was filed September 16, 2026, and the OPUC adopted it in Order No. 26-443 on November 13, 2026; the order describes a direct contracting and direct assignment approach plus a 1-cent per kilowatt-hour surcharge on large data centers.",
       "parameters": {
         "min_demand_threshold": {
           "status": "included",
@@ -8687,9 +8687,13 @@
         {
           "url": "https://apps.puc.state.or.us/orders/2026ords/26-443.pdf",
           "title": "OPUC — Order No. 26-443 (UE 463), Nov. 13, 2026"
+        },
+        {
+          "url": "https://edocs.puc.state.or.us/efdocs/UHR/ue463uhr350945028.pdf",
+          "title": "PacifiCorp — Advice No. 26-020, compliance filing in UE 463 (Nov. 24, 2026)"
         }
       ],
-      "captured_at": "2026-11-16",
+      "captured_at": "2027-01-01",
       "field_evidence": {
         "parameters.min_demand_threshold.verbatim": {
           "value": "a facility that uses or is able to use 20 megawatts or more and is primarily engaged in providing a service described under the 2022 North American Industry Classification System Code 518210",

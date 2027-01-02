@@ -3124,6 +3124,50 @@
       "source_url": "https://www.yahoo.com/news/articles/rural-texas-county-shrinking-then-114658874.html",
       "source_title": "The Dallas Morning News via Yahoo News — A rural Texas county was shrinking. Then Google brought two hyperscale data center campuses (Nov. 19, 2026)",
       "single_source": true
+    },
+    {
+      "id": "resp-google-linn-palo-council-annexation",
+      "project_id": "google-linn-county-ia",
+      "date": "2026-12-21",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "The Palo City Council voted 5-0 on December 21, 2026 to annex Linn County land for Google’s proposed data center. Council member Eric Van Kerckhove said the vote was on annexation and zoning and approved no project.",
+      "source_url": "https://cbs2iowa.com/newsletter-daily/palo-council-votes-5-0-to-annex-linn-county-land-tied-to-proposed-google-data-center",
+      "source_title": "CBS2 Iowa — Palo council votes 5-0 to annex Linn County land tied to proposed Google data center",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-pine-island-mcea-lawsuit",
+      "project_id": "google-pine-island-mn",
+      "date": "2025-10-16",
+      "stance": "negative",
+      "constituency": "ngo",
+      "summary": "The Minnesota Center for Environmental Advocacy sued Pine Island and Ryan Companies on October 16, 2025 over the city's environmental review of the project. It agreed to dismiss the case in an October 2026 settlement.",
+      "source_url": "https://www.kaaltv.com/wp-content/uploads/2026/10/PINE-ISLAND-DATA-CENTER-SETTLEMENT.pdf",
+      "source_title": "Settlement Agreement and Stipulation Agreement — MCEA, City of Pine Island, Ryan Companies and Google (copy posted by KAAL-TV)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-pine-island-ag-esa",
+      "project_id": "google-pine-island-mn",
+      "date": "2026-10-01",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "The Minnesota Attorney General's office told the Public Utilities Commission it should not approve the Xcel-Google electric service agreement until cost-shifting and stranded-cost risks to other customers are more fully mitigated.",
+      "source_url": "https://www.ag.state.mn.us/Office/Communications/2026/10/01_XCEL-Energy.asp",
+      "source_title": "Minnesota Attorney General — Attorney General Ellison’s office raises concerns about energy costs and transparency regarding Google’s Pine Island data center (Oct. 1, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-hermantown-mcea-second-lawsuit",
+      "project_id": "google-hermantown-mn",
+      "date": "2026-11-04",
+      "stance": "negative",
+      "constituency": "ngo",
+      "summary": "The Minnesota Center for Environmental Advocacy and Stop the Hermantown Data Center filed a second lawsuit over the city's environmental review. They want a state-level review like the one agreed for Pine Island.",
+      "source_url": "https://www.kaxe.org/local-news/2026-11-05/environmental-groups-sue-hermantown-google-over-data-center-review",
+      "source_title": "KAXE — Environmental groups sue Hermantown, Google, over data center review (Nov. 5, 2026)",
+      "single_source": false
     }
   ]
 }
